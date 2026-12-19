@@ -1,0 +1,1298 @@
+{
+  "status": "draft",
+  "note": "全66番の概念別索引。学年・資料は候補。原歌詞・史料・学習指導要領との個別照合未了。既存4教材の詳細設計を上書きしない。",
+  "units": [
+    {
+      "id": "U01",
+      "title": "交通と近代都市",
+      "verses": [
+        1,
+        4,
+        5,
+        46,
+        56,
+        58,
+        62,
+        65,
+        66
+      ],
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sources": "歴史地図、路線図、輸送統計",
+      "grade": 6
+    },
+    {
+      "id": "U02",
+      "title": "政治と公共的事業",
+      "verses": [
+        3,
+        10,
+        36,
+        44,
+        47,
+        57
+      ],
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sources": "政策文書、絵図、建設記録",
+      "grade": 6
+    },
+    {
+      "id": "U03",
+      "title": "歴史の記憶と史料",
+      "verses": [
+        2,
+        7,
+        8,
+        18,
+        22,
+        24,
+        31,
+        33,
+        35,
+        40,
+        41,
+        45,
+        54,
+        64
+      ],
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sources": "同時代史料、後世の伝承、碑文",
+      "grade": 6
+    },
+    {
+      "id": "U04",
+      "title": "宗教と地域社会",
+      "verses": [
+        6,
+        9,
+        16,
+        30,
+        49,
+        59
+      ],
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sources": "寺社史料、地図、参詣記録",
+      "grade": 6
+    },
+    {
+      "id": "U05",
+      "title": "地形と交通",
+      "verses": [
+        12,
+        13,
+        21,
+        25,
+        26,
+        28,
+        37,
+        42,
+        48,
+        51,
+        55,
+        63
+      ],
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sources": "地形図、旧地図、工事記録",
+      "grade": 5
+    },
+    {
+      "id": "U06",
+      "title": "産業と暮らし",
+      "verses": [
+        17,
+        19,
+        23,
+        27,
+        32,
+        38,
+        52,
+        53,
+        60,
+        61
+      ],
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sources": "産業統計、商業記録、土地利用図",
+      "grade": 5
+    },
+    {
+      "id": "U07",
+      "title": "景観と観光",
+      "verses": [
+        11,
+        14,
+        15,
+        20,
+        29,
+        39,
+        43,
+        50
+      ],
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sources": "地形図、写真、観光案内",
+      "grade": 5
+    },
+    {
+      "id": "U08",
+      "title": "災害と地域",
+      "verses": [
+        34
+      ],
+      "understanding": "災害の影響と復旧は地域の条件や社会の対応によって異なる。",
+      "sources": "災害記録、復旧資料、地図",
+      "grade": 5
+    }
+  ],
+  "entries": [
+    {
+      "id": "T001",
+      "verse": 1,
+      "terms": [
+        "新橋",
+        "愛宕山"
+      ],
+      "unit": "U01",
+      "prompt": "駅の場所は都市の発展とどう関係したか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T002",
+      "verse": 2,
+      "terms": [
+        "高輪",
+        "泉岳寺",
+        "四十七士"
+      ],
+      "unit": "U03",
+      "prompt": "赤穂事件の記憶は誰がどう伝えたか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T003",
+      "verse": 3,
+      "terms": [
+        "品川台場",
+        "上総",
+        "房州"
+      ],
+      "unit": "U02",
+      "prompt": "江戸の防備を誰がどう支えたか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T004",
+      "verse": 4,
+      "terms": [
+        "大森の梅",
+        "川崎",
+        "大師河原",
+        "電気鉄道"
+      ],
+      "unit": "U01",
+      "prompt": "電車建設に反対する人がいたのはなぜか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T005",
+      "verse": 5,
+      "terms": [
+        "鶴見",
+        "神奈川",
+        "横浜港"
+      ],
+      "unit": "U01",
+      "prompt": "港と鉄道は互いにどんな役割を果たしたか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T006",
+      "verse": 6,
+      "terms": [
+        "大船",
+        "横須賀",
+        "鎌倉",
+        "鶴岡",
+        "源氏"
+      ],
+      "unit": "U04",
+      "prompt": "鎌倉が政治の拠点となった条件は何か",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T007",
+      "verse": 7,
+      "terms": [
+        "八幡宮",
+        "大イチョウ",
+        "公暁"
+      ],
+      "unit": "U03",
+      "prompt": "伝承と同時代の記録はどう違うか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T008",
+      "verse": 8,
+      "terms": [
+        "頼朝",
+        "幕府跡",
+        "石碑"
+      ],
+      "unit": "U03",
+      "prompt": "幕府の跡が残る場所と残らない場所はなぜあるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T009",
+      "verse": 9,
+      "terms": [
+        "円覚寺",
+        "建長寺",
+        "大仏",
+        "星月夜",
+        "片瀬",
+        "腰越",
+        "江の島"
+      ],
+      "unit": "U04",
+      "prompt": "寺院の成立は武家政治とどう関係したか",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T010",
+      "verse": 10,
+      "terms": [
+        "逗子",
+        "横須賀",
+        "ドック",
+        "軍艦"
+      ],
+      "unit": "U02",
+      "prompt": "軍港の建設は地域に何をもたらしたか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T011",
+      "verse": 11,
+      "terms": [
+        "相模",
+        "馬入川",
+        "大磯",
+        "海水浴"
+      ],
+      "unit": "U07",
+      "prompt": "海水浴の普及にはどんな社会条件が必要だったか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T012",
+      "verse": 12,
+      "terms": [
+        "国府津",
+        "電車",
+        "酒匂",
+        "小田原",
+        "箱根八里"
+      ],
+      "unit": "U05",
+      "prompt": "乗換地点は地形と交通網にどう関係したか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T013",
+      "verse": 13,
+      "terms": [
+        "山北",
+        "小山",
+        "隧道",
+        "鉄橋"
+      ],
+      "unit": "U05",
+      "prompt": "山地の鉄道建設にはどんな工夫と負担が必要だったか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T014",
+      "verse": 14,
+      "terms": [
+        "富士山",
+        "雪",
+        "雲"
+      ],
+      "unit": "U07",
+      "prompt": "富士山の見え方は地形と位置でどう変わるか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T015",
+      "verse": 15,
+      "terms": [
+        "御殿場",
+        "登山",
+        "尺",
+        "十三州"
+      ],
+      "unit": "U07",
+      "prompt": "登山の記録から当時の移動や測量をどう知るか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T016",
+      "verse": 16,
+      "terms": [
+        "三島",
+        "豆相線",
+        "官幣大社"
+      ],
+      "unit": "U04",
+      "prompt": "参詣需要と鉄道経営はどう関係したか",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T017",
+      "verse": 17,
+      "terms": [
+        "沼津",
+        "牛伏",
+        "我入道",
+        "桃"
+      ],
+      "unit": "U06",
+      "prompt": "海辺の土地は誰が何のために利用したか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T018",
+      "verse": 18,
+      "terms": [
+        "平家",
+        "富士川",
+        "身延の舟"
+      ],
+      "unit": "U03",
+      "prompt": "富士川の伝承と交通の記録をどう区別するか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T019",
+      "verse": 19,
+      "terms": [
+        "興津鯛",
+        "清見寺",
+        "清水",
+        "江尻",
+        "久能山"
+      ],
+      "unit": "U06",
+      "prompt": "名産品は自然条件と流通にどう関係するか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T020",
+      "verse": 20,
+      "terms": [
+        "三保松原",
+        "田子の浦",
+        "富士山"
+      ],
+      "unit": "U07",
+      "prompt": "景勝地の評価は自然と文化にどう関係するか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T021",
+      "verse": 21,
+      "terms": [
+        "駿州",
+        "静岡",
+        "阿部川",
+        "宇津ノ谷"
+      ],
+      "unit": "U05",
+      "prompt": "峠の交通手段は地形と技術でどう変わったか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T022",
+      "verse": 22,
+      "terms": [
+        "草薙剣",
+        "焼津"
+      ],
+      "unit": "U03",
+      "prompt": "地名の伝承から何が分かり何が分からないか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T023",
+      "verse": 23,
+      "terms": [
+        "藤枝",
+        "島田",
+        "大井川",
+        "川越し"
+      ],
+      "unit": "U06",
+      "prompt": "大井川の交通変化は川越しの仕事にどう影響したか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T024",
+      "verse": 24,
+      "terms": [
+        "小夜の中山",
+        "夜泣石",
+        "隧道"
+      ],
+      "unit": "U03",
+      "prompt": "伝説と史実をどんな資料で区別できるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T025",
+      "verse": 25,
+      "terms": [
+        "掛川",
+        "袋井",
+        "中泉",
+        "天竜川"
+      ],
+      "unit": "U05",
+      "prompt": "河川を越える交通にはどんな工夫が必要か",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T026",
+      "verse": 26,
+      "terms": [
+        "諏訪湖",
+        "氷",
+        "天竜川"
+      ],
+      "unit": "U05",
+      "prompt": "上流と下流の暮らしは水系でどう結ばれるか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T027",
+      "verse": 27,
+      "terms": [
+        "浜松",
+        "舞坂",
+        "菜種"
+      ],
+      "unit": "U06",
+      "prompt": "農地の利用は需要や交通によってどう変わるか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T028",
+      "verse": 28,
+      "terms": [
+        "浜名湖",
+        "橋"
+      ],
+      "unit": "U05",
+      "prompt": "浜名湖を越える鉄道の建設条件は何か",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T029",
+      "verse": 29,
+      "terms": [
+        "入海",
+        "富士山",
+        "遠州灘"
+      ],
+      "unit": "U07",
+      "prompt": "湖と海の環境の違いは利用にどう関係するか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T030",
+      "verse": 30,
+      "terms": [
+        "豊橋",
+        "豊川稲荷",
+        "蒲郡"
+      ],
+      "unit": "U04",
+      "prompt": "参詣と鉄道の関係は川崎とどう似ているか",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T031",
+      "verse": 31,
+      "terms": [
+        "岡崎",
+        "家康",
+        "矢矧橋",
+        "藤吉郎"
+      ],
+      "unit": "U03",
+      "prompt": "人物伝承はどんな根拠で確かめられるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T032",
+      "verse": 32,
+      "terms": [
+        "鳴海絞り",
+        "大高",
+        "桶狭間"
+      ],
+      "unit": "U06",
+      "prompt": "鳴海絞りの生産と街道の流通はどう関係するか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T033",
+      "verse": 33,
+      "terms": [
+        "熱田",
+        "三種の神器",
+        "草薙剣",
+        "四千万"
+      ],
+      "unit": "U03",
+      "prompt": "歌詞の表現は明治期の価値観をどう示すか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T034",
+      "verse": 34,
+      "terms": [
+        "名古屋城",
+        "金鯱",
+        "岐阜",
+        "地震",
+        "鵜飼"
+      ],
+      "unit": "U08",
+      "prompt": "地震の被害と復旧は地域によってどう違うか",
+      "understanding": "災害の影響と復旧は地域の条件や社会の対応によって異なる。",
+      "sourceCandidates": "災害記録、復旧資料、地図",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T035",
+      "verse": 35,
+      "terms": [
+        "養老の滝",
+        "大垣",
+        "孝子"
+      ],
+      "unit": "U03",
+      "prompt": "養老の伝承はどんな価値観を伝えるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T036",
+      "verse": 36,
+      "terms": [
+        "関ヶ原",
+        "徳川",
+        "伊吹山"
+      ],
+      "unit": "U02",
+      "prompt": "関ヶ原の地形と交通は戦いにどう関係したか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T037",
+      "verse": 37,
+      "terms": [
+        "琵琶湖",
+        "米原",
+        "北陸道"
+      ],
+      "unit": "U05",
+      "prompt": "米原が交通の分岐点になった条件は何か",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T038",
+      "verse": 38,
+      "terms": [
+        "彦根",
+        "井伊の城",
+        "草津",
+        "姥が餅"
+      ],
+      "unit": "U06",
+      "prompt": "街道の名物は旅人と地域の仕事にどう関係したか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T039",
+      "verse": 39,
+      "terms": [
+        "近江",
+        "琵琶湖",
+        "八景"
+      ],
+      "unit": "U07",
+      "prompt": "近江八景は誰がどんな景観を選んだか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T040",
+      "verse": 40,
+      "terms": [
+        "瀬田の長橋",
+        "石山観音",
+        "紫式部"
+      ],
+      "unit": "U03",
+      "prompt": "文学の伝承をどんな資料で検討できるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T041",
+      "verse": 41,
+      "terms": [
+        "粟津",
+        "朝日将軍義仲"
+      ],
+      "unit": "U03",
+      "prompt": "義仲の評価は時代や資料によってどう異なるか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T042",
+      "verse": 42,
+      "terms": [
+        "比良山",
+        "矢走",
+        "帆船"
+      ],
+      "unit": "U05",
+      "prompt": "湖上交通は地域間の流通をどう支えたか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T043",
+      "verse": 43,
+      "terms": [
+        "堅田",
+        "三井の鐘",
+        "唐崎の松"
+      ],
+      "unit": "U07",
+      "prompt": "近江八景は地域の自然と暮らしをどう表現するか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T044",
+      "verse": 44,
+      "terms": [
+        "志賀",
+        "都跡",
+        "逢坂山"
+      ],
+      "unit": "U02",
+      "prompt": "都の移転にはどんな政治的・地理的条件が関わったか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T045",
+      "verse": 45,
+      "terms": [
+        "大石良雄",
+        "山科",
+        "伏見稲荷"
+      ],
+      "unit": "U03",
+      "prompt": "人物の記憶は場所や施設にどう残るか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T046",
+      "verse": 46,
+      "terms": [
+        "東寺",
+        "七条駅",
+        "駅夫"
+      ],
+      "unit": "U01",
+      "prompt": "駅と京都の市街地はどう関係して変化したか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T047",
+      "verse": 47,
+      "terms": [
+        "桓武天皇",
+        "清涼殿",
+        "紫宸殿"
+      ],
+      "unit": "U02",
+      "prompt": "平安京の建設にはどんな政治的・地理的条件があったか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T048",
+      "verse": 48,
+      "terms": [
+        "東山",
+        "嵐山",
+        "加茂川",
+        "桂川"
+      ],
+      "unit": "U05",
+      "prompt": "京都の地形と河川は都市の形成にどう関係するか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T049",
+      "verse": 49,
+      "terms": [
+        "祇園",
+        "清水",
+        "知恩院",
+        "吉田",
+        "黒谷",
+        "真如堂",
+        "加茂の宮"
+      ],
+      "unit": "U04",
+      "prompt": "寺社は都市の暮らしや経済にどう関係するか",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T050",
+      "verse": 50,
+      "terms": [
+        "四条橋",
+        "銀閣寺",
+        "嵯峨",
+        "御室",
+        "高雄山"
+      ],
+      "unit": "U07",
+      "prompt": "季節の観光は交通と地域の活動にどう関係するか",
+      "understanding": "自然環境と人々の活動や価値観が景観・観光を形づくる。",
+      "sourceCandidates": "地形図、写真、観光案内",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T051",
+      "verse": 51,
+      "terms": [
+        "琵琶湖疏水",
+        "南禅寺",
+        "舟"
+      ],
+      "unit": "U05",
+      "prompt": "琵琶湖疏水はどんな社会的需要に応えたか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T052",
+      "verse": 52,
+      "terms": [
+        "西陣織",
+        "友禅染"
+      ],
+      "unit": "U06",
+      "prompt": "西陣織と友禅染の産業集積にはどんな条件があったか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T053",
+      "verse": 53,
+      "terms": [
+        "扇",
+        "おしろい",
+        "京都紅",
+        "鷺しらず"
+      ],
+      "unit": "U06",
+      "prompt": "土産物の生産と旅人の需要はどう関係したか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T054",
+      "verse": 54,
+      "terms": [
+        "山崎",
+        "淀川",
+        "男山",
+        "先帝"
+      ],
+      "unit": "U03",
+      "prompt": "行幸の記憶は誰がどんな目的で伝えたか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T055",
+      "verse": 55,
+      "terms": [
+        "淀川の川舟",
+        "汽車"
+      ],
+      "unit": "U05",
+      "prompt": "舟運と鉄道の役割はどう変わったか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T056",
+      "verse": 56,
+      "terms": [
+        "茨木",
+        "吹田",
+        "大阪",
+        "梅田"
+      ],
+      "unit": "U01",
+      "prompt": "大阪の駅と市街地はどう関係して発展したか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T057",
+      "verse": 57,
+      "terms": [
+        "三府",
+        "大阪",
+        "豊太閤",
+        "城",
+        "師団"
+      ],
+      "unit": "U02",
+      "prompt": "大阪城の役割は政治の変化でどう変わったか",
+      "understanding": "政治的な目的や地理的条件が施設や都市の形成に関わる。",
+      "sourceCandidates": "政策文書、絵図、建設記録",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T058",
+      "verse": 58,
+      "terms": [
+        "難波津",
+        "高津宮",
+        "安治川口"
+      ],
+      "unit": "U01",
+      "prompt": "大阪の港の位置と役割はなぜ変わったか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T059",
+      "verse": 59,
+      "terms": [
+        "四天王寺",
+        "五重塔",
+        "仏法"
+      ],
+      "unit": "U04",
+      "prompt": "仏教の受容は政治や社会とどう関係したか",
+      "understanding": "政治や信仰、参詣は地域の形成と関わる。",
+      "sourceCandidates": "寺社史料、地図、参詣記録",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T060",
+      "verse": 60,
+      "terms": [
+        "菜種畑",
+        "神崎川"
+      ],
+      "unit": "U06",
+      "prompt": "農地の都市化にはどんな条件が関わったか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T061",
+      "verse": 61,
+      "terms": [
+        "神崎",
+        "有馬",
+        "池田",
+        "伊丹",
+        "酒"
+      ],
+      "unit": "U06",
+      "prompt": "酒造業は原料と流通にどう支えられたか",
+      "understanding": "生産・流通・消費の関係は地域の産業や仕事を変える。",
+      "sourceCandidates": "産業統計、商業記録、土地利用図",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T062",
+      "verse": 62,
+      "terms": [
+        "神戸",
+        "五港",
+        "外国汽船",
+        "瀬戸内"
+      ],
+      "unit": "U01",
+      "prompt": "神戸港と鉄道は国際貿易をどう支えたか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T063",
+      "verse": 63,
+      "terms": [
+        "和田岬",
+        "布引の滝"
+      ],
+      "unit": "U05",
+      "prompt": "海と山の地形は神戸の土地利用にどう関係するか",
+      "understanding": "地形や水系は交通・土地利用を制約し、人々は技術で対応する。",
+      "sourceCandidates": "地形図、旧地図、工事記録",
+      "gradeCandidate": 5,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T064",
+      "verse": 64,
+      "terms": [
+        "楠公",
+        "湊川",
+        "石碑"
+      ],
+      "unit": "U03",
+      "prompt": "楠木正成の評価は明治期にどう形成されたか",
+      "understanding": "過去の出来事と後世の記憶・評価は区別して検討する必要がある。",
+      "sourceCandidates": "同時代史料、後世の伝承、碑文",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T065",
+      "verse": 65,
+      "terms": [
+        "五十三次",
+        "神戸",
+        "汽車の恩"
+      ],
+      "unit": "U01",
+      "prompt": "鉄道の恩恵は誰に及び誰には及びにくかったか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "deep-candidate",
+      "status": "draft",
+      "studentVisible": false
+    },
+    {
+      "id": "T066",
+      "verse": 66,
+      "terms": [
+        "山陽道",
+        "乗換"
+      ],
+      "unit": "U01",
+      "prompt": "鉄道網の拡大は地域間の関係をどう変えたか",
+      "understanding": "交通網と都市・産業は相互に関係する。",
+      "sourceCandidates": "歴史地図、路線図、輸送統計",
+      "gradeCandidate": 6,
+      "depth": "basic-candidate",
+      "status": "draft",
+      "studentVisible": false
+    }
+  ]
+}
