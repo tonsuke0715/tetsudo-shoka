@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const curriculum=read('data/tokaido-curriculum-integrated-draft.json');
+const materials=read('data/history-lesson-materials.json');
+const plans=read('data/history-lesson-plans.json');
+const sources=read('data/sources.json');
+const expected=Array.from({length:66},(_,i)=>'T'+String(i+1).padStart(3,'0'));
+const all=[...expected,'T001-shinbashi','T002-takanawa'].sort();
+test('66 contiguous verses',()=>assert.deepEqual(curriculum.records.map(r=>r.id),expected));
+test('68 unique material slots',()=>assert.deepEqual(materials.entries.map(r=>r.id).sort(),all));
+test('68 unique teaching plans',()=>assert.deepEqual(plans.plans.map(r=>r.id).sort(),all));
+test('source references resolve',()=>{const ids=new Set(sources.sources.map(r=>r.id));for(const r of materials.entries)for(const id of r.sourceIds)assert.ok(ids.has(id),r.id+': '+id)});
+test('draft materials not marked pupil-visible',()=>{for(const r of materials.entries)if(r.status==='draft')assert.equal(r.studentVisible,false)});
+test('45-minute lesson skeleton',()=>{assert.equal(plans.phases.reduce((n,p)=>n+p.minutes,0),45);assert.ok(plans.phases.every(p=>Number.isInteger(p.minutes)&&p.minutes>0))});
