@@ -1,0 +1,25 @@
+name: Development quality checks
+on:
+  push:
+    branches: ['dev/ver-0.5']
+  pull_request:
+    branches: ['dev/ver-0.5']
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: JavaScript syntax
+        run: |
+          set -e
+          for f in *.js *.mjs tests/*.mjs; do
+            node --check "$f"
+          done
+      - name: Regression tests
+        run: node --test tests/*.test.mjs
