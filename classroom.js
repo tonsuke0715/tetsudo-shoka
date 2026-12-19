@@ -55,6 +55,18 @@ async function restoreLesson(e,current){
 
  if(entry.id==='T001-shinbashi'&&entry.preview==='shimbashi-original-map-preview.html'){const link=document.createElement('a');link.href='shimbashi-original-map-preview.html';link.target='_blank';link.rel='noopener noreferrer';link.textContent='旧地図試作を開く（教師確認用）';panel.append(link);}
  if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
+ const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
+ fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
+ if(epoch!==e||room!==current||!guide.isConnected||!teacher)return;
+ const plan=d.plans.find(x=>x.id===m.topic);if(!plan)throw Error('指導案未登録');
+ body.replaceChildren();
+ const add=(label,value)=>{const p=document.createElement('p');p.textContent=label+'：'+value;body.append(p);};
+ add('確認状況',plan.specific?'地域別暫定案':'共通骨格のみ');add('目標',plan.goal);add('中心発問',topic.prompt);
+ let elapsed=0;for(const phase of d.phases){const end=elapsed+phase.minutes;add(elapsed+'〜'+end+'分 '+phase.title,phase.action);elapsed=end;}
+ if(m.minutes!==45)add('時間調整','45分の基本案です。'+m.minutes+'分授業への配分は教師が調整してください。');
+ add('資料提示順',plan.sourceOrder.join(' → ')||'未設計');add('予想される反応',plan.responses.join(' ／ ')||'未設計');add('評価の観点',d.evaluation.join(' ／ '));add('注意',plan.note);
+ }).catch(()=>{if(epoch===e&&guide.isConnected)body.textContent='指導案を取得できません。';});
+
  }).catch(()=>{if(epoch===e&&panel.isConnected)p.textContent='教材台帳を取得できません。';});
  }
 
