@@ -47,9 +47,10 @@ $('showQR').onclick=action(async()=>{if(!teacher||!room||!invite)return;if(typeo
 $('hideQR').onclick=()=>$('qrDialog').close();
 $('endRoom').onclick=action(async()=>{if(!teacher||!room||!confirm('授業を終了し、新規参加と回答を停止しますか？ データは残ります。'))return;await rpc('end_my_classroom',{p_room:room});epoch++;clearInterval(timer);clearTimeout(revealTimer);room='';poll='';resetBoard();resultKey='';$('choices').replaceChildren();$('results').replaceChildren();$('pollPanel').hidden=true;$('create').hidden=false;$('backRooms').hidden=true;$('copyInvite').hidden=true;$('showQR').hidden=true;$('endRoom').hidden=true;$('invite').textContent='';$('lessonHeading').textContent='新しい授業を作る';await loadRooms();status('授業を終了しました。回答データは保存されています。')});
 
+let seenPublished=null;
 let boardKey='',boardRoom='',boardLoading=false,boardGeneration=0;
 const qstatus=t=>$('questionStatus').textContent=t;
-function resetBoard(){boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
+function resetBoard(){seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
 async function refreshBoard(){
  if(!room||busy||boardLoading)return;
  if(boardRoom!==room){resetBoard();boardRoom=room}
@@ -71,10 +72,10 @@ function noteElement(n,categories){
  return card
 }
 function drawBoard(data){
- const categories=['未分類',...data.categories],pending=$('pendingNotes'),shared=$('sharedNotes');pending.replaceChildren();shared.replaceChildren();
+ const records=[{name:'未分類',color:'#f1dce5'},...data.categories.map(c=>typeof c==='string'?{name:c,color:'#fae7a6'}:c)],categories=records.map(c=>c.name),pending=$('pendingNotes'),shared=$('sharedNotes');pending.replaceChildren();shared.replaceChildren();
  const waiting=data.notes.filter(n=>!n.published);if(waiting.length){const h=document.createElement('h3');h.textContent=teacher?'公開待ちの付箋':'あなたの公開待ちの付箋';pending.append(h);const grid=document.createElement('div');grid.className='sticky-grid';for(const n of waiting)grid.append(noteElement(n,categories));pending.append(grid)}
- const colors=['#f1dce5','#fae7a6','#dcebcf','#d9e8f6','#e6ddf5','#f4dcc8'];
- categories.forEach((c,i)=>{const section=document.createElement('section');section.className='sticky-category';section.style.setProperty('--note-color',colors[i%colors.length]);const notes=data.notes.filter(n=>n.published&&n.category===c);const h=document.createElement('h3');h.textContent=c+'（'+notes.length+'枚）';const grid=document.createElement('div');grid.className='sticky-grid';for(const n of notes)grid.append(noteElement(n,categories));section.append(h,grid);shared.append(section)})
+ const previous=seenPublished;seenPublished=new Set(data.notes.filter(n=>n.published).map(n=>n.id));
+ categories.forEach((c,i)=>{const section=document.createElement('section');section.className='sticky-category';section.style.setProperty('--note-color',records[i].color);const notes=data.notes.filter(n=>n.published&&n.category===c);const h=document.createElement('h3');h.textContent=c+'（'+notes.length+'枚）';const grid=document.createElement('div');grid.className='sticky-grid';for(const n of notes){const card=noteElement(n,categories);if(previous&&!previous.has(n.id)){card.classList.add('sticky-new');const mark=document.createElement('small');mark.textContent='新着';mark.className='sticky-new-label';card.prepend(mark);setTimeout(()=>mark.remove(),5000)}grid.append(card)}section.append(h);if(teacher&&i>0){const tools=document.createElement('div');tools.className='category-tools';tools.append(makeButton('名前・色を変更',async()=>{const name=prompt('分類名',c);if(name===null)return;const color=prompt('色（#から始まる6桁のカラーコード）',records[i].color);if(color===null)return;if(!/^#[0-9a-f]{6}$/i.test(color))throw Error('色の形式を確認してください。');await rpc('edit_question_category',{p_room:room,p_old:c,p_name:name,p_color:color});boardKey=''}),makeButton('分類を削除',async()=>{if(!confirm('分類を削除しますか？ 付箋は未分類に戻ります。'))return;await rpc('remove_question_category',{p_room:room,p_name:c});boardKey=''}));const picker=document.createElement('input');picker.type='color';picker.value=records[i].color;picker.setAttribute('aria-label',c+'の色');picker.onchange=action(async()=>{await rpc('edit_question_category',{p_room:room,p_old:c,p_name:c,p_color:picker.value});boardKey=''});tools.prepend(picker);section.append(tools)}section.append(grid);shared.append(section)})
 }
 $('questionForm').onsubmit=action(async()=>{await rpc('submit_question',{p_room:room,p_body:$('questionBody').value,p_kind:$('questionKind').value,p_source:$('questionSource').value});$('questionForm').reset();boardKey='';qstatus('付箋を送りました。先生の公開を待ってね。')});
 $('categoryForm').onsubmit=action(async()=>{await rpc('add_question_category',{p_room:room,p_name:$('categoryName').value});$('categoryForm').reset();boardKey='';qstatus('分類を追加しました。')});
