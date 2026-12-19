@@ -1,0 +1,55 @@
+name: Database migration checks
+on:
+  push:
+    branches: ['dev/ver-0.5']
+  pull_request:
+    branches: ['dev/ver-0.5']
+permissions:
+  contents: read
+jobs:
+  migration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_PASSWORD: ci-only
+          POSTGRES_DB: shoka_test
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: ci-only
+      PGDATABASE: shoka_test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bootstrap isolated auth fixture
+        run: psql -X -v ON_ERROR_STOP=1 -f tests/db-bootstrap.sql
+      - name: Apply baseline
+        run: |
+          set -e
+          for f in supabase/00[1-4]_*.sql; do psql -X -v ON_ERROR_STOP=1 -f "$f"; done
+      - name: Seed legacy classroom
+        run: |
+          psql -X -v ON_ERROR_STOP=1 <<'SQL'
+          insert into auth.users(id) values ('00000000-0000-4000-8000-000000000001');
+          insert into public.teachers(user_id) values ('00000000-0000-4000-8000-000000000001');
+          insert into public.rooms(id,owner_id,title) values ('00000000-0000-4000-8000-000000000010','00000000-0000-4000-8000-000000000001','CI legacy');
+          SQL
+      - name: Apply development migrations
+        run: |
+          set -e
+          for f in supabase/00[5-9]_*.sql supabase/01[0-6]_*.sql; do psql -X -v ON_ERROR_STOP=1 -f "$f"; done
+      - name: Verify legacy room defaults
+        run: |
+          psql -X -v ON_ERROR_STOP=1 <<'SQL'
+          do $$ begin
+            if not exists(select 1 from public.rooms where id='00000000-0000-4000-8000-000000000010' and lesson_mode='travel' and lesson_minutes=45 and inquiry_topic is null) then
+              raise exception 'Legacy room migration failed';
+            end if;
+          end $$;
+          SQL
