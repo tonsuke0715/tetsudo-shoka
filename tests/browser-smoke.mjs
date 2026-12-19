@@ -16,12 +16,19 @@ for(const engine of [chromium,webkit]){
  await page.evaluate(()=>navigator.serviceWorker.ready);
  await page.reload();
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
- await context.setOffline(true);
+ // Simulate an unreachable origin without WebKit's offline emulation.
+ // The server is stopped by the test harness; verify actual fetch rejection.
+ const response=await page.request.post('http://127.0.0.1:8766/offline');
+ assert.equal(response.status(),200);
+ await assert.rejects(()=>page.request.get('http://127.0.0.1:8765/index.html',{timeout:3000}));
  await page.reload();
  assert.ok(await page.locator('body').isVisible());
  await page.goto('http://127.0.0.1:8765/classroom.html');
  await page.locator('#join').waitFor({state:'visible'});
  assert.deepEqual(errors,[]);
- console.log(engine.name()+': online shell and offline shell passed');
+ const resumed=await page.request.post('http://127.0.0.1:8766/online');assert.equal(resumed.status(),200);
+ await page.reload();await page.locator('#join').waitFor({state:'visible'});
+ assert.deepEqual(errors,[]);
+ console.log(engine.name()+': online, unreachable origin and recovery passed');
  }finally{await browser.close()}
 }
