@@ -36,10 +36,12 @@ async function restoreLesson(e,current){
  topic=topicCatalog.get(m.topic);if(!topic)throw Error('探究課題が見つかりません');
  }
  if(epoch!==e||room!==current)return null;
+ if(lessonMetaEpoch===e)return lessonMeta;
  lessonMeta={...m,topicDetail:topic};lessonMetaEpoch=e;
  $('screenTitle').textContent=teacher?'先生の授業管理':m.mode==='history'?'歴史を探究しよう':m.mode==='free'?'みんなで探究しよう':'みんなで予想しよう';
  $('lessonModeInfo').textContent=({travel:'鉄道旅行型',history:'歴史探究型',free:'自由設定型'})[m.mode]+' ／ '+m.minutes+'分'+(topic?' ／ '+(teacher?topic.label:'先生の課題提示を待とう'):'');
  if(m.mode!=='travel')$('pollPanel').hidden=true;
+ $('historyLoad').hidden=m.mode==='history';$('historyTopic').hidden=m.mode==='history';$('historyApply').hidden=m.mode==='history';$('historyDetail').hidden=m.mode==='history';$('t001Preset').hidden=m.mode==='history'&&m.topic!=='T001-shinbashi';
  const info=$('lessonModeInfo');const previous=$('historyMaterialPanel');if(previous)previous.remove();
  if(m.mode==='history'&&teacher){
  const panel=document.createElement('section');panel.id='historyMaterialPanel';const h=document.createElement('h2'),p=document.createElement('p');h.textContent='地域別教材（教師用）';p.textContent='教材台帳を読み込んでいます。';panel.append(h,p);info.after(panel);
