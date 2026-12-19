@@ -223,9 +223,10 @@ $('categoryForm').onsubmit=action(async()=>{await rpc('add_question_category',{p
 async function restoreParticipant(){
  let saved;try{saved=JSON.parse(sessionStorage.getItem(SESSION_KEY)||'null')}catch{return}
  if(!saved||typeof saved.refreshToken!=='string'||typeof saved.token!=='string'||!Number.isFinite(saved.expiresAt))return;
- token=saved.token;refreshToken=saved.refreshToken;expiresAt=saved.expiresAt;participantCode=typeof saved.code==='string'?saved.code:'';
+ $('forgetParticipant').hidden=false;token=saved.token;refreshToken=saved.refreshToken;expiresAt=saved.expiresAt;participantCode=typeof saved.code==='string'?saved.code:'';
  if(!code&&participantCode)$('code').value=participantCode;
  if($('code').value)await $('join').onsubmit();
 }
 window.addEventListener('online',()=>{if(room){refresh();refreshBoard()}});
+$('forgetParticipant').onclick=action(async()=>{if(!confirm('以前の参加記録に戻れなくなる可能性があります。別の参加者として開始しますか？'))return;clearSession();token='';refreshToken='';expiresAt=0;participantCode='';$('forgetParticipant').hidden=true;status('新しい参加者として参加できます。')});
 restoreParticipant();
