@@ -38,9 +38,10 @@
       "title": "汽車と電車はどう使い分けられたか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-01-05.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T004-kawasaki.md",
+      "preview": "kawasaki-daishi-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。模式図と資料候補。原史料未審査。"
     },
     {
       "id": "T005",
