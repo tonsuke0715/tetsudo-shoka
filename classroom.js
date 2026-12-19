@@ -56,6 +56,7 @@ async function restoreLesson(e,current){
  const ids=document.createElement('p');ids.textContent='関連資料候補：'+(lessonMeta.relatedSourceIds.join('、')||'未登録')+'。候補の登録だけでは児童に提示されません。';panel.append(ids);
 
  if(entry.id==='T001-shinbashi'&&entry.preview==='shimbashi-original-map-preview.html'){const link=document.createElement('a');link.href='shimbashi-original-map-preview.html';link.target='_blank';link.rel='noopener noreferrer';link.textContent='旧地図試作を開く（教師確認用）';panel.append(link);}
+ if(entry.id==='T003'&&entry.preview==='shinagawa-daiba-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='品川台場の探究教材を開く（成人模擬授業用）';panel.append(link);}
  if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
