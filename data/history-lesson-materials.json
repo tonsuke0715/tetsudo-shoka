@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "T001",
+      "verse": 1,
+      "title": "汽車による移動は何を変えたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T002",
+      "verse": 2,
+      "title": "赤穂事件はなぜ語り継がれたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T003",
+      "verse": 3,
+      "title": "海上の砲台はなぜ必要だったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T004",
+      "verse": 4,
+      "title": "汽車と電車はどう使い分けられたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T005",
+      "verse": 5,
+      "title": "港と鉄道はどう結びついたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T006",
+      "verse": 6,
+      "title": "なぜ鎌倉が政治の拠点になったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T007",
+      "verse": 7,
+      "title": "伝承をどう確かめるか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T008",
+      "verse": 8,
+      "title": "政治の中心の跡はなぜ残りにくいか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T009",
+      "verse": 9,
+      "title": "寺院と武家社会はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T010",
+      "verse": 10,
+      "title": "なぜ軍港が発達したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T011",
+      "verse": 11,
+      "title": "海水浴はいつ広まったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T012",
+      "verse": 12,
+      "title": "なぜ交通手段を乗り換えたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T013",
+      "verse": 13,
+      "title": "山地を鉄道はどう越えたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T014",
+      "verse": 14,
+      "title": "山の見え方は場所でどう変わるか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T015",
+      "verse": 15,
+      "title": "昔の高さの単位は何か",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T016",
+      "verse": 16,
+      "title": "鉄道と参詣はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T017",
+      "verse": 17,
+      "title": "海辺の地域はどう利用されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T018",
+      "verse": 18,
+      "title": "伝承と交通史をどう区別するか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T019",
+      "verse": 19,
+      "title": "名産品はなぜ生まれたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T020",
+      "verse": 20,
+      "title": "景勝地はどう形成されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T021",
+      "verse": 21,
+      "title": "峠の交通はどう変化したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T022",
+      "verse": 22,
+      "title": "地名伝承は何を伝えるか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T023",
+      "verse": 23,
+      "title": "交通の変化は仕事にどう影響したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T024",
+      "verse": 24,
+      "title": "伝説と史実はどう区別するか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T025",
+      "verse": 25,
+      "title": "河川は交通にどんな影響を与えたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T026",
+      "verse": 26,
+      "title": "湖と川はどうつながるか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T027",
+      "verse": 27,
+      "title": "土地利用はどう変わったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T028",
+      "verse": 28,
+      "title": "水上の鉄道はどう建設されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T029",
+      "verse": 29,
+      "title": "湖と海の波はなぜ違うか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T030",
+      "verse": 30,
+      "title": "参詣と鉄道はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T031",
+      "verse": 31,
+      "title": "人物伝承をどう確かめるか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T032",
+      "verse": 32,
+      "title": "工芸と街道はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T033",
+      "verse": 33,
+      "title": "歌の時代の価値観をどう読むか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T034",
+      "verse": 34,
+      "title": "災害の記憶はどう残るか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T035",
+      "verse": 35,
+      "title": "伝承は何を教えようとしたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T036",
+      "verse": 36,
+      "title": "なぜ関ヶ原が戦場となったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T037",
+      "verse": 37,
+      "title": "なぜ交通の分岐点となったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T038",
+      "verse": 38,
+      "title": "街道の名物はなぜ生まれたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T039",
+      "verse": 39,
+      "title": "景観はどう選ばれたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T040",
+      "verse": 40,
+      "title": "文学の伝承をどう検証するか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T041",
+      "verse": 41,
+      "title": "義仲の評価はどう形成されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T042",
+      "verse": 42,
+      "title": "湖上交通は何を運んだか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T043",
+      "verse": 43,
+      "title": "近江八景は何を表現するか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T044",
+      "verse": 44,
+      "title": "都の位置はなぜ変わったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T045",
+      "verse": 45,
+      "title": "人物の記憶は場所にどう残るか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T046",
+      "verse": 46,
+      "title": "駅と都市の関係はどう変わったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T047",
+      "verse": 47,
+      "title": "なぜ平安京が造られたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T048",
+      "verse": 48,
+      "title": "地形と都市はどう関係するか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T049",
+      "verse": 49,
+      "title": "寺社は都市でどんな役割を持つか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T050",
+      "verse": 50,
+      "title": "季節の観光はどう形成されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T051",
+      "verse": 51,
+      "title": "なぜ京都は水路を建設したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T052",
+      "verse": 52,
+      "title": "伝統産業はなぜ集積したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T053",
+      "verse": 53,
+      "title": "土産物と旅はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T054",
+      "verse": 54,
+      "title": "行幸の記憶はどう伝えられたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T055",
+      "verse": 55,
+      "title": "舟運と鉄道はどう変化したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T056",
+      "verse": 56,
+      "title": "駅の周囲はどう発展したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T057",
+      "verse": 57,
+      "title": "城の役割はなぜ変わったか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T058",
+      "verse": 58,
+      "title": "港の位置と役割はどう変化したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T059",
+      "verse": 59,
+      "title": "仏教の受容は社会をどう変えたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T060",
+      "verse": 60,
+      "title": "農地はどう都市化したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T061",
+      "verse": 61,
+      "title": "酒造と流通はどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T062",
+      "verse": 62,
+      "title": "港の国際的役割は何か",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T063",
+      "verse": 63,
+      "title": "海と山は都市形成にどう関係したか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T064",
+      "verse": 64,
+      "title": "明治期の人物評価はなぜ形成されたか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T065",
+      "verse": 65,
+      "title": "鉄道の恩恵は誰に及んだか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T066",
+      "verse": 66,
+      "title": "鉄道網の拡大は地域をどう結んだか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "preview": null,
+      "sourceIds": []
+    },
+    {
+      "id": "T001-shinbashi",
+      "verse": 1,
+      "title": "新橋停車場の立地",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-inquiry-T001-v8-build.md",
+      "preview": "shimbashi-original-map-preview.html",
+      "sourceIds": [],
+      "note": "旧試作への教師用リンク。改訂08-R1本体は未登録。"
+    },
+    {
+      "id": "T002-takanawa",
+      "verse": 2,
+      "title": "高輪築堤",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": null,
+      "preview": null,
+      "sourceIds": [
+        "S002",
+        "S003",
+        "S004",
+        "S005"
+      ],
+      "note": "資料候補のみ。既存教材の実ファイルとの対応は未確認。"
+    }
+  ]
+}
