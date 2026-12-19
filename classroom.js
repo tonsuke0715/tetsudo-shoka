@@ -48,6 +48,11 @@ async function restoreLesson(e,current){
  const entry=Array.isArray(d.entries)?d.entries.find(x=>x.id===m.topic):null;
  if(!entry){p.textContent='対応教材は準備中です。';return;}
  p.textContent=entry.title+'：史料審査中。児童向け公開不可。';
+ lessonMeta.relatedSourceIds=Array.isArray(entry.sourceIds)?entry.sourceIds.filter(x=>typeof x==='string'&&/^S[0-9]+$/.test(x)):[];
+ candidateKey='';
+ const registry=document.createElement('a');registry.href='source-registry.html';registry.target='_blank';registry.rel='noopener noreferrer';registry.textContent='歴史資料台帳を確認する（教師用）';panel.append(registry);
+ const ids=document.createElement('p');ids.textContent='関連資料候補：'+(lessonMeta.relatedSourceIds.join('、')||'未登録')+'。候補の登録だけでは児童に提示されません。';panel.append(ids);
+
  if(entry.id==='T001-shinbashi'&&entry.preview==='shimbashi-original-map-preview.html'){const link=document.createElement('a');link.href='shimbashi-original-map-preview.html';link.target='_blank';link.rel='noopener noreferrer';link.textContent='旧地図試作を開く（教師確認用）';panel.append(link);}
  if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  }).catch(()=>{if(epoch===e&&panel.isConnected)p.textContent='教材台帳を取得できません。';});
@@ -130,12 +135,16 @@ let candidateKey='';
 function drawCandidates(items){
  $('sourcePresentation').hidden=!teacher;
  if(!teacher)return;
- const key=JSON.stringify(items);if(key===candidateKey)return;candidateKey=key;
+ const related=lessonMeta?.mode==='history'?lessonMeta.relatedSourceIds:null;
+ const key=JSON.stringify([items,related]);if(key===candidateKey)return;candidateKey=key;
+ if(Array.isArray(related))items=[...items].sort((a,b)=>Number(related.includes(b.sourceId))-Number(related.includes(a.sourceId)));
  const out=$('sourceCandidates');out.replaceChildren();
  if(!items.length)out.textContent='審査済み資料はまだ登録されていません。';
+ if(Array.isArray(related)){const note=document.createElement('p');const count=items.filter(r=>related.includes(r.sourceId)).length;note.textContent='この課題に関連する審査済み資料箇所：'+count+'件。その他の審査済み資料も選択できます。';out.append(note);}
+
  for(const r of items){
  const d=document.createElement('details'),h=document.createElement('summary'),p=document.createElement('p');
- h.textContent=(r.presentedAt?'提示済み：':'未提示：')+r.title+' ／ '+r.position+' ／ 第'+r.sourceVersion+'版';p.textContent=r.kind+'：'+r.text;d.append(h,p);
+ h.textContent=(Array.isArray(related)&&related.includes(r.sourceId)?'関連資料 ／ ':'')+(r.presentedAt?'提示済み：':'未提示：')+r.title+' ／ '+r.position+' ／ 第'+r.sourceVersion+'版';p.textContent=r.kind+'：'+r.text;d.append(h,p);
  if(r.presentedAt){const meta=document.createElement('p');meta.textContent='提示時刻：'+new Date(r.presentedAt).toLocaleString('ja-JP')+' ／ 理由：'+(r.reason||'記録なし');d.append(meta)}
  else{const label=document.createElement('label'),reason=document.createElement('textarea');reason.maxLength=500;label.append(document.createTextNode('提示する理由（教師用・任意）'),reason);d.append(label,makeButton('この箇所を提示する',async()=>{if(!confirm('この資料を参加児童に提示しますか？ 提示履歴は残ります。'))return;await rpc('present_source_segment',{p_room:room,p_source:r.sourceId,p_version:r.sourceVersion,p_segment:r.segmentId,p_reason:reason.value});$('presentationStatus').textContent='資料を提示しました。';candidateKey=''}))}
  out.append(d);
