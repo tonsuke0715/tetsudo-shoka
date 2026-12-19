@@ -49,9 +49,10 @@
       "title": "港と鉄道はどう結びついたか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-01-05.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T005-yokohama.md",
+      "preview": "yokohama-port-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。公開解説確認済み、原史料未審査。"
     },
     {
       "id": "T006",
