@@ -57,3 +57,5 @@ jobs:
         run: psql -X -v ON_ERROR_STOP=1 -f tests/db-access.sql
       - name: Verify learning record privacy
         run: psql -X -v ON_ERROR_STOP=1 -f tests/db-privacy.sql
+      - name: Verify inquiry lifecycle and isolation
+        run: psql -X -v ON_ERROR_STOP=1 -f tests/db-inquiry-flow.sql
