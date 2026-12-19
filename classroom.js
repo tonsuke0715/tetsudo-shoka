@@ -40,6 +40,19 @@ async function restoreLesson(e,current){
  $('screenTitle').textContent=teacher?'先生の授業管理':m.mode==='history'?'歴史を探究しよう':m.mode==='free'?'みんなで探究しよう':'みんなで予想しよう';
  $('lessonModeInfo').textContent=({travel:'鉄道旅行型',history:'歴史探究型',free:'自由設定型'})[m.mode]+' ／ '+m.minutes+'分'+(topic?' ／ '+(teacher?topic.label:'先生の課題提示を待とう'):'');
  if(m.mode!=='travel')$('pollPanel').hidden=true;
+ const info=$('lessonModeInfo');const previous=$('historyMaterialPanel');if(previous)previous.remove();
+ if(m.mode==='history'&&teacher){
+ const panel=document.createElement('section');panel.id='historyMaterialPanel';const h=document.createElement('h2'),p=document.createElement('p');h.textContent='地域別教材（教師用）';p.textContent='教材台帳を読み込んでいます。';panel.append(h,p);info.after(panel);
+ fetch('data/history-lesson-materials.json').then(r=>{if(!r.ok)throw Error('教材台帳を取得できません');return r.json()}).then(d=>{
+ if(epoch!==e||room!==current||!panel.isConnected||!teacher)return;
+ const entry=Array.isArray(d.entries)?d.entries.find(x=>x.id===m.topic):null;
+ if(!entry){p.textContent='対応教材は準備中です。';return;}
+ p.textContent=entry.title+'：史料審査中。児童向け公開不可。';
+ if(entry.id==='T001-shinbashi'&&entry.preview==='shimbashi-original-map-preview.html'){const link=document.createElement('a');link.href='shimbashi-original-map-preview.html';link.target='_blank';link.rel='noopener noreferrer';link.textContent='旧地図試作を開く（教師確認用）';panel.append(link);}
+ if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
+ }).catch(()=>{if(epoch===e&&panel.isConnected)p.textContent='教材台帳を取得できません。';});
+ }
+
  return lessonMeta;
 }
 let refreshing=false;
@@ -187,7 +200,7 @@ const learningAnalysis=createAnalysis({root:$('analysisPanel'),rpc,action,getRoo
 const thinkingCanvas=createCanvas({root:$('canvasPanel'),rpc,action,getRoom:()=>room,isTeacher:()=>teacher});
 let boardKey='',boardRoom='',boardLoading=false,boardGeneration=0;
 const qstatus=t=>$('questionStatus').textContent=t;
-function resetBoard(){$('lessonModeInfo').textContent='';lessonMetaEpoch=-1;seededEpoch=-1;learningAnalysis.reset();thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
+function resetBoard(){$('historyMaterialPanel')?.remove();$('lessonModeInfo').textContent='';lessonMetaEpoch=-1;seededEpoch=-1;learningAnalysis.reset();thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
 async function refreshBoard(){
  if(!room||busy||boardLoading)return;
  if(boardRoom!==room){resetBoard();boardRoom=room}
