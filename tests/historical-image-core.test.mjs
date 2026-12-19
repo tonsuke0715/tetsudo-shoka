@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {allowedUrl,extractImages,canPublish,loadImages} from '../historical-image-core.mjs';
+const hosts=['dl.ndl.go.jp'], url='https://dl.ndl.go.jp/example.jpg';
+test('allowlist',()=>{assert.equal(allowedUrl(url,hosts),url);for(const u of ['http://dl.ndl.go.jp/a','https://evil.example/a','https://dl.ndl.go.jp.evil.example/a','https://user@dl.ndl.go.jp/a'])assert.equal(allowedUrl(u,hosts),null)});
+test('IIIF 2',()=>assert.deepEqual(extractImages({sequences:[{canvases:[{images:[{resource:{'@id':url}}]}]}]},hosts),[url]));
+test('IIIF 3',()=>assert.deepEqual(extractImages({items:[{items:[{items:[{body:{id:url}}]}]}]},hosts),[url]));
+test('empty manifest',()=>assert.deepEqual(extractImages({},hosts),[]));
+test('publication gate',()=>{assert.equal(canPublish({studentVisible:true,review:{image:true,rights:false,content:true}}),false);assert.equal(canPublish({studentVisible:true,review:{image:true,rights:true,content:true}}),true)});
+test('HTTP failure',async()=>{await assert.rejects(loadImages({manifestUrl:url,allowedHosts:hosts},async()=>({ok:false,status:404})),/HTTP 404/)});
+test('mock fetch',async()=>assert.deepEqual(await loadImages({manifestUrl:url,allowedHosts:hosts},async()=>({ok:true,json:async()=>({items:[{items:[{items:[{body:{id:url}}]}]}]})})),[url]));
