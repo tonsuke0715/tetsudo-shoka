@@ -47,6 +47,41 @@ $('showQR').onclick=action(async()=>{if(!teacher||!room||!invite)return;if(typeo
 $('hideQR').onclick=()=>$('qrDialog').close();
 $('endRoom').onclick=action(async()=>{if(!teacher||!room||!confirm('授業を終了し、新規参加と回答を停止しますか？ データは残ります。'))return;await rpc('end_my_classroom',{p_room:room});epoch++;clearInterval(timer);clearTimeout(revealTimer);room='';poll='';resetBoard();resultKey='';$('choices').replaceChildren();$('results').replaceChildren();$('pollPanel').hidden=true;$('create').hidden=false;$('backRooms').hidden=true;$('copyInvite').hidden=true;$('showQR').hidden=true;$('endRoom').hidden=true;$('invite').textContent='';$('lessonHeading').textContent='新しい授業を作る';await loadRooms();status('授業を終了しました。回答データは保存されています。')});
 
+let reflectionLoaded=false,reflectionKey='',reflectionSourceKey='';
+function resetReflection(){
+ reflectionLoaded=false;reflectionKey='';reflectionSourceKey='';$('reflectionPanel').hidden=true;$('reflectionForm').reset();$('reflectionSources').replaceChildren();$('reflectionInitial').replaceChildren();$('reflectionRecords').replaceChildren();$('reflectionStatus').textContent='';
+}
+function reflectionCard(parent,title,fields){
+ const card=document.createElement('section');card.className='result-card';const h=document.createElement('h3');h.textContent=title;card.append(h);
+ for(const [label,value] of fields){const p=document.createElement('p');p.textContent=label+'：'+(value||'記録なし');card.append(p)}parent.append(card);
+}
+function drawReflection(d,initial,items){
+ $('reflectionPanel').hidden=!d?.discussionAt;
+ $('openReflection').hidden=!teacher||!d?.discussionAt||!!d.reflectionAt;
+ $('closeReflection').hidden=!teacher||!d?.reflectionAt||!!d.closedAt;
+ $('reflectionForm').hidden=teacher||!d?.reflectionAt||!!d.closedAt;
+ if(!d?.discussionAt)return;
+ const mine=!teacher?d.records[0]:null,first=!teacher?initial?.records?.[0]:null;
+ if(!teacher&&!reflectionLoaded&&d.reflectionAt){
+ reflectionLoaded=true;const select=$('reflectionDecision');select.replaceChildren(...(first?['維持','修正','保留']:['初期記録なし']).map(x=>new Option(x,x)));
+ if(mine){select.value=mine.decision;$('reflectionThought').value=mine.thought;$('reflectionReason').value=mine.reason;$('reflectionInfluence').value=mine.influence;$('reflectionUncertainty').value=mine.uncertainty;}
+ }
+ const sk=JSON.stringify(items);
+ if(!teacher&&d.reflectionAt&&sk!==reflectionSourceKey){
+ const out=$('reflectionSources'),previous=new Set([...out.querySelectorAll('input:checked')].map(c=>c.value));
+ if(!reflectionSourceKey&&mine)for(const r of mine.refs)previous.add(JSON.stringify([r.sourceId,r.sourceVersion,r.segmentId]));
+ out.replaceChildren();for(const r of items){const label=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=JSON.stringify([r.sourceId,r.sourceVersion,r.segmentId]);c.checked=previous.has(c.value);label.append(c,document.createTextNode(r.title+' ／ '+r.position+'：'+r.text));out.append(label)}
+ if(!items.length)out.textContent='提示された資料はまだありません。';reflectionSourceKey=sk;
+ }
+ const key=JSON.stringify([d,first]);if(key===reflectionKey)return;reflectionKey=key;
+ const before=$('reflectionInitial'),out=$('reflectionRecords');before.replaceChildren();out.replaceChildren();
+ if(!teacher)reflectionCard(before,'授業のはじめの考え',first?[['考え',first.hypothesis],['理由',first.reason],['疑問',first.uncertainty]]:[['初期記録','未保存']]);
+ const p=document.createElement('p');p.textContent=(d.closedAt?'振り返りを締め切りました。':d.reflectionAt?'振り返りの時間です。':'先生が振り返りを始めるまで待とう。')+(teacher?' 保存済み '+d.records.length+'件':'');out.append(p);
+ for(const r of d.records){const pair=document.createElement('section');if(teacher)reflectionCard(pair,'授業のはじめの考え',r.initial?[['考え',r.initial.hypothesis],['理由',r.initial.reason]]:[['初期記録','未保存']]);reflectionCard(pair,'授業のおわりの考え',[['判断',r.decision],['考え',r.thought],['理由',r.reason],['参考になった考え',r.influence],['次の問い',r.uncertainty],['資料',r.refs.map(x=>x.sourceId+' 第'+x.sourceVersion+'版 '+x.segmentId).join('、')],['保存時刻',new Date(r.savedAt).toLocaleString('ja-JP')]]);out.append(pair)}
+}
+$('openReflection').onclick=action(async()=>{await rpc('set_reflection_phase',{p_room:room,p_close:false});});
+$('closeReflection').onclick=action(async()=>{if(!confirm('振り返りを締め切りますか？ 未保存の入力は記録されません。'))return;await rpc('set_reflection_phase',{p_room:room,p_close:true});});
+$('reflectionForm').onsubmit=action(async()=>{const refs=[...$('reflectionSources').querySelectorAll('input:checked')].map(c=>{const [sourceId,sourceVersion,segmentId]=JSON.parse(c.value);return {sourceId,sourceVersion,segmentId}});if(refs.length>20)throw Error('資料は20箇所までです。');await rpc('save_reflection',{p_room:room,p_decision:$('reflectionDecision').value,p_thought:$('reflectionThought').value,p_reason:$('reflectionReason').value,p_influence:$('reflectionInfluence').value,p_uncertainty:$('reflectionUncertainty').value,p_refs:refs});$('reflectionStatus').textContent='振り返りを保存しました。';});
 let candidateKey='';
 function drawCandidates(items){
  $('sourcePresentation').hidden=!teacher;
@@ -114,15 +149,15 @@ function clearRefs(){chosenRefs.clear();sourceKey='';drawSources(presented);}
 
 let boardKey='',boardRoom='',boardLoading=false,boardGeneration=0;
 const qstatus=t=>$('questionStatus').textContent=t;
-function resetBoard(){candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
+function resetBoard(){resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
 async function refreshBoard(){
  if(!room||busy||boardLoading)return;
  if(boardRoom!==room){resetBoard();boardRoom=room}
  const current=room,g=boardGeneration;boardLoading=true;
- try{const [data,items,refs,thinking,comments,candidates]=await Promise.all([rpc('read_question_board',{p_room:current}),rpc('read_presented_sources',{p_room:current}),rpc('read_question_source_refs',{p_room:current}),rpc('read_initial_thinking',{p_room:current}),rpc('read_discussion_comments',{p_room:current}),teacher?rpc('list_source_candidates',{p_room:current}):Promise.resolve([])]);if(room!==current||g!==boardGeneration||busy)return;
- drawCandidates(candidates);drawThinking(thinking,items);$('questionPanel').hidden=!teacher&&!!thinking&&!thinking.discussionAt;$('questionForm').hidden=teacher;$('categoryForm').hidden=!teacher;
+ try{const [data,items,refs,thinking,comments,candidates,reflection]=await Promise.all([rpc('read_question_board',{p_room:current}),rpc('read_presented_sources',{p_room:current}),rpc('read_question_source_refs',{p_room:current}),rpc('read_initial_thinking',{p_room:current}),rpc('read_discussion_comments',{p_room:current}),teacher?rpc('list_source_candidates',{p_room:current}):Promise.resolve([]),rpc('read_reflections',{p_room:current})]);if(room!==current||g!==boardGeneration||busy)return;
+ drawCandidates(candidates);drawThinking(thinking,items);drawReflection(reflection,thinking,items);$('questionPanel').hidden=!teacher&&!!thinking&&!thinking.discussionAt;$('questionForm').hidden=teacher;$('categoryForm').hidden=!teacher;
  drawSources(items);for(const n of data.notes){n.refs=refs.filter(r=>r.noteId===n.id);n.comments=comments.filter(c=>c.noteId===n.id)}const key=JSON.stringify([data,discussionOpen]);if(key!==boardKey){drawBoard(data);boardKey=key}
- }catch(e){if(room===current&&g===boardGeneration){$('sourcePresentation').hidden=true;$('thinkingPanel').hidden=true;$('questionPanel').hidden=false;$('questionForm').hidden=true;$('categoryForm').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();boardKey='';qstatus('疑問ボードを取得できません：'+e.message)}}finally{boardLoading=false}
+ }catch(e){if(room===current&&g===boardGeneration){$('reflectionPanel').hidden=true;$('sourcePresentation').hidden=true;$('thinkingPanel').hidden=true;$('questionPanel').hidden=false;$('questionForm').hidden=true;$('categoryForm').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();boardKey='';qstatus('疑問ボードを取得できません：'+e.message)}}finally{boardLoading=false}
 }
 function discussionElement(n){
  const section=document.createElement('section');section.className='discussion-comments';
