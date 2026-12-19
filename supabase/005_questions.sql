@@ -56,8 +56,13 @@ end; $$;
 create function public.delete_question(p_room uuid,p_note uuid) returns void
 language plpgsql security definer set search_path='' as $$
 begin
- if not public.question_board_owner(p_room) then raise exception 'Access denied'; end if;
- delete from public.questions where room_id=p_room and id=p_note;
+ if public.question_board_owner(p_room) then
+  delete from public.questions where room_id=p_room and id=p_note;
+ elsif public.question_board_member(p_room) then
+  delete from public.questions where room_id=p_room and id=p_note and user_id=auth.uid();
+ else
+  raise exception 'Access denied';
+ end if;
  if not found then raise exception 'Question not found'; end if;
 end; $$;
 revoke all on function public.question_board_owner(uuid),public.question_board_member(uuid),public.submit_question(uuid,text,text,text),public.read_question_board(uuid),public.add_question_category(uuid,text),public.moderate_question(uuid,uuid,text,boolean),public.delete_question(uuid,uuid) from public,anon,authenticated;
