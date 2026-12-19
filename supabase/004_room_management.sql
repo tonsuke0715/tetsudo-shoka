@@ -35,5 +35,13 @@ begin
 end; $;
 revoke all on function public.update_classroom_metadata(uuid,text,text,text),public.create_classroom_classified(text,text,text) from public,anon,authenticated;
 grant execute on function public.update_classroom_metadata(uuid,text,text,text),public.create_classroom_classified(text,text,text) to authenticated;
+create or replace function public.reopen_my_classroom(p_room uuid)
+returns void language plpgsql security definer set search_path='' as $
+begin
+ update public.rooms set active=true,expires_at=now()+interval '8 hours' where id=p_room and owner_id=auth.uid() and exists(select 1 from public.teachers where user_id=auth.uid());
+ if not found then raise exception 'Access denied'; end if;
+end; $;
+revoke all on function public.reopen_my_classroom(uuid) from public,anon,authenticated;
+grant execute on function public.reopen_my_classroom(uuid) to authenticated;
 commit;
 select proname from pg_proc join pg_namespace n on n.oid=pronamespace where n.nspname='public' and proname in ('list_my_classrooms','delete_my_classroom','update_classroom_metadata','create_classroom_classified') order by proname;
