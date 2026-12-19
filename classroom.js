@@ -4,12 +4,23 @@ import {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY} from './supabase-config.js';
 const $=id=>document.getElementById(id);
 let token='',room='',poll='',teacher=false,invite='',timer=null,busy=false,epoch=0;
 const status=s=>$('status').textContent=s;
-async function request(path,body,auth=false){const res=await fetch(SUPABASE_URL+path,{method:'POST',headers:{apikey:SUPABASE_PUBLISHABLE_KEY,'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(body)});const raw=await res.text();let data;try{data=JSON.parse(raw)}catch{data=raw}if(!res.ok)throw Error(data?.message||data?.msg||'通信に失敗しました');return data;}
+const SESSION_KEY='shoka-classroom-session-v1';
+let refreshToken='',expiresAt=0,refreshingAuth=null,participantCode='',signingOut=false;
+function storeSession(){if(teacher||!refreshToken)return;try{sessionStorage.setItem(SESSION_KEY,JSON.stringify({token,refreshToken,expiresAt,code:participantCode}))}catch{status('このブラウザでは再接続情報を保存できません。')}}
+function clearSession(){try{sessionStorage.removeItem(SESSION_KEY)}catch{}}
+function acceptSession(a){if(!a.access_token||!a.refresh_token)throw Error('認証情報を取得できませんでした。');token=a.access_token;refreshToken=a.refresh_token;expiresAt=Date.now()+Number(a.expires_in||3600)*1000;storeSession()}
+async function rawRequest(path,body,auth=false){
+ const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);
+ try{const res=await fetch(SUPABASE_URL+path,{method:'POST',signal:controller.signal,headers:{apikey:SUPABASE_PUBLISHABLE_KEY,'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(body)});const raw=await res.text();let data;try{data=JSON.parse(raw)}catch{data=raw}if(!res.ok){const e=Error(data?.message||data?.msg||'通信に失敗しました');e.status=res.status;throw e}return data}
+ catch(e){if(e.name==='AbortError')throw Error('通信がタイムアウトしました。保存結果を確認してから再操作してください。');throw e}finally{clearTimeout(timeout)}
+}
+async function ensureAuth(){if(signingOut)throw Error('ログアウト中です。');if(token&&Date.now()<expiresAt-60000)return;if(!refreshToken)throw Error('認証情報がありません。');if(!refreshingAuth){refreshingAuth=(async()=>{const a=await rawRequest('/auth/v1/token?grant_type=refresh_token',{refresh_token:refreshToken});if(signingOut)throw Error('ログアウト中です。');acceptSession(a)})().finally(()=>{refreshingAuth=null})}await refreshingAuth}
+async function request(path,body,auth=false){if(auth)await ensureAuth();return rawRequest(path,body,auth)}
 const rpc=(name,args)=>request('/rest/v1/rpc/'+name,args,true);
 function action(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;try{await fn()}catch(err){status(err.message)}finally{busy=false;if(room){refresh();refreshBoard()}}}}
 function enter(){ document.body.classList.toggle('teacher-mode',teacher);$('screenTitle').textContent=teacher?'先生の授業管理':'みんなで予想しよう';$('vote').hidden=teacher; $('entry').hidden=true;$('logout').hidden=false;$('teacherPanel').hidden=!teacher; }
-$('login').onsubmit=action(async()=>{const a=await request('/auth/v1/token?grant_type=password',{email:$('email').value,password:$('password').value});$('password').value='';token=a.access_token;teacher=true;enter();await loadRooms();status('授業を選ぶか、新しく作成してください。')});
-$('join').onsubmit=action(async()=>{if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test($('code').value.trim()))throw Error('参加コードを確認してください。');if(!token){const a=await request('/auth/v1/signup',{});token=a.access_token;}room=await rpc('join_classroom',{p_code:$('code').value.trim()});teacher=false;enter();status('参加しました。先生の問題を待っています。');start()});
+$('login').onsubmit=action(async()=>{const a=await request('/auth/v1/token?grant_type=password',{email:$('email').value,password:$('password').value});$('password').value='';teacher=true;clearSession();acceptSession(a);enter();await loadRooms();status('授業を選ぶか、新しく作成してください。')});
+$('join').onsubmit=action(async()=>{if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test($('code').value.trim()))throw Error('参加コードを確認してください。');teacher=false;participantCode=$('code').value.trim();if(!token&&!refreshToken){const a=await request('/auth/v1/signup',{});acceptSession(a);}room=await rpc('join_classroom',{p_code:participantCode});storeSession();enter();status('参加しました。先生の問題を待っています。');start()});
 $('create').onsubmit=action(async()=>{if(!room){const a=await rpc('create_classroom_classified',{p_title:$('roomTitle').value,p_class:$('className').value,p_subject:$('subjectName').value});room=a.room_id;invite=new URL('classroom.html',location.href);invite.searchParams.set('join',a.join_code);$('invite').textContent=invite.href;$('copyInvite').hidden=false;$('showQR').hidden=false;$('endRoom').hidden=false;}poll=await rpc('create_poll',{p_room:room,p_prompt:'新橋から神戸まで、汽車で何日かかるかな？',p_options:['1日以内','2〜3日','1週間くらい','2週間以上']});$('create').hidden=true;$('roomListPanel').hidden=true;$('backRooms').hidden=false;$('lessonHeading').textContent=$('roomTitle').value;status('授業を作成しました。');start()});
 $('copyInvite').onclick=action(async()=>{await navigator.clipboard.writeText(invite.href);status('参加リンクをコピーしました。')});
 function start(){clearInterval(timer);refresh();refreshBoard();timer=setInterval(()=>{refresh();refreshBoard()},3000)}
@@ -17,7 +28,7 @@ let refreshing=false;
 async function refresh(){if(refreshing||busy||!room)return;refreshing=true;const e=epoch;try{if(!poll){const p=await rpc('list_room_polls',{p_room:room});if(e!==epoch||!p.length)return;poll=p[0].id}const d=await rpc('poll_results',{p_poll:poll});if(e!==epoch)return;render(d)}catch(err){if(e===epoch){status(err.message);if(!teacher){$('send').disabled=true;}}}finally{refreshing=false}}
 function render(d){$('teacherStats').hidden=!teacher;$('pollState').textContent=d.accepting?'回答受付中':d.published?'結果公開中':'回答締切';if(teacher){$('responseCount').textContent=(d.counts||[]).reduce((a,b)=>a+b,0)+'人';$('visibility').textContent=d.published?'公開済み':'未公開';$('project').disabled=!d.published;}$('pollPanel').hidden=false;$('prompt').textContent=d.prompt;$('controls').hidden=!teacher;$('publish').disabled=d.published;$('closePoll').disabled=!d.accepting;const choices=$('choices');if(!choices.children.length){d.options.forEach((o,i)=>{const label=document.createElement('label'),input=document.createElement('input');input.type='radio';input.name='choice';input.value=i+1;input.required=true;label.append(input,document.createTextNode(o));choices.append(label)})}const locked=d.my_choice!=null||!d.accepting;choices.querySelectorAll('input').forEach(i=>{i.disabled=locked;if(d.my_choice!=null)i.checked=Number(i.value)===d.my_choice});$('send').disabled=locked;$('mine').textContent=d.my_choice!=null?'あなたの予想：'+d.options[d.my_choice-1]:d.accepting?'':'回答は締め切られました。';renderResults(d);$('publish').onclick=action(async()=>{await rpc('set_poll_state',{p_poll:poll,p_accepting:false,p_published:true});await refresh()});$('closePoll').onclick=action(async()=>{await rpc('set_poll_state',{p_poll:poll,p_accepting:false,p_published:d.published});await refresh()})}
 $('vote').onsubmit=action(async()=>{const choice=Number(new FormData($('vote')).get('choice'));if(!choice)return;await rpc('submit_vote',{p_poll:poll,p_choice:choice});const d=await rpc('poll_results',{p_poll:poll});render(d);status(d.my_choice===choice?'予想を送信しました。':'登録済みの予想を表示しています。')});
-$('logout').onclick=action(async()=>{epoch++;clearInterval(timer);clearTimeout(revealTimer);try{if(token)await request('/auth/v1/logout',{},true)}finally{location.href='classroom.html'}});
+$('logout').onclick=action(async()=>{epoch++;clearInterval(timer);clearTimeout(revealTimer);signingOut=true;clearSession();try{if(token)await rawRequest('/auth/v1/logout',{},true)}finally{token='';refreshToken='';location.href='classroom.html'}});
 const code=new URLSearchParams(location.search).get('join');if(code)$('code').value=code;
 
 let resultKey='', revealTimer=null, revealing=false;
@@ -208,3 +219,13 @@ function drawBoard(data){
 }
 $('questionForm').onsubmit=action(async()=>{await rpc('submit_question_with_refs',{p_room:room,p_body:$('questionBody').value,p_kind:$('questionKind').value,p_source:$('questionSource').value,p_refs:[...chosenRefs.values()]});$('questionForm').reset();clearRefs();boardKey='';qstatus('付箋を送りました。先生の公開を待ってね。')});
 $('categoryForm').onsubmit=action(async()=>{await rpc('add_question_category',{p_room:room,p_name:$('categoryName').value});$('categoryForm').reset();boardKey='';qstatus('分類を追加しました。')});
+
+async function restoreParticipant(){
+ let saved;try{saved=JSON.parse(sessionStorage.getItem(SESSION_KEY)||'null')}catch{return}
+ if(!saved||typeof saved.refreshToken!=='string'||typeof saved.token!=='string'||!Number.isFinite(saved.expiresAt))return;
+ token=saved.token;refreshToken=saved.refreshToken;expiresAt=saved.expiresAt;participantCode=typeof saved.code==='string'?saved.code:'';
+ if(!code&&participantCode)$('code').value=participantCode;
+ if($('code').value)await $('join').onsubmit();
+}
+window.addEventListener('online',()=>{if(room){refresh();refreshBoard()}});
+restoreParticipant();
