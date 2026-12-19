@@ -1,0 +1,1097 @@
+{
+  "schemaVersion": 1,
+  "source": "https://ja.wikisource.org/w/index.php?title=鉄道唱歌/東海道篇&oldid=244337",
+  "bibliography": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00168/index.html",
+  "status": "draft",
+  "note": "翻刻からの暫定索引。表記を一部現代化。問いは独自案。史実・語義・原画像・利用条件未審査。全件非公開。",
+  "records": [
+    {
+      "id": "T001",
+      "verse": 1,
+      "terms": [
+        "新橋",
+        "愛宕山"
+      ],
+      "questionCandidate": "汽車による移動は何を変えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T002",
+      "verse": 2,
+      "terms": [
+        "高輪",
+        "泉岳寺",
+        "四十七士"
+      ],
+      "questionCandidate": "赤穂事件はなぜ語り継がれたか",
+      "relatedTopics": [
+        "高輪築堤（既存教材を維持）"
+      ],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T003",
+      "verse": 3,
+      "terms": [
+        "品川台場",
+        "上総",
+        "房州"
+      ],
+      "questionCandidate": "海上の砲台はなぜ必要だったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T004",
+      "verse": 4,
+      "terms": [
+        "大森の梅",
+        "川崎",
+        "大師河原",
+        "電気鉄道"
+      ],
+      "questionCandidate": "汽車と電車はどう使い分けられたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T005",
+      "verse": 5,
+      "terms": [
+        "鶴見",
+        "神奈川",
+        "横浜港"
+      ],
+      "questionCandidate": "港と鉄道はどう結びついたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T006",
+      "verse": 6,
+      "terms": [
+        "大船",
+        "横須賀",
+        "鎌倉",
+        "鶴岡",
+        "源氏"
+      ],
+      "questionCandidate": "なぜ鎌倉が政治の拠点になったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T007",
+      "verse": 7,
+      "terms": [
+        "八幡宮",
+        "大イチョウ",
+        "公暁"
+      ],
+      "questionCandidate": "伝承をどう確かめるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T008",
+      "verse": 8,
+      "terms": [
+        "頼朝",
+        "幕府跡",
+        "石碑"
+      ],
+      "questionCandidate": "政治の中心の跡はなぜ残りにくいか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T009",
+      "verse": 9,
+      "terms": [
+        "円覚寺",
+        "建長寺",
+        "大仏",
+        "星月夜",
+        "片瀬",
+        "腰越",
+        "江の島"
+      ],
+      "questionCandidate": "寺院と武家社会はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T010",
+      "verse": 10,
+      "terms": [
+        "逗子",
+        "横須賀",
+        "ドック",
+        "軍艦"
+      ],
+      "questionCandidate": "なぜ軍港が発達したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T011",
+      "verse": 11,
+      "terms": [
+        "相模",
+        "馬入川",
+        "大磯",
+        "海水浴"
+      ],
+      "questionCandidate": "海水浴はいつ広まったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T012",
+      "verse": 12,
+      "terms": [
+        "国府津",
+        "電車",
+        "酒匂",
+        "小田原",
+        "箱根八里"
+      ],
+      "questionCandidate": "なぜ交通手段を乗り換えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。"
+    },
+    {
+      "id": "T013",
+      "verse": 13,
+      "terms": [
+        "山北",
+        "小山",
+        "隧道",
+        "鉄橋"
+      ],
+      "questionCandidate": "山地を鉄道はどう越えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T014",
+      "verse": 14,
+      "terms": [
+        "富士山",
+        "雪",
+        "雲"
+      ],
+      "questionCandidate": "山の見え方は場所でどう変わるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T015",
+      "verse": 15,
+      "terms": [
+        "御殿場",
+        "登山",
+        "尺",
+        "十三州"
+      ],
+      "questionCandidate": "昔の高さの単位は何か",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T016",
+      "verse": 16,
+      "terms": [
+        "三島",
+        "豆相線",
+        "官幣大社"
+      ],
+      "questionCandidate": "鉄道と参詣はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T017",
+      "verse": 17,
+      "terms": [
+        "沼津",
+        "牛伏",
+        "我入道",
+        "桃"
+      ],
+      "questionCandidate": "海辺の地域はどう利用されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T018",
+      "verse": 18,
+      "terms": [
+        "平家",
+        "富士川",
+        "身延の舟"
+      ],
+      "questionCandidate": "伝承と交通史をどう区別するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T019",
+      "verse": 19,
+      "terms": [
+        "興津鯛",
+        "清見寺",
+        "清水",
+        "江尻",
+        "久能山"
+      ],
+      "questionCandidate": "名産品はなぜ生まれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T020",
+      "verse": 20,
+      "terms": [
+        "三保松原",
+        "田子の浦",
+        "富士山"
+      ],
+      "questionCandidate": "景勝地はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T021",
+      "verse": 21,
+      "terms": [
+        "駿州",
+        "静岡",
+        "阿部川",
+        "宇津ノ谷"
+      ],
+      "questionCandidate": "峠の交通はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T022",
+      "verse": 22,
+      "terms": [
+        "草薙剣",
+        "焼津"
+      ],
+      "questionCandidate": "地名伝承は何を伝えるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T023",
+      "verse": 23,
+      "terms": [
+        "藤枝",
+        "島田",
+        "大井川",
+        "川越し"
+      ],
+      "questionCandidate": "交通の変化は仕事にどう影響したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T024",
+      "verse": 24,
+      "terms": [
+        "小夜の中山",
+        "夜泣石",
+        "隧道"
+      ],
+      "questionCandidate": "伝説と史実はどう区別するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T025",
+      "verse": 25,
+      "terms": [
+        "掛川",
+        "袋井",
+        "中泉",
+        "天竜川"
+      ],
+      "questionCandidate": "河川は交通にどんな影響を与えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T026",
+      "verse": 26,
+      "terms": [
+        "諏訪湖",
+        "氷",
+        "天竜川"
+      ],
+      "questionCandidate": "湖と川はどうつながるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T027",
+      "verse": 27,
+      "terms": [
+        "浜松",
+        "舞坂",
+        "菜種"
+      ],
+      "questionCandidate": "土地利用はどう変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T028",
+      "verse": 28,
+      "terms": [
+        "浜名湖",
+        "橋"
+      ],
+      "questionCandidate": "水上の鉄道はどう建設されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T029",
+      "verse": 29,
+      "terms": [
+        "入海",
+        "富士山",
+        "遠州灘"
+      ],
+      "questionCandidate": "湖と海の波はなぜ違うか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。"
+    },
+    {
+      "id": "T030",
+      "verse": 30,
+      "terms": [
+        "豊橋",
+        "豊川稲荷",
+        "蒲郡"
+      ],
+      "questionCandidate": "参詣と鉄道はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T031",
+      "verse": 31,
+      "terms": [
+        "岡崎",
+        "家康",
+        "矢矧橋",
+        "藤吉郎"
+      ],
+      "questionCandidate": "人物伝承をどう確かめるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T032",
+      "verse": 32,
+      "terms": [
+        "鳴海絞り",
+        "大高",
+        "桶狭間"
+      ],
+      "questionCandidate": "工芸と街道はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T033",
+      "verse": 33,
+      "terms": [
+        "熱田",
+        "三種の神器",
+        "草薙剣",
+        "四千万"
+      ],
+      "questionCandidate": "歌の時代の価値観をどう読むか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T034",
+      "verse": 34,
+      "terms": [
+        "名古屋城",
+        "金鯱",
+        "岐阜",
+        "地震",
+        "鵜飼"
+      ],
+      "questionCandidate": "災害の記憶はどう残るか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T035",
+      "verse": 35,
+      "terms": [
+        "養老の滝",
+        "大垣",
+        "孝子"
+      ],
+      "questionCandidate": "伝承は何を教えようとしたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T036",
+      "verse": 36,
+      "terms": [
+        "関ヶ原",
+        "徳川",
+        "伊吹山"
+      ],
+      "questionCandidate": "なぜ関ヶ原が戦場となったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T037",
+      "verse": 37,
+      "terms": [
+        "琵琶湖",
+        "米原",
+        "北陸道"
+      ],
+      "questionCandidate": "なぜ交通の分岐点となったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T038",
+      "verse": 38,
+      "terms": [
+        "彦根",
+        "井伊の城",
+        "草津",
+        "姥が餅"
+      ],
+      "questionCandidate": "街道の名物はなぜ生まれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T039",
+      "verse": 39,
+      "terms": [
+        "近江",
+        "琵琶湖",
+        "八景"
+      ],
+      "questionCandidate": "景観はどう選ばれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T040",
+      "verse": 40,
+      "terms": [
+        "瀬田の長橋",
+        "石山観音",
+        "紫式部"
+      ],
+      "questionCandidate": "文学の伝承をどう検証するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。"
+    },
+    {
+      "id": "T041",
+      "verse": 41,
+      "terms": [
+        "粟津",
+        "朝日将軍義仲"
+      ],
+      "questionCandidate": "義仲の評価はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T042",
+      "verse": 42,
+      "terms": [
+        "比良山",
+        "矢走",
+        "帆船"
+      ],
+      "questionCandidate": "湖上交通は何を運んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T043",
+      "verse": 43,
+      "terms": [
+        "堅田",
+        "三井の鐘",
+        "唐崎の松"
+      ],
+      "questionCandidate": "近江八景は何を表現するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T044",
+      "verse": 44,
+      "terms": [
+        "志賀",
+        "都跡",
+        "逢坂山"
+      ],
+      "questionCandidate": "都の位置はなぜ変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T045",
+      "verse": 45,
+      "terms": [
+        "大石良雄",
+        "山科",
+        "伏見稲荷"
+      ],
+      "questionCandidate": "人物の記憶は場所にどう残るか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T046",
+      "verse": 46,
+      "terms": [
+        "東寺",
+        "七条駅",
+        "駅夫"
+      ],
+      "questionCandidate": "駅と都市の関係はどう変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T047",
+      "verse": 47,
+      "terms": [
+        "桓武天皇",
+        "清涼殿",
+        "紫宸殿"
+      ],
+      "questionCandidate": "なぜ平安京が造られたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T048",
+      "verse": 48,
+      "terms": [
+        "東山",
+        "嵐山",
+        "加茂川",
+        "桂川"
+      ],
+      "questionCandidate": "地形と都市はどう関係するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T049",
+      "verse": 49,
+      "terms": [
+        "祇園",
+        "清水",
+        "知恩院",
+        "吉田",
+        "黒谷",
+        "真如堂",
+        "加茂の宮"
+      ],
+      "questionCandidate": "寺社は都市でどんな役割を持つか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T050",
+      "verse": 50,
+      "terms": [
+        "四条橋",
+        "銀閣寺",
+        "嵯峨",
+        "御室",
+        "高雄山"
+      ],
+      "questionCandidate": "季節の観光はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T051",
+      "verse": 51,
+      "terms": [
+        "琵琶湖疏水",
+        "南禅寺",
+        "舟"
+      ],
+      "questionCandidate": "なぜ京都は水路を建設したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T052",
+      "verse": 52,
+      "terms": [
+        "西陣織",
+        "友禅染"
+      ],
+      "questionCandidate": "伝統産業はなぜ集積したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T053",
+      "verse": 53,
+      "terms": [
+        "扇",
+        "おしろい",
+        "京都紅",
+        "鷺しらず"
+      ],
+      "questionCandidate": "土産物と旅はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T054",
+      "verse": 54,
+      "terms": [
+        "山崎",
+        "淀川",
+        "男山",
+        "先帝"
+      ],
+      "questionCandidate": "行幸の記憶はどう伝えられたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T055",
+      "verse": 55,
+      "terms": [
+        "淀川の川舟",
+        "汽車"
+      ],
+      "questionCandidate": "舟運と鉄道はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T056",
+      "verse": 56,
+      "terms": [
+        "茨木",
+        "吹田",
+        "大阪",
+        "梅田"
+      ],
+      "questionCandidate": "駅の周囲はどう発展したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T057",
+      "verse": 57,
+      "terms": [
+        "三府",
+        "大阪",
+        "豊太閤",
+        "城",
+        "師団"
+      ],
+      "questionCandidate": "城の役割はなぜ変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T058",
+      "verse": 58,
+      "terms": [
+        "難波津",
+        "高津宮",
+        "安治川口"
+      ],
+      "questionCandidate": "港の位置と役割はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T059",
+      "verse": 59,
+      "terms": [
+        "四天王寺",
+        "五重塔",
+        "仏法"
+      ],
+      "questionCandidate": "仏教の受容は社会をどう変えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T060",
+      "verse": 60,
+      "terms": [
+        "菜種畑",
+        "神崎川"
+      ],
+      "questionCandidate": "農地はどう都市化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T061",
+      "verse": 61,
+      "terms": [
+        "神崎",
+        "有馬",
+        "池田",
+        "伊丹",
+        "酒"
+      ],
+      "questionCandidate": "酒造と流通はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T062",
+      "verse": 62,
+      "terms": [
+        "神戸",
+        "五港",
+        "外国汽船",
+        "瀬戸内"
+      ],
+      "questionCandidate": "港の国際的役割は何か",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T063",
+      "verse": 63,
+      "terms": [
+        "和田岬",
+        "布引の滝"
+      ],
+      "questionCandidate": "海と山は都市形成にどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T064",
+      "verse": 64,
+      "terms": [
+        "楠公",
+        "湊川",
+        "石碑"
+      ],
+      "questionCandidate": "明治期の人物評価はなぜ形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T065",
+      "verse": 65,
+      "terms": [
+        "五十三次",
+        "神戸",
+        "汽車の恩"
+      ],
+      "questionCandidate": "鉄道の恩恵は誰に及んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    },
+    {
+      "id": "T066",
+      "verse": 66,
+      "terms": [
+        "山陽道",
+        "乗換"
+      ],
+      "questionCandidate": "鉄道網の拡大は地域をどう結んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": ""
+    }
+  ]
+}
