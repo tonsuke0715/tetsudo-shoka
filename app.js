@@ -1,0 +1,16 @@
+'use strict';
+const $=id=>document.getElementById(id), key='tetsudo-shoka-v01';
+const defaults={categories:['未分類','地形・自然','産業・交通','昔と今','人々の暮らし'],questions:[]};
+let state=structuredClone(defaults);
+try{const raw=localStorage.getItem(key);if(raw){const parsed=JSON.parse(raw);if(Array.isArray(parsed.categories)&&Array.isArray(parsed.questions))state=parsed;}}catch(e){console.warn(e);}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));return true;}catch(e){alert('端末への保存に失敗しました。画面を閉じる前にCSVを保存してください。');return false;}}
+function el(tag,text){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;}
+function view(id){for(const name of ['home','student','teacher'])$(name).hidden=name!==id;if(id==='teacher')render();}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>view(b.dataset.view)));
+['東海道編','山陽・九州編','奥州・磐城編','北陸編','関西・参宮・南海編'].forEach((name,i)=>{const a=el('article');a.append(el('h3','第'+(i+1)+'集 '+name));const b=el('button',i===0?'旅を始める':'準備中');b.disabled=i!==0;b.onclick=()=>view('student');a.append(b);$('routes').append(a);});
+for(const id of ['past','now'])$(id).onchange=()=>$(id+'Map').hidden=!$(id).checked;
+$('questionForm').onsubmit=e=>{e.preventDefault();const q=$('question').value.trim();if(!q)return;state.questions.push({id:crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random(),text:q,reaction:$('reaction').value,category:'未分類',source:'東海道編 第1番・路線比較',created:new Date().toISOString()});const ok=save();$('question').value='';$('status').textContent=ok?'この端末の疑問ボードに記録しました。':'画面内に記録しました（永続保存失敗）。';};
+$('categoryForm').onsubmit=e=>{e.preventDefault();const name=$('category').value.trim();if(name&&!state.categories.includes(name)){state.categories.push(name);save();render();}$('category').value='';};
+function render(){$('count').textContent=state.questions.length+'件の疑問';$('board').replaceChildren();for(const category of state.categories){const col=el('section');col.className='column';col.append(el('h3',category));for(const q of state.questions.filter(q=>q.category===category)){const card=el('div');card.className='sticky';card.append(el('small',q.reaction),el('p',q.text),el('small',q.source));const sel=el('select');sel.setAttribute('aria-label','疑問の分類');for(const c of state.categories){const o=el('option',c);o.value=c;sel.append(o);}sel.value=q.category;sel.onchange=()=>{q.category=sel.value;save();render();};const del=el('button','削除');del.onclick=()=>{if(confirm('この疑問を削除しますか？')){state.questions=state.questions.filter(x=>x.id!==q.id);save();render();}};card.append(sel,del);col.append(card);}$('board').append(col);}}
+$('export').onclick=()=>{const quote=v=>{let s=String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};const rows=[['疑問','反応','カテゴリ','資料','記録日時'],...state.questions.map(q=>[q.text,q.reaction,q.category,q.source,q.created])];const url=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=el('a');a.href=url;a.download='questions.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn);
