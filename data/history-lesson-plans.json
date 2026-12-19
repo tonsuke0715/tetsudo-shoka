@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 1,
+  "phases": [
+    {
+      "title": "導入",
+      "minutes": 5,
+      "action": "中心発問を共有する"
+    },
+    {
+      "title": "個人思考",
+      "minutes": 7,
+      "action": "初期仮説と理由を記録する"
+    },
+    {
+      "title": "資料探究",
+      "minutes": 10,
+      "action": "史料の年代・内容・限界を確認する"
+    },
+    {
+      "title": "討論",
+      "minutes": 12,
+      "action": "根拠と異なる解釈を比較する"
+    },
+    {
+      "title": "再検討",
+      "minutes": 6,
+      "action": "追加資料で仮説を検討する"
+    },
+    {
+      "title": "振り返り",
+      "minutes": 5,
+      "action": "維持・修正・保留と理由を記録する"
+    }
+  ],
+  "evaluation": [
+    "資料の具体的指摘",
+    "事実と推論の区別",
+    "時系列の理解",
+    "他者の根拠への応答",
+    "再考の理由"
+  ],
+  "plans": [
+    {
+      "id": "T001",
+      "title": "汽車による移動は何を変えたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T002",
+      "title": "赤穂事件はなぜ語り継がれたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T003",
+      "title": "海上の砲台はなぜ必要だったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T004",
+      "title": "汽車と電車はどう使い分けられたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T005",
+      "title": "港と鉄道はどう結びついたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T006",
+      "title": "なぜ鎌倉が政治の拠点になったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T007",
+      "title": "伝承をどう確かめるか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T008",
+      "title": "政治の中心の跡はなぜ残りにくいか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T009",
+      "title": "寺院と武家社会はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T010",
+      "title": "なぜ軍港が発達したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T011",
+      "title": "海水浴はいつ広まったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T012",
+      "title": "なぜ交通手段を乗り換えたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T013",
+      "title": "山地を鉄道はどう越えたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T014",
+      "title": "山の見え方は場所でどう変わるか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T015",
+      "title": "昔の高さの単位は何か",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T016",
+      "title": "鉄道と参詣はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T017",
+      "title": "海辺の地域はどう利用されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T018",
+      "title": "伝承と交通史をどう区別するか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T019",
+      "title": "名産品はなぜ生まれたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T020",
+      "title": "景勝地はどう形成されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T021",
+      "title": "峠の交通はどう変化したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T022",
+      "title": "地名伝承は何を伝えるか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T023",
+      "title": "交通の変化は仕事にどう影響したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T024",
+      "title": "伝説と史実はどう区別するか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T025",
+      "title": "河川は交通にどんな影響を与えたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T026",
+      "title": "湖と川はどうつながるか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T027",
+      "title": "土地利用はどう変わったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T028",
+      "title": "水上の鉄道はどう建設されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T029",
+      "title": "湖と海の波はなぜ違うか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T030",
+      "title": "参詣と鉄道はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T031",
+      "title": "人物伝承をどう確かめるか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T032",
+      "title": "工芸と街道はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T033",
+      "title": "歌の時代の価値観をどう読むか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T034",
+      "title": "災害の記憶はどう残るか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T035",
+      "title": "伝承は何を教えようとしたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T036",
+      "title": "なぜ関ヶ原が戦場となったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T037",
+      "title": "なぜ交通の分岐点となったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T038",
+      "title": "街道の名物はなぜ生まれたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T039",
+      "title": "景観はどう選ばれたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T040",
+      "title": "文学の伝承をどう検証するか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T041",
+      "title": "義仲の評価はどう形成されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T042",
+      "title": "湖上交通は何を運んだか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T043",
+      "title": "近江八景は何を表現するか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T044",
+      "title": "都の位置はなぜ変わったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T045",
+      "title": "人物の記憶は場所にどう残るか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T046",
+      "title": "駅と都市の関係はどう変わったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T047",
+      "title": "なぜ平安京が造られたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T048",
+      "title": "地形と都市はどう関係するか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T049",
+      "title": "寺社は都市でどんな役割を持つか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T050",
+      "title": "季節の観光はどう形成されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T051",
+      "title": "なぜ京都は水路を建設したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T052",
+      "title": "伝統産業はなぜ集積したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T053",
+      "title": "土産物と旅はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T054",
+      "title": "行幸の記憶はどう伝えられたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T055",
+      "title": "舟運と鉄道はどう変化したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T056",
+      "title": "駅の周囲はどう発展したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T057",
+      "title": "城の役割はなぜ変わったか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T058",
+      "title": "港の位置と役割はどう変化したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T059",
+      "title": "仏教の受容は社会をどう変えたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T060",
+      "title": "農地はどう都市化したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T061",
+      "title": "酒造と流通はどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T062",
+      "title": "港の国際的役割は何か",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T063",
+      "title": "海と山は都市形成にどう関係したか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T064",
+      "title": "明治期の人物評価はなぜ形成されたか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T065",
+      "title": "鉄道の恩恵は誰に及んだか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T066",
+      "title": "鉄道網の拡大は地域をどう結んだか",
+      "status": "draft",
+      "specific": false,
+      "goal": "資料に基づいて中心発問を検討し、事実と推論を区別して考えを再検討する。",
+      "sourceOrder": [],
+      "responses": [],
+      "note": "共通授業骨格のみ。地域固有の史料・児童の反応は未設計。"
+    },
+    {
+      "id": "T001-shinbashi",
+      "title": "新橋停車場の立地",
+      "status": "draft",
+      "specific": true,
+      "goal": "新橋の立地条件と開業後の変化を区別し、複数の仮説を資料に基づき検討する。",
+      "sourceOrder": [
+        "現在・江戸・明治の地図",
+        "土地・水運・居留地・市街地の資料",
+        "開業後の統計（時系列の再検討）"
+      ],
+      "responses": [
+        "広い土地が必要だったのではないか",
+        "船で物資を運べたのではないか",
+        "開業後の発展だけでは選定理由は分からない"
+      ],
+      "note": "改訂08-R1の暫定指導案。史料・権利審査前。"
+    },
+    {
+      "id": "T002-takanawa",
+      "title": "高輪築堤",
+      "status": "draft",
+      "specific": true,
+      "goal": "海上ルートの選択を土地利用・行政調整・建設条件から検討する。",
+      "sourceOrder": [
+        "海上鉄道の景観資料",
+        "陸上と海上の位置関係",
+        "行政文書・発掘資料の候補"
+      ],
+      "responses": [
+        "陸地に線路を敷けなかったのではないか",
+        "海上工事にも費用や技術が必要ではないか"
+      ],
+      "note": "暫定案。史料の内容と提示順は要審査。"
+    }
+  ]
+}
