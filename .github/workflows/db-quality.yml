@@ -53,3 +53,5 @@ jobs:
             end if;
           end $$;
           SQL
+      - name: Verify classroom access boundaries
+        run: psql -X -v ON_ERROR_STOP=1 -f tests/db-access.sql
