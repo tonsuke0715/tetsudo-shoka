@@ -24,3 +24,4 @@ jobs:
           trap 'kill "$server"' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/index.html >/dev/null && break; sleep 1; done
           node tests/browser-smoke.mjs
+          node tests/browser-classroom.mjs
