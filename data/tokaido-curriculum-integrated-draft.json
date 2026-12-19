@@ -1,0 +1,3032 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "status": "draft",
+  "note": "旧台帳を保持した統合索引。研究文書の候補語と旧索引の差異は未裁定。分類・学年・優先度・関連番は暫定編集案。資料の所在は各文書を参照し、個別主張の根拠確認後にsourceIdsを設定する。公開不可。",
+  "source": "https://ja.wikisource.org/w/index.php?title=鉄道唱歌/東海道篇&oldid=244337",
+  "bibliography": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00168/index.html",
+  "records": [
+    {
+      "id": "T001",
+      "verse": 1,
+      "terms": [
+        "新橋",
+        "愛宕山"
+      ],
+      "questionCandidate": "汽車による移動は何を変えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "researchTermsCandidate": [
+        "新橋",
+        "愛宕山",
+        "汽車",
+        "月"
+      ],
+      "researchTopicsCandidate": [
+        "旧新橋停車場、運賃、時刻表",
+        "鉄道は誰の生活をどう変えたか"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T002",
+        "T011",
+        "T023",
+        "T037",
+        "T046",
+        "T051",
+        "T055",
+        "T056",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": [
+        "docs/tokaido-research-01-shinbashi.md"
+      ]
+    },
+    {
+      "id": "T002",
+      "verse": 2,
+      "terms": [
+        "高輪",
+        "泉岳寺",
+        "四十七士"
+      ],
+      "questionCandidate": "赤穂事件はなぜ語り継がれたか",
+      "relatedTopics": [
+        "高輪築堤（既存教材を維持）"
+      ],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "researchTermsCandidate": [
+        "高輪",
+        "泉岳寺",
+        "四十七士",
+        "雪"
+      ],
+      "researchTopicsCandidate": [
+        "赤穂事件、大石内蔵助、高輪築堤",
+        "なぜ事件は後世まで語られたか"
+      ],
+      "themes": [
+        "交通と都市",
+        "人物と政治"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T011",
+        "T023",
+        "T028",
+        "T037",
+        "T045",
+        "T051",
+        "T055",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T003",
+      "verse": 3,
+      "terms": [
+        "品川台場",
+        "上総",
+        "房州"
+      ],
+      "questionCandidate": "海上の砲台はなぜ必要だったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "researchTermsCandidate": [
+        "品川台場",
+        "上総",
+        "房州"
+      ],
+      "researchTopicsCandidate": [
+        "幕末外交、東京湾",
+        "なぜ海上に砲台を造ったか"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T004",
+      "verse": 4,
+      "terms": [
+        "大森の梅",
+        "川崎",
+        "大師河原",
+        "電気鉄道"
+      ],
+      "questionCandidate": "汽車と電車はどう使い分けられたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "researchTermsCandidate": [
+        "大森の梅",
+        "川崎",
+        "大師河原",
+        "電気の道"
+      ],
+      "researchTopicsCandidate": [
+        "川崎大師、京急",
+        "なぜ汽車の時代に電車が走ったか"
+      ],
+      "themes": [
+        "交通と都市",
+        "産業と生活"
+      ],
+      "relatedVerseIds": [],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T005",
+      "verse": 5,
+      "terms": [
+        "鶴見",
+        "神奈川",
+        "横浜港"
+      ],
+      "questionCandidate": "港と鉄道はどう結びついたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-01-05.md",
+      "researchTermsCandidate": [
+        "鶴見",
+        "神奈川",
+        "横浜駅",
+        "港",
+        "船"
+      ],
+      "researchTopicsCandidate": [
+        "開港、貿易、桜木町",
+        "なぜ神奈川宿でなく横浜村に開港したか"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T062"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T006",
+      "verse": 6,
+      "terms": [
+        "大船",
+        "横須賀",
+        "鎌倉",
+        "鶴岡",
+        "源氏"
+      ],
+      "questionCandidate": "なぜ鎌倉が政治の拠点になったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "大船",
+        "横須賀",
+        "鎌倉",
+        "鶴が岡",
+        "源氏"
+      ],
+      "researchTopicsCandidate": [
+        "頼朝の政治拠点、支線への乗換"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T007",
+      "verse": 7,
+      "terms": [
+        "八幡宮",
+        "大イチョウ",
+        "公暁"
+      ],
+      "questionCandidate": "伝承をどう確かめるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "八幡宮",
+        "石段",
+        "大鴨脚樹",
+        "公暁"
+      ],
+      "researchTopicsCandidate": [
+        "大イチョウ伝承を史料で検証"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T008",
+        "T040",
+        "T064"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T008",
+      "verse": 8,
+      "terms": [
+        "頼朝",
+        "幕府跡",
+        "石碑"
+      ],
+      "questionCandidate": "政治の中心の跡はなぜ残りにくいか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "頼朝",
+        "幕府跡",
+        "石碑"
+      ],
+      "researchTopicsCandidate": [
+        "建物がなくても場所を推定できるのはなぜか"
+      ],
+      "themes": [
+        "人物と政治",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T007",
+        "T040",
+        "T064"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T009",
+      "verse": 9,
+      "terms": [
+        "円覚寺",
+        "建長寺",
+        "大仏",
+        "星月夜",
+        "片瀬",
+        "腰越",
+        "江の島"
+      ],
+      "questionCandidate": "寺院と武家社会はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "円覚寺",
+        "建長寺",
+        "大仏",
+        "星月夜",
+        "片瀬",
+        "腰越",
+        "江の島"
+      ],
+      "researchTopicsCandidate": [
+        "武家社会と寺院、地名・枕詞の語義調査"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T010",
+      "verse": 10,
+      "terms": [
+        "逗子",
+        "横須賀",
+        "ドック",
+        "軍艦"
+      ],
+      "questionCandidate": "なぜ軍港が発達したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "逗子",
+        "横須賀",
+        "ドック",
+        "軍艦"
+      ],
+      "researchTopicsCandidate": [
+        "歌詞の国家観、造船技術（史料未収集）"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T011",
+      "verse": 11,
+      "terms": [
+        "相模",
+        "馬入川",
+        "大磯",
+        "海水浴"
+      ],
+      "questionCandidate": "海水浴はいつ広まったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-06-11.md",
+      "researchTermsCandidate": [
+        "支線",
+        "相模",
+        "馬入川",
+        "大磯",
+        "海水浴"
+      ],
+      "researchTopicsCandidate": [
+        "海水浴の目的の変化、医療と交通"
+      ],
+      "themes": [
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T023",
+        "T030",
+        "T037",
+        "T051",
+        "T055",
+        "T061",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T012",
+      "verse": 12,
+      "terms": [
+        "国府津",
+        "電車",
+        "酒匂",
+        "小田原",
+        "箱根八里"
+      ],
+      "questionCandidate": "なぜ交通手段を乗り換えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "国府津",
+        "馬車",
+        "酒匂",
+        "小田原",
+        "箱根八里"
+      ],
+      "researchTopicsCandidate": [
+        "なぜ御殿場経由か"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T013",
+        "T024",
+        "T044"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [
+        "edition-variant",
+        "馬車・電車の異同"
+      ],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T013",
+      "verse": 13,
+      "terms": [
+        "山北",
+        "小山",
+        "隧道",
+        "鉄橋"
+      ],
+      "questionCandidate": "山地を鉄道はどう越えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "山北",
+        "小山",
+        "トンネル",
+        "鉄橋",
+        "水"
+      ],
+      "researchTopicsCandidate": [
+        "地形と建設技術"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T012",
+        "T024",
+        "T044"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T014",
+      "verse": 14,
+      "terms": [
+        "富士山",
+        "雪",
+        "雲"
+      ],
+      "questionCandidate": "山の見え方は場所でどう変わるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "富士山",
+        "雪",
+        "雲"
+      ],
+      "researchTopicsCandidate": [
+        "標高と景観"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T015",
+      "verse": 15,
+      "terms": [
+        "御殿場",
+        "登山",
+        "尺",
+        "十三州"
+      ],
+      "questionCandidate": "昔の高さの単位は何か",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "御殿場",
+        "登山",
+        "尺",
+        "十三州"
+      ],
+      "researchTopicsCandidate": [
+        "単位・旧国名・登山"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T016",
+      "verse": 16,
+      "terms": [
+        "三島",
+        "豆相線",
+        "官幣大社"
+      ],
+      "questionCandidate": "鉄道と参詣はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "三島",
+        "豆相線",
+        "官幣大社"
+      ],
+      "researchTopicsCandidate": [
+        "旧三島駅と現駅、参詣"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T017",
+      "verse": 17,
+      "terms": [
+        "沼津",
+        "牛伏",
+        "我入道",
+        "桃"
+      ],
+      "questionCandidate": "海辺の地域はどう利用されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-12-17.md",
+      "researchTermsCandidate": [
+        "沼津",
+        "牛伏",
+        "我入道",
+        "桃",
+        "海"
+      ],
+      "researchTopicsCandidate": [
+        "農業・海岸利用"
+      ],
+      "themes": [
+        "産業と生活"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T018",
+      "verse": 18,
+      "terms": [
+        "平家",
+        "富士川",
+        "身延の舟"
+      ],
+      "questionCandidate": "伝承と交通史をどう区別するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "鳥の羽音",
+        "平家",
+        "富士川",
+        "身延の帰り舟"
+      ],
+      "researchTopicsCandidate": [
+        "軍記と史実、河川交通"
+      ],
+      "themes": [
+        "人物と政治",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T019",
+      "verse": 19,
+      "terms": [
+        "興津鯛",
+        "清見寺",
+        "清水",
+        "江尻",
+        "久能山"
+      ],
+      "questionCandidate": "名産品はなぜ生まれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "興津鯛",
+        "清見寺",
+        "清水",
+        "江尻",
+        "久能山"
+      ],
+      "researchTopicsCandidate": [
+        "特産品、朝鮮通信使、家康"
+      ],
+      "themes": [
+        "産業と生活",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T020",
+      "verse": 20,
+      "terms": [
+        "三保松原",
+        "田子の浦",
+        "富士山"
+      ],
+      "questionCandidate": "景勝地はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "三保松原",
+        "田子の浦",
+        "富士山",
+        "舟人"
+      ],
+      "researchTopicsCandidate": [
+        "景観、文学、文化遺産"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T021",
+      "verse": 21,
+      "terms": [
+        "駿州",
+        "静岡",
+        "阿部川",
+        "宇津ノ谷"
+      ],
+      "questionCandidate": "峠の交通はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "駿州",
+        "静岡",
+        "阿部川",
+        "宇津ノ谷"
+      ],
+      "researchTopicsCandidate": [
+        "城下町、峠と交通技術"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T022",
+      "verse": 22,
+      "terms": [
+        "草薙剣",
+        "焼津"
+      ],
+      "questionCandidate": "地名伝承は何を伝えるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "草薙剣",
+        "焼津"
+      ],
+      "researchTopicsCandidate": [
+        "日本武尊の神話と地名"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T033"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T023",
+      "verse": 23,
+      "terms": [
+        "藤枝",
+        "島田",
+        "大井川",
+        "川越し"
+      ],
+      "questionCandidate": "交通の変化は仕事にどう影響したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "藤枝",
+        "島田",
+        "大井川",
+        "肩に乗せて渡る"
+      ],
+      "researchTopicsCandidate": [
+        "川越制度、失業、牧之原茶業"
+      ],
+      "themes": [
+        "交通と都市",
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T011",
+        "T037",
+        "T051",
+        "T055",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T024",
+      "verse": 24,
+      "terms": [
+        "小夜の中山",
+        "夜泣石",
+        "隧道"
+      ],
+      "questionCandidate": "伝説と史実はどう区別するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "researchTermsCandidate": [
+        "トンネル",
+        "小夜の中山",
+        "夜泣石"
+      ],
+      "researchTopicsCandidate": [
+        "伝承、街道と鉄道"
+      ],
+      "themes": [
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T012",
+        "T013",
+        "T044"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T025",
+      "verse": 25,
+      "terms": [
+        "掛川",
+        "袋井",
+        "中泉",
+        "天竜川"
+      ],
+      "questionCandidate": "河川は交通にどんな影響を与えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "掛川",
+        "袋井",
+        "中泉",
+        "天竜川"
+      ],
+      "researchTopicsCandidate": [
+        "流域、磐田駅"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [
+        "T026"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T026",
+      "verse": 26,
+      "terms": [
+        "諏訪湖",
+        "氷",
+        "天竜川"
+      ],
+      "questionCandidate": "湖と川はどうつながるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "諏訪湖",
+        "雪",
+        "氷",
+        "神",
+        "里人"
+      ],
+      "researchTopicsCandidate": [
+        "御神渡り、気候、信仰"
+      ],
+      "themes": [
+        "自然と地理",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T025"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T027",
+      "verse": 27,
+      "terms": [
+        "浜松",
+        "舞坂",
+        "菜種"
+      ],
+      "questionCandidate": "土地利用はどう変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "琴",
+        "浜松",
+        "菜種",
+        "舞坂",
+        "蝶"
+      ],
+      "researchTopicsCandidate": [
+        "楽器産業、農業。琴の表現と楽器産業の直接関係は未確認"
+      ],
+      "themes": [
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T060"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T028",
+      "verse": 28,
+      "terms": [
+        "浜名湖",
+        "橋"
+      ],
+      "questionCandidate": "水上の鉄道はどう建設されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "煙",
+        "浜名の橋",
+        "風"
+      ],
+      "researchTopicsCandidate": [
+        "鉄道橋、湖上交通"
+      ],
+      "themes": [
+        "交通と都市",
+        "自然と地理"
+      ],
+      "relatedVerseIds": [
+        "T002"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T029",
+      "verse": 29,
+      "terms": [
+        "入海",
+        "富士山",
+        "遠州灘"
+      ],
+      "questionCandidate": "湖と海の波はなぜ違うか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "入海",
+        "富士",
+        "遠州洋"
+      ],
+      "researchTopicsCandidate": [
+        "汽水湖、災害、水産業"
+      ],
+      "themes": [
+        "産業と生活",
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [
+        "edition-variant"
+      ],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T030",
+      "verse": 30,
+      "terms": [
+        "豊橋",
+        "豊川稲荷",
+        "蒲郡"
+      ],
+      "questionCandidate": "参詣と鉄道はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-25-30.md",
+      "researchTermsCandidate": [
+        "豊橋",
+        "豊川稲荷",
+        "蒲郡"
+      ],
+      "researchTopicsCandidate": [
+        "参詣鉄道、寺院、観光"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T011",
+        "T061"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T031",
+      "verse": 31,
+      "terms": [
+        "岡崎",
+        "家康",
+        "矢矧橋",
+        "藤吉郎"
+      ],
+      "questionCandidate": "人物伝承をどう確かめるか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "家康",
+        "岡崎",
+        "矢矧橋",
+        "藤吉郎"
+      ],
+      "researchTopicsCandidate": [
+        "江戸への移封と幕府成立、秀吉伝承"
+      ],
+      "themes": [
+        "人物と政治",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T032",
+      "verse": 32,
+      "terms": [
+        "鳴海絞り",
+        "大高",
+        "桶狭間"
+      ],
+      "questionCandidate": "工芸と街道はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "鳴海絞り",
+        "鳴海",
+        "大高",
+        "桶狭間"
+      ],
+      "researchTopicsCandidate": [
+        "街道と産業、戦いの史料比較"
+      ],
+      "themes": [
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T052",
+        "T053"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T033",
+      "verse": 33,
+      "terms": [
+        "熱田",
+        "三種の神器",
+        "草薙剣",
+        "四千万"
+      ],
+      "questionCandidate": "歌の時代の価値観をどう読むか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "熱田",
+        "三種の神器",
+        "草薙剣"
+      ],
+      "researchTopicsCandidate": [
+        "神話と史実、歌詞の国家観"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T022"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T034",
+      "verse": 34,
+      "terms": [
+        "名古屋城",
+        "金鯱",
+        "岐阜",
+        "地震",
+        "鵜飼"
+      ],
+      "questionCandidate": "災害の記憶はどう残るか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "名古屋城",
+        "金鯱",
+        "岐阜",
+        "地震",
+        "鵜飼"
+      ],
+      "researchTopicsCandidate": [
+        "濃尾地震と防災"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T035",
+      "verse": 35,
+      "terms": [
+        "養老の滝",
+        "大垣",
+        "孝子"
+      ],
+      "questionCandidate": "伝承は何を教えようとしたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "養老の滝",
+        "大垣",
+        "孝子"
+      ],
+      "researchTopicsCandidate": [
+        "伝承と道徳的価値"
+      ],
+      "themes": [
+        "自然と地理",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T036",
+      "verse": 36,
+      "terms": [
+        "関ヶ原",
+        "徳川",
+        "伊吹山"
+      ],
+      "questionCandidate": "なぜ関ヶ原が戦場となったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-31-36.md",
+      "researchTermsCandidate": [
+        "徳川",
+        "関ヶ原",
+        "伊吹山"
+      ],
+      "researchTopicsCandidate": [
+        "戦いと政治制度形成"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T037",
+      "verse": 37,
+      "terms": [
+        "琵琶湖",
+        "米原",
+        "北陸道"
+      ],
+      "questionCandidate": "なぜ交通の分岐点となったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "琵琶湖",
+        "米原",
+        "北陸道"
+      ],
+      "researchTopicsCandidate": [
+        "鉄道連絡船、長浜と米原"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T011",
+        "T023",
+        "T042",
+        "T051",
+        "T055",
+        "T058",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T038",
+      "verse": 38,
+      "terms": [
+        "彦根",
+        "井伊の城",
+        "草津",
+        "姥が餅"
+      ],
+      "questionCandidate": "街道の名物はなぜ生まれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "彦根",
+        "井伊の城",
+        "草津",
+        "姥が餅"
+      ],
+      "researchTopicsCandidate": [
+        "城下町、宿場、特産品"
+      ],
+      "themes": [
+        "産業と生活",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T039",
+      "verse": 39,
+      "terms": [
+        "近江",
+        "琵琶湖",
+        "八景"
+      ],
+      "questionCandidate": "景観はどう選ばれたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "近江の海",
+        "八景"
+      ],
+      "researchTopicsCandidate": [
+        "景観と鉄道旅行"
+      ],
+      "themes": [
+        "自然と地理",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T042",
+        "T043"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T040",
+      "verse": 40,
+      "terms": [
+        "瀬田の長橋",
+        "石山観音",
+        "紫式部"
+      ],
+      "questionCandidate": "文学の伝承をどう検証するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "翻刻注記に初版との異同あり。原画像照合を優先。",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "瀬田の長橋",
+        "石山観世音",
+        "紫式部"
+      ],
+      "researchTopicsCandidate": [
+        "河川交通、文学と伝承"
+      ],
+      "themes": [
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T007",
+        "T008",
+        "T064"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [
+        "edition-variant"
+      ],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T041",
+      "verse": 41,
+      "terms": [
+        "粟津",
+        "朝日将軍義仲"
+      ],
+      "questionCandidate": "義仲の評価はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "粟津",
+        "朝日将軍義仲"
+      ],
+      "researchTopicsCandidate": [
+        "源平争乱、軍記と史実"
+      ],
+      "themes": [
+        "人物と政治",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T042",
+      "verse": 42,
+      "terms": [
+        "比良山",
+        "矢走",
+        "帆船"
+      ],
+      "questionCandidate": "湖上交通は何を運んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "比良",
+        "矢走",
+        "帆船"
+      ],
+      "researchTopicsCandidate": [
+        "湖上交通、風"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [
+        "T037",
+        "T039",
+        "T043",
+        "T051",
+        "T055",
+        "T058",
+        "T062"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T043",
+      "verse": 43,
+      "terms": [
+        "堅田",
+        "三井の鐘",
+        "唐崎の松"
+      ],
+      "questionCandidate": "近江八景は何を表現するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "堅田",
+        "三井の鐘",
+        "唐崎の松"
+      ],
+      "researchTopicsCandidate": [
+        "近江八景、信仰"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T039",
+        "T042"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T044",
+      "verse": 44,
+      "terms": [
+        "志賀",
+        "都跡",
+        "逢坂山"
+      ],
+      "questionCandidate": "都の位置はなぜ変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-37-44.md",
+      "researchTermsCandidate": [
+        "志賀",
+        "都跡",
+        "逢坂山"
+      ],
+      "researchTopicsCandidate": [
+        "大津宮、都の移転、鉄道技術"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [
+        "T012",
+        "T013",
+        "T024",
+        "T047"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T045",
+      "verse": 45,
+      "terms": [
+        "大石良雄",
+        "山科",
+        "伏見稲荷"
+      ],
+      "questionCandidate": "人物の記憶は場所にどう残るか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "大石良雄",
+        "山科",
+        "伏見稲荷"
+      ],
+      "researchTopicsCandidate": [
+        "赤穂事件と記憶、参詣"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T002"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T046",
+      "verse": 46,
+      "terms": [
+        "東寺",
+        "七条駅",
+        "駅夫"
+      ],
+      "questionCandidate": "駅と都市の関係はどう変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "東寺",
+        "七条駅",
+        "駅夫"
+      ],
+      "researchTopicsCandidate": [
+        "駅名と都市交通"
+      ],
+      "themes": [
+        "交通と都市",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T056"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T047",
+      "verse": 47,
+      "terms": [
+        "桓武天皇",
+        "清涼殿",
+        "紫宸殿"
+      ],
+      "questionCandidate": "なぜ平安京が造られたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "桓武天皇",
+        "清涼殿",
+        "紫宸殿"
+      ],
+      "researchTopicsCandidate": [
+        "遷都と政治"
+      ],
+      "themes": [
+        "人物と政治"
+      ],
+      "relatedVerseIds": [
+        "T044"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T048",
+      "verse": 48,
+      "terms": [
+        "東山",
+        "嵐山",
+        "加茂川",
+        "桂川"
+      ],
+      "questionCandidate": "地形と都市はどう関係するか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "東山",
+        "嵐山",
+        "加茂川",
+        "桂川"
+      ],
+      "researchTopicsCandidate": [
+        "地形と都市"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T049",
+      "verse": 49,
+      "terms": [
+        "祇園",
+        "清水",
+        "知恩院",
+        "吉田",
+        "黒谷",
+        "真如堂",
+        "加茂の宮"
+      ],
+      "questionCandidate": "寺社は都市でどんな役割を持つか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "祇園",
+        "清水",
+        "知恩院",
+        "吉田",
+        "黒谷",
+        "真如堂",
+        "加茂の宮"
+      ],
+      "researchTopicsCandidate": [
+        "寺社と地域社会"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T050",
+      "verse": 50,
+      "terms": [
+        "四条橋",
+        "銀閣寺",
+        "嵯峨",
+        "御室",
+        "高雄山"
+      ],
+      "questionCandidate": "季節の観光はどう形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "四条橋",
+        "銀閣寺",
+        "嵯峨",
+        "御室",
+        "高雄山"
+      ],
+      "researchTopicsCandidate": [
+        "文化財と景観"
+      ],
+      "themes": [
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T051",
+      "verse": 51,
+      "terms": [
+        "琵琶湖疏水",
+        "南禅寺",
+        "舟"
+      ],
+      "questionCandidate": "なぜ京都は水路を建設したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "琵琶湖疏水",
+        "南禅寺",
+        "舟"
+      ],
+      "researchTopicsCandidate": [
+        "都市再生、舟運、電力"
+      ],
+      "themes": [
+        "交通と都市",
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T011",
+        "T023",
+        "T037",
+        "T042",
+        "T052",
+        "T055",
+        "T058",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T052",
+      "verse": 52,
+      "terms": [
+        "西陣織",
+        "友禅染"
+      ],
+      "questionCandidate": "伝統産業はなぜ集積したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "西陣織",
+        "友禅染"
+      ],
+      "researchTopicsCandidate": [
+        "伝統産業と機械化"
+      ],
+      "themes": [
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T032",
+        "T051",
+        "T053"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T053",
+      "verse": 53,
+      "terms": [
+        "扇",
+        "おしろい",
+        "京都紅",
+        "鷺しらず"
+      ],
+      "questionCandidate": "土産物と旅はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-45-53.md",
+      "researchTermsCandidate": [
+        "扇",
+        "おしろい",
+        "京都紅",
+        "鷺しらず"
+      ],
+      "researchTopicsCandidate": [
+        "工芸・化粧文化、語義要確認"
+      ],
+      "themes": [
+        "産業と生活",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T032",
+        "T052"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T054",
+      "verse": 54,
+      "terms": [
+        "山崎",
+        "淀川",
+        "男山",
+        "先帝"
+      ],
+      "questionCandidate": "行幸の記憶はどう伝えられたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "山崎",
+        "淀川",
+        "男山",
+        "行幸",
+        "先帝"
+      ],
+      "researchTopicsCandidate": [
+        "地形、政治と交通、先帝の比定"
+      ],
+      "themes": [
+        "人物と政治",
+        "自然と地理",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T055",
+      "verse": 55,
+      "terms": [
+        "淀川の川舟",
+        "汽車"
+      ],
+      "questionCandidate": "舟運と鉄道はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "淀の川舟",
+        "陸の道"
+      ],
+      "researchTopicsCandidate": [
+        "舟運と鉄道、速度と輸送目的"
+      ],
+      "themes": [
+        "交通と都市",
+        "自然と地理"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T011",
+        "T023",
+        "T037",
+        "T042",
+        "T051",
+        "T058",
+        "T062",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T056",
+      "verse": 56,
+      "terms": [
+        "茨木",
+        "吹田",
+        "大阪",
+        "梅田"
+      ],
+      "questionCandidate": "駅の周囲はどう発展したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "茨木",
+        "吹田",
+        "大阪",
+        "梅田"
+      ],
+      "researchTopicsCandidate": [
+        "駅の立地と都市形成"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T046"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T057",
+      "verse": 57,
+      "terms": [
+        "三府",
+        "大阪",
+        "豊太閤",
+        "城",
+        "師団"
+      ],
+      "questionCandidate": "城の役割はなぜ変わったか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "三府",
+        "商業",
+        "豊太閤",
+        "城",
+        "師団"
+      ],
+      "researchTopicsCandidate": [
+        "商業都市、城の用途変化"
+      ],
+      "themes": [
+        "人物と政治",
+        "産業と生活"
+      ],
+      "relatedVerseIds": [
+        "T058",
+        "T062"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T058",
+      "verse": 58,
+      "terms": [
+        "難波津",
+        "高津宮",
+        "安治川口"
+      ],
+      "questionCandidate": "港の位置と役割はどう変化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "難波津",
+        "高津宮",
+        "安治川口",
+        "舟"
+      ],
+      "researchTopicsCandidate": [
+        "古代から近代の港湾"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T037",
+        "T042",
+        "T051",
+        "T055",
+        "T057",
+        "T062"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T059",
+      "verse": 59,
+      "terms": [
+        "四天王寺",
+        "五重塔",
+        "仏法"
+      ],
+      "questionCandidate": "仏教の受容は社会をどう変えたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "五重塔",
+        "四天王寺",
+        "仏法最初"
+      ],
+      "researchTopicsCandidate": [
+        "仏教伝来、歌詞の史実検証"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T060",
+      "verse": 60,
+      "terms": [
+        "菜種畑",
+        "神崎川"
+      ],
+      "questionCandidate": "農地はどう都市化したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-54-60.md",
+      "researchTermsCandidate": [
+        "菜種畑",
+        "神崎川"
+      ],
+      "researchTopicsCandidate": [
+        "農業、油、土地利用"
+      ],
+      "themes": [
+        "産業と生活",
+        "自然と地理"
+      ],
+      "relatedVerseIds": [
+        "T027"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T061",
+      "verse": 61,
+      "terms": [
+        "神崎",
+        "有馬",
+        "池田",
+        "伊丹",
+        "酒"
+      ],
+      "questionCandidate": "酒造と流通はどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "神崎",
+        "有馬山",
+        "池田",
+        "伊丹",
+        "酒"
+      ],
+      "researchTopicsCandidate": [
+        "温泉観光、酒造業、交通"
+      ],
+      "themes": [
+        "産業と生活",
+        "文化と信仰"
+      ],
+      "relatedVerseIds": [
+        "T011",
+        "T030"
+      ],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T062",
+      "verse": 62,
+      "terms": [
+        "神戸",
+        "五港",
+        "外国汽船",
+        "瀬戸内"
+      ],
+      "questionCandidate": "港の国際的役割は何か",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "神戸",
+        "五港",
+        "外国汽船",
+        "瀬戸内"
+      ],
+      "researchTopicsCandidate": [
+        "開港地選定、貿易と国内海運"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T005",
+        "T011",
+        "T023",
+        "T037",
+        "T042",
+        "T051",
+        "T055",
+        "T057",
+        "T058",
+        "T065"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T063",
+      "verse": 63,
+      "terms": [
+        "和田岬",
+        "布引の滝"
+      ],
+      "questionCandidate": "海と山は都市形成にどう関係したか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "和田岬",
+        "布引の滝"
+      ],
+      "researchTopicsCandidate": [
+        "地形、観光、水資源"
+      ],
+      "themes": [
+        "自然と地理"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T064",
+      "verse": 64,
+      "terms": [
+        "楠公",
+        "湊川",
+        "石碑"
+      ],
+      "questionCandidate": "明治期の人物評価はなぜ形成されたか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "楠公",
+        "石碑",
+        "湊川"
+      ],
+      "researchTopicsCandidate": [
+        "人物評価、記憶、明治の国家観"
+      ],
+      "themes": [
+        "人物と政治",
+        "文化と信仰",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T007",
+        "T008",
+        "T040"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T065",
+      "verse": 65,
+      "terms": [
+        "五十三次",
+        "神戸",
+        "汽車の恩"
+      ],
+      "questionCandidate": "鉄道の恩恵は誰に及んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "五十三次",
+        "神戸",
+        "汽車の恩"
+      ],
+      "researchTopicsCandidate": [
+        "近代化の恩恵と負担"
+      ],
+      "themes": [
+        "交通と都市",
+        "史料と歴史認識"
+      ],
+      "relatedVerseIds": [
+        "T001",
+        "T002",
+        "T011",
+        "T023",
+        "T037",
+        "T051",
+        "T055",
+        "T062"
+      ],
+      "priority": "deep-inquiry-candidate",
+      "gradeCandidates": [
+        6
+      ],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [],
+      "additionalResearchDocuments": []
+    },
+    {
+      "id": "T066",
+      "verse": 66,
+      "terms": [
+        "山陽道",
+        "乗換"
+      ],
+      "questionCandidate": "鉄道網の拡大は地域をどう結んだか",
+      "relatedTopics": [],
+      "status": "draft",
+      "originalImageVerified": false,
+      "studentVisible": false,
+      "sourceIds": [],
+      "notes": "",
+      "researchDocument": "docs/tokaido-research-61-66.md",
+      "researchTermsCandidate": [
+        "山陽道",
+        "乗換（暫定）"
+      ],
+      "researchTopicsCandidate": [
+        "全国交通網"
+      ],
+      "themes": [
+        "交通と都市"
+      ],
+      "relatedVerseIds": [],
+      "priority": "basic-inquiry-candidate",
+      "gradeCandidates": [],
+      "verification": {
+        "lyrics": "unverified-original",
+        "historicalClaims": "pending-review",
+        "rights": "pending-review",
+        "pedagogy": "pending-review"
+      },
+      "researchSourceScope": "document-level-candidates-not-verified-per-verse",
+      "reviewFlags": [
+        "transcription-unconfirmed"
+      ],
+      "additionalResearchDocuments": []
+    }
+  ]
+}
