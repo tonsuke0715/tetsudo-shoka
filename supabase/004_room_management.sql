@@ -19,29 +19,38 @@ end; $$;
 revoke all on function public.list_my_classrooms(),public.delete_my_classroom(uuid) from public,anon,authenticated;
 grant execute on function public.list_my_classrooms(),public.delete_my_classroom(uuid) to authenticated;
 create or replace function public.update_classroom_metadata(p_room uuid,p_title text,p_class text,p_subject text)
-returns void language plpgsql security definer set search_path='' as $
+returns void language plpgsql security definer set search_path='' as $$
 begin
  update public.rooms r set title=trim(p_title),class_name=trim(p_class),subject_name=trim(p_subject)
  where r.id=p_room and r.owner_id=auth.uid() and exists(select 1 from public.teachers t where t.user_id=auth.uid());
  if not found then raise exception 'Access denied'; end if;
-end; $;
+end; $$;
 create or replace function public.create_classroom_classified(p_title text,p_class text,p_subject text)
-returns jsonb language plpgsql security definer set search_path='' as $
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.rooms;
 begin
  if not exists(select 1 from public.teachers where user_id=auth.uid()) then raise exception 'Teacher access required'; end if;
  insert into public.rooms(owner_id,title,class_name,subject_name) values(auth.uid(),trim(p_title),trim(p_class),trim(p_subject)) returning * into r;
  return jsonb_build_object('room_id',r.id,'join_code',r.join_code);
-end; $;
+end; $$;
 revoke all on function public.update_classroom_metadata(uuid,text,text,text),public.create_classroom_classified(text,text,text) from public,anon,authenticated;
 grant execute on function public.update_classroom_metadata(uuid,text,text,text),public.create_classroom_classified(text,text,text) to authenticated;
 create or replace function public.reopen_my_classroom(p_room uuid)
-returns void language plpgsql security definer set search_path='' as $
+returns void language plpgsql security definer set search_path='' as $$
 begin
  update public.rooms set active=true,expires_at=now()+interval '8 hours' where id=p_room and owner_id=auth.uid() and exists(select 1 from public.teachers where user_id=auth.uid());
  if not found then raise exception 'Access denied'; end if;
-end; $;
+end; $$;
 revoke all on function public.reopen_my_classroom(uuid) from public,anon,authenticated;
 grant execute on function public.reopen_my_classroom(uuid) to authenticated;
+create or replace function public.end_my_classroom(p_room uuid)
+returns void language plpgsql security definer set search_path='' as $$
+begin
+ update public.rooms set active=false where id=p_room and owner_id=auth.uid() and exists(select 1 from public.teachers where user_id=auth.uid());
+ if not found then raise exception 'Access denied'; end if;
+ update public.polls set accepting=false where room_id=p_room;
+end; $$;
+revoke all on function public.end_my_classroom(uuid) from public,anon,authenticated;
+grant execute on function public.end_my_classroom(uuid) to authenticated;
 commit;
-select proname from pg_proc join pg_namespace n on n.oid=pronamespace where n.nspname='public' and proname in ('list_my_classrooms','delete_my_classroom','update_classroom_metadata','create_classroom_classified') order by proname;
+select proname from pg_proc join pg_namespace n on n.oid=pronamespace where n.nspname='public' and proname in ('list_my_classrooms','delete_my_classroom','update_classroom_metadata','create_classroom_classified','reopen_my_classroom','end_my_classroom') order by proname;
