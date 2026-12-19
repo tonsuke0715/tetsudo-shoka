@@ -1,3 +1,4 @@
+import {createAnalysis} from './learning-analysis.js';
 import {createCanvas} from './thinking-canvas.js';
 import {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY} from './supabase-config.js';
 const $=id=>document.getElementById(id);
@@ -148,18 +149,19 @@ function drawSources(items){
 }
 function clearRefs(){chosenRefs.clear();sourceKey='';drawSources(presented);}
 
+const learningAnalysis=createAnalysis({root:$('analysisPanel'),rpc,action,getRoom:()=>room,isTeacher:()=>teacher});
 const thinkingCanvas=createCanvas({root:$('canvasPanel'),rpc,action,getRoom:()=>room,isTeacher:()=>teacher});
 let boardKey='',boardRoom='',boardLoading=false,boardGeneration=0;
 const qstatus=t=>$('questionStatus').textContent=t;
-function resetBoard(){thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
+function resetBoard(){learningAnalysis.reset();thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
 async function refreshBoard(){
  if(!room||busy||boardLoading)return;
  if(boardRoom!==room){resetBoard();boardRoom=room}
  const current=room,g=boardGeneration;boardLoading=true;
  try{const [data,items,refs,thinking,comments,candidates,reflection,canvas]=await Promise.all([rpc('read_question_board',{p_room:current}),rpc('read_presented_sources',{p_room:current}),rpc('read_question_source_refs',{p_room:current}),rpc('read_initial_thinking',{p_room:current}),rpc('read_discussion_comments',{p_room:current}),teacher?rpc('list_source_candidates',{p_room:current}):Promise.resolve([]),rpc('read_reflections',{p_room:current}),rpc('read_canvas',{p_room:current})]);if(room!==current||g!==boardGeneration||busy)return;
- thinkingCanvas.draw(data,canvas,teacher||!thinking||!!thinking.discussionAt);drawCandidates(candidates);drawThinking(thinking,items);drawReflection(reflection,thinking,items);$('questionPanel').hidden=!teacher&&!!thinking&&!thinking.discussionAt;$('questionForm').hidden=teacher;$('categoryForm').hidden=!teacher;
+ learningAnalysis.show();thinkingCanvas.draw(data,canvas,teacher||!thinking||!!thinking.discussionAt);drawCandidates(candidates);drawThinking(thinking,items);drawReflection(reflection,thinking,items);$('questionPanel').hidden=!teacher&&!!thinking&&!thinking.discussionAt;$('questionForm').hidden=teacher;$('categoryForm').hidden=!teacher;
  drawSources(items);for(const n of data.notes){n.refs=refs.filter(r=>r.noteId===n.id);n.comments=comments.filter(c=>c.noteId===n.id)}const key=JSON.stringify([data,discussionOpen]);if(key!==boardKey){drawBoard(data);boardKey=key}
- }catch(e){if(room===current&&g===boardGeneration){thinkingCanvas.reset();$('reflectionPanel').hidden=true;$('sourcePresentation').hidden=true;$('thinkingPanel').hidden=true;$('questionPanel').hidden=false;$('questionForm').hidden=true;$('categoryForm').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();boardKey='';qstatus('疑問ボードを取得できません：'+e.message)}}finally{boardLoading=false}
+ }catch(e){if(room===current&&g===boardGeneration){learningAnalysis.reset();thinkingCanvas.reset();$('reflectionPanel').hidden=true;$('sourcePresentation').hidden=true;$('thinkingPanel').hidden=true;$('questionPanel').hidden=false;$('questionForm').hidden=true;$('categoryForm').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();boardKey='';qstatus('疑問ボードを取得できません：'+e.message)}}finally{boardLoading=false}
 }
 function discussionElement(n){
  const section=document.createElement('section');section.className='discussion-comments';
