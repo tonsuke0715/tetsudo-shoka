@@ -37,7 +37,7 @@ async function restoreLesson(e,current){
  }
  if(epoch!==e||room!==current)return null;
  if(lessonMetaEpoch===e)return lessonMeta;
- lessonMeta={...m,topicDetail:topic};lessonMetaEpoch=e;
+ lessonMeta={...m,topicDetail:topic};lessonMetaEpoch=e;document.body.classList.toggle('tokaido-history',m.mode==='history');
  $('screenTitle').textContent=teacher?'先生の授業管理':m.mode==='history'?'歴史を探究しよう':m.mode==='free'?'みんなで探究しよう':'みんなで予想しよう';
  $('lessonModeInfo').textContent=({travel:'鉄道旅行型',history:'歴史探究型',free:'自由設定型'})[m.mode]+' ／ '+m.minutes+'分'+(topic?' ／ '+(teacher?topic.label:'先生の課題提示を待とう'):'');
  if(m.mode!=='travel')$('pollPanel').hidden=true;
@@ -224,7 +224,7 @@ const learningAnalysis=createAnalysis({root:$('analysisPanel'),rpc,action,getRoo
 const thinkingCanvas=createCanvas({root:$('canvasPanel'),rpc,action,getRoom:()=>room,isTeacher:()=>teacher});
 let boardKey='',boardRoom='',boardLoading=false,boardGeneration=0;
 const qstatus=t=>$('questionStatus').textContent=t;
-function resetBoard(){$('historyMaterialPanel')?.remove();$('lessonModeInfo').textContent='';lessonMetaEpoch=-1;seededEpoch=-1;learningAnalysis.reset();thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
+function resetBoard(){document.body.classList.remove('tokaido-history');$('historyMaterialPanel')?.remove();$('lessonModeInfo').textContent='';lessonMetaEpoch=-1;seededEpoch=-1;learningAnalysis.reset();thinkingCanvas.reset();resetReflection();candidateKey='';$('sourcePresentation').hidden=true;$('sourceCandidates').replaceChildren();$('presentationStatus').textContent='';if($('commentDialog').open)$('commentDialog').close();resetThinking();presented=[];chosenRefs.clear();sourceKey='';drawSources([]);seenPublished=null;boardGeneration++;boardKey='';boardRoom='';$('questionPanel').hidden=true;$('pendingNotes').replaceChildren();$('sharedNotes').replaceChildren();$('questionForm').reset();$('categoryForm').reset();qstatus('')}
 async function refreshBoard(){
  if(!room||busy||boardLoading)return;
  if(boardRoom!==room){resetBoard();boardRoom=room}
