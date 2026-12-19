@@ -28,9 +28,9 @@
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-inquiry-T003-shinagawa.md",
-      "preview": null,
+      "preview": "shinagawa-daiba-preview.html",
       "sourceIds": [],
-      "note": "資料カード5件と地域別指導案を作成。原画像・公開条件未審査。"
+      "note": "操作可能な暫定教材。模式図・公開解説・個人記録JSON。原画像と公開条件未審査。"
     },
     {
       "id": "T004",
