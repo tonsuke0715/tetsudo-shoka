@@ -902,13 +902,13 @@
         "田子の浦",
         "富士山"
       ],
-      "questionCandidate": "景勝地はどう形成されたか",
+      "questionCandidate": "なぜ三保松原は、富士山とともに世界文化遺産に登録されたのだろうか。",
       "relatedTopics": [],
       "status": "draft",
       "originalImageVerified": false,
       "studentVisible": false,
       "sourceIds": [],
-      "notes": "",
+      "notes": "三保松原の文化的価値と保全を中心とする暫定案。田子の浦の歴史地理は未実装。",
       "researchDocument": "docs/tokaido-research-18-24.md",
       "researchTermsCandidate": [
         "三保松原",
