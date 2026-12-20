@@ -310,12 +310,13 @@
     {
       "id": "T029",
       "verse": 29,
-      "title": "湖と海の波はなぜ違うか",
+      "title": "浜名湖の形成と人々の暮らし",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "hamana-lake-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。湖口模式図、討論、T028リンク。"
     },
     {
       "id": "T030",
