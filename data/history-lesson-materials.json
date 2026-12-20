@@ -277,12 +277,13 @@
     {
       "id": "T026",
       "verse": 26,
-      "title": "湖と川はどうつながるか",
+      "title": "諏訪湖の御神渡りと人々の暮らし",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "suwa-omiwatari-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。氷の断面模式図、2018〜2024年の限定比較、T025リンク。"
     },
     {
       "id": "T027",
