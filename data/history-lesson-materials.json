@@ -409,12 +409,13 @@
     {
       "id": "T038",
       "verse": 38,
-      "title": "街道の名物はなぜ生まれたか",
+      "title": "彦根・草津と江戸時代の都市の役割",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "hikone-kusatsu-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。町の模式図切替、討論、伝馬町の追加資料。"
     },
     {
       "id": "T039",
