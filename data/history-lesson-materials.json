@@ -420,12 +420,13 @@
     {
       "id": "T039",
       "verse": 39,
-      "title": "景観はどう選ばれたか",
+      "title": "近江八景と鉄道旅行の発達",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "omi-eight-views-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。八景選択模式図、作品リンク、討論、瀬田夕照追加資料。"
     },
     {
       "id": "T040",
