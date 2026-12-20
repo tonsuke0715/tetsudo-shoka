@@ -178,12 +178,13 @@
     {
       "id": "T017",
       "verse": 17,
-      "title": "海辺の地域はどう利用されたか",
+      "title": "沼津の海岸と桃栽培",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "numazu-coast-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・原史料未照合。"
     },
     {
       "id": "T018",
