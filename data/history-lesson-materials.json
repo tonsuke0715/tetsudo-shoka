@@ -145,12 +145,13 @@
     {
       "id": "T014",
       "verse": 14,
-      "title": "山の見え方は場所でどう変わるか",
+      "title": "富士山と御殿場の暮らし",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "fuji-gotemba-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。個別出典・原歌詞未照合。"
     },
     {
       "id": "T015",
