@@ -859,13 +859,13 @@
         "江尻",
         "久能山"
       ],
-      "questionCandidate": "名産品はなぜ生まれたか",
+      "questionCandidate": "なぜ興津の魚は、地域の名産品として知られるようになったのだろうか。",
       "relatedTopics": [],
       "status": "draft",
       "originalImageVerified": false,
       "studentVisible": false,
       "sourceIds": [],
-      "notes": "",
+      "notes": "興津鯛の加工と流通を中心とする暫定案。清見寺・久能山は未実装。",
       "researchDocument": "docs/tokaido-research-18-24.md",
       "researchTermsCandidate": [
         "興津鯛",
