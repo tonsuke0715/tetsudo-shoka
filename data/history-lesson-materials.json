@@ -233,12 +233,13 @@
     {
       "id": "T022",
       "verse": 22,
-      "title": "地名伝承は何を伝えるか",
+      "title": "草薙剣と焼津の地名に残る伝承",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "yaizu-legend-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。古典原文未照合。"
     },
     {
       "id": "T023",
