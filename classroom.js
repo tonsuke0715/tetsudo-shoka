@@ -71,6 +71,7 @@ if(entry.id==='T014'&&entry.preview==='fuji-gotemba-preview.html'){const link=do
 if(entry.id==='T015'&&entry.preview==='fuji-survey-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='富士山の高さと測量技術（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T016'&&entry.preview==='mishima-railway-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='三島の鉄道誘致と地域社会（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T017'&&entry.preview==='numazu-coast-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='沼津の海岸と桃栽培（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T018'&&entry.preview==='fujikawa-history-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='富士川の戦いと歴史的事実（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
