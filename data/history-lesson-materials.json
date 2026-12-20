@@ -442,12 +442,13 @@
     {
       "id": "T041",
       "verse": 41,
-      "title": "義仲の評価はどう形成されたか",
+      "title": "木曽義仲と武士の政治の成立",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "awazu-yoshinaka-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。年表切替、討論、原史料候補。"
     },
     {
       "id": "T042",
