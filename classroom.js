@@ -77,6 +77,7 @@ if(entry.id==='T019'){const ext=d.entries.find(x=>x.id==='T019-EX01'&&x.preview=
 if(entry.id==='T020'&&entry.preview==='miho-heritage-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='三保松原と日本の文化遺産（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T021'&&entry.preview==='shizuoka-city-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='静岡の城下町と交通の発達（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T022'&&entry.preview==='yaizu-legend-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='草薙剣と焼津の地名に残る伝承（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T023'&&entry.preview==='oigawa-modernization-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='大井川と交通の近代化（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
