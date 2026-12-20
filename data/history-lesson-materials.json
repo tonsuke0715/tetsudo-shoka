@@ -704,6 +704,17 @@
         "S005"
       ],
       "note": "資料候補のみ。既存教材の実ファイルとの対応は未確認。"
+    },
+    {
+      "id": "T019-EX01",
+      "verse": 19,
+      "title": "静岡の茶畑はなぜ広がったのか",
+      "status": "draft",
+      "studentVisible": false,
+      "researchDocument": "docs/tokaido-research-18-24.md",
+      "preview": "shizuoka-tea-preview.html",
+      "sourceIds": [],
+      "note": "T019関連発展教材。教師用リンクから利用。"
     }
   ]
 }
