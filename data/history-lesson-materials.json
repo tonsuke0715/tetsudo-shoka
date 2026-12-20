@@ -126,9 +126,10 @@
       "title": "なぜ交通手段を乗り換えたか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T012-hakone.md",
+      "preview": "hakone-route-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞未照合。"
     },
     {
       "id": "T013",
