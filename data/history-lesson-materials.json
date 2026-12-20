@@ -376,12 +376,13 @@
     {
       "id": "T035",
       "verse": 35,
-      "title": "伝承は何を教えようとしたか",
+      "title": "養老の滝の伝承と社会の価値観",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "yoro-legend-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。資料切替、討論、史料判別。"
     },
     {
       "id": "T036",
