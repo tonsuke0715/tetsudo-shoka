@@ -387,12 +387,13 @@
     {
       "id": "T036",
       "verse": 36,
-      "title": "なぜ関ヶ原が戦場となったか",
+      "title": "関ヶ原の戦いと江戸幕府の成立",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "sekigahara-government-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。領地比較、年表、討論、史料判別。個別史料未照合。"
     },
     {
       "id": "T037",
