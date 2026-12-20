@@ -1882,13 +1882,13 @@
         "矢走",
         "帆船"
       ],
-      "questionCandidate": "湖上交通は何を運んだか",
+      "questionCandidate": "なぜ鉄道が開通する以前の琵琶湖では、船による交通や物資の輸送が発達したのだろうか。",
       "relatedTopics": [],
       "status": "draft",
       "originalImageVerified": false,
       "studentVisible": false,
       "sourceIds": [],
-      "notes": "",
+      "notes": "既存研究文書の水運資料候補を使用。仮想積載量は史実ではない。原歌詞・個別資料未照合。",
       "researchDocument": "docs/tokaido-research-37-44.md",
       "researchTermsCandidate": [
         "比良",
