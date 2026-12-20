@@ -354,12 +354,13 @@
     {
       "id": "T033",
       "verse": 33,
-      "title": "歌の時代の価値観をどう読むか",
+      "title": "熱田神宮と明治時代の国家観",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "atsuta-national-view-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。歌詞比較、教育勅語、討論、史料判別。"
     },
     {
       "id": "T034",
