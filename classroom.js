@@ -68,6 +68,7 @@ if(entry.id==='T011'&&entry.preview==='oiso-seaside-preview.html'){const link=do
 if(entry.id==='T012'&&entry.preview==='hakone-route-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='箱根の地形と交通路（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T013'&&entry.preview==='yamakita-engineering-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='山北・小山と鉄道建設技術（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T014'&&entry.preview==='fuji-gotemba-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='富士山と御殿場の暮らし（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T015'&&entry.preview==='fuji-survey-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='富士山の高さと測量技術（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
