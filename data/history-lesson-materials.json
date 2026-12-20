@@ -321,12 +321,13 @@
     {
       "id": "T030",
       "verse": 30,
-      "title": "参詣と鉄道はどう関係したか",
+      "title": "豊川稲荷と参詣鉄道の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "toyokawa-railway-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。路線変化、仮想収支、討論。"
     },
     {
       "id": "T031",
