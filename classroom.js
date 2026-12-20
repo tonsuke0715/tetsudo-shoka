@@ -90,6 +90,7 @@ if(entry.id==='T032'&&entry.preview==='arimatsu-shibori-preview.html'){const lin
 if(entry.id==='T033'&&entry.preview==='atsuta-national-view-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='熱田神宮と明治時代の国家観（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T034'&&entry.preview==='nobi-earthquake-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='濃尾地震と近代日本の防災（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T035'&&entry.preview==='yoro-legend-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='養老の滝の伝承と社会の価値観（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T036'&&entry.preview==='sekigahara-government-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='関ヶ原の戦いと江戸幕府の成立（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
