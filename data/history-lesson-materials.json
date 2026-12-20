@@ -115,9 +115,10 @@
       "title": "海水浴はいつ広まったか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-06-11.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T011-oiso.md",
+      "preview": "oiso-seaside-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原史料未照合。"
     },
     {
       "id": "T012",
