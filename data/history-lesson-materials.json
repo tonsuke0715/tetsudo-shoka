@@ -486,12 +486,13 @@
     {
       "id": "T045",
       "verse": 45,
-      "title": "人物の記憶は場所にどう残るか",
+      "title": "大石良雄と赤穂事件の歴史認識",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "yamashina-ako-memory-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。時代・立場切替、討論。個別史料未照合。"
     },
     {
       "id": "T046",
