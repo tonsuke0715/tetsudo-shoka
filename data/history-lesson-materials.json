@@ -255,12 +255,13 @@
     {
       "id": "T024",
       "verse": 24,
-      "title": "伝説と史実はどう区別するか",
+      "title": "小夜の中山と鉄道による旅の変化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "sayononakayama-travel-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・画像権利未照合。"
     },
     {
       "id": "T025",
