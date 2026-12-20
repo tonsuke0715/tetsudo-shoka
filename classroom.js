@@ -63,6 +63,7 @@ if(entry.id==='T006'&&entry.preview==='kamakura-bakufu-preview.html'){const link
 if(entry.id==='T007'&&entry.preview==='kamakura-legend-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='鎌倉の伝承を考える教材を開く（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T008'&&entry.preview==='kamakura-heritage-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='鎌倉幕府跡と歴史の保存（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T009'&&entry.preview==='kamakura-temples-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='鎌倉の寺院と武家社会（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T010'&&entry.preview==='yokosuka-arsenal-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='横須賀と日本の近代化（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
