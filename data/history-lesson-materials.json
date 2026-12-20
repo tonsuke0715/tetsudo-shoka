@@ -137,9 +137,10 @@
       "title": "山地を鉄道はどう越えたか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T013-yamakita.md",
+      "preview": "yamakita-engineering-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原史料未照合。"
     },
     {
       "id": "T014",
