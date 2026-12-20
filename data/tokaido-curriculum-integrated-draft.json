@@ -815,13 +815,13 @@
         "富士川",
         "身延の舟"
       ],
-      "questionCandidate": "伝承と交通史をどう区別するか",
+      "questionCandidate": "平氏の軍勢は、本当に水鳥の羽音だけで逃げ出したのだろうか。",
       "relatedTopics": [],
       "status": "draft",
       "originalImageVerified": false,
       "studentVisible": false,
       "sourceIds": [],
-      "notes": "",
+      "notes": "軍記と史実の比較を中心とする暫定案。河川交通は未実装。",
       "researchDocument": "docs/tokaido-research-18-24.md",
       "researchTermsCandidate": [
         "鳥の羽音",
