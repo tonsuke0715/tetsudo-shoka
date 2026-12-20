@@ -365,12 +365,13 @@
     {
       "id": "T034",
       "verse": 34,
-      "title": "災害の記憶はどう残るか",
+      "title": "濃尾地震と近代日本の防災",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "nobi-earthquake-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。断層模式図、比較条件、討論、追加資料。"
     },
     {
       "id": "T035",
