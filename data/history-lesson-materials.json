@@ -156,12 +156,13 @@
     {
       "id": "T015",
       "verse": 15,
-      "title": "昔の高さの単位は何か",
+      "title": "富士山の高さと測量技術",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "fuji-survey-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・政策史料未照合。"
     },
     {
       "id": "T016",
