@@ -60,9 +60,10 @@
       "title": "なぜ鎌倉が政治の拠点になったか",
       "status": "draft",
       "studentVisible": false,
-      "researchDocument": "docs/tokaido-research-06-11.md",
-      "preview": null,
-      "sourceIds": []
+      "researchDocument": "docs/tokaido-inquiry-T006-kamakura.md",
+      "preview": "kamakura-bakufu-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原史料未審査。"
     },
     {
       "id": "T007",
