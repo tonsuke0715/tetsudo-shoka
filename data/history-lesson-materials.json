@@ -167,12 +167,13 @@
     {
       "id": "T016",
       "verse": 16,
-      "title": "鉄道と参詣はどう関係したか",
+      "title": "三島の鉄道誘致と地域社会",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-12-17.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "mishima-railway-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。約定書原本・原歌詞未照合。"
     },
     {
       "id": "T017",
