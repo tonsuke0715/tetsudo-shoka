@@ -464,12 +464,13 @@
     {
       "id": "T043",
       "verse": 43,
-      "title": "近江八景は何を表現するか",
+      "title": "琵琶湖と人々の信仰・地域文化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "biwako-faith-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。名所切替、模式図、討論。個別資料未照合。"
     },
     {
       "id": "T044",
