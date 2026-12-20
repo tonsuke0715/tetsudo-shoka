@@ -288,12 +288,13 @@
     {
       "id": "T027",
       "verse": 27,
-      "title": "土地利用はどう変わったか",
+      "title": "浜松の楽器産業と近代工業の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "hamamatsu-industry-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。条件選択、討論、T025リンク。"
     },
     {
       "id": "T028",
