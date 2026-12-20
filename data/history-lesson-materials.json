@@ -497,12 +497,13 @@
     {
       "id": "T046",
       "verse": 46,
-      "title": "駅と都市の関係はどう変わったか",
+      "title": "京都駅と近代都市の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kyoto-station-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。交通網切替、立場比較、討論。"
     },
     {
       "id": "T047",
