@@ -222,12 +222,13 @@
     {
       "id": "T021",
       "verse": 21,
-      "title": "峠の交通はどう変化したか",
+      "title": "静岡の城下町と交通の発達",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "shizuoka-city-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・原史料未照合。"
     },
     {
       "id": "T022",
