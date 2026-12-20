@@ -211,12 +211,13 @@
     {
       "id": "T020",
       "verse": 20,
-      "title": "景勝地はどう形成されたか",
+      "title": "三保松原と日本の文化遺産",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "miho-heritage-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・作品画像権利未照合。"
     },
     {
       "id": "T021",
