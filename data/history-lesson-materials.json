@@ -343,12 +343,13 @@
     {
       "id": "T032",
       "verse": 32,
-      "title": "工芸と街道はどう関係したか",
+      "title": "鳴海絞りと街道が育てた地域産業",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "arimatsu-shibori-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。工程切替、販路討論、再興資料。"
     },
     {
       "id": "T033",
