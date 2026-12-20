@@ -74,6 +74,7 @@ if(entry.id==='T017'&&entry.preview==='numazu-coast-preview.html'){const link=do
 if(entry.id==='T018'&&entry.preview==='fujikawa-history-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='富士川の戦いと歴史的事実（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T019'&&entry.preview==='okitsu-industry-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='興津の名産品と地域の産業（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T019'){const ext=d.entries.find(x=>x.id==='T019-EX01'&&x.preview==='shizuoka-tea-preview.html');if(ext){const link=document.createElement('a');link.href=ext.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='発展教材：静岡の茶畑（成人模擬授業用）';panel.append(link);}}
+if(entry.id==='T020'&&entry.preview==='miho-heritage-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='三保松原と日本の文化遺産（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
