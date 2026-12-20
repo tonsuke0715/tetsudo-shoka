@@ -431,12 +431,13 @@
     {
       "id": "T040",
       "verse": 40,
-      "title": "文学の伝承をどう検証するか",
+      "title": "石山寺と紫式部、日本の文学文化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "ishiyama-murasaki-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。仮名の例、資料候補比較、討論。原資料未収録。"
     },
     {
       "id": "T041",
