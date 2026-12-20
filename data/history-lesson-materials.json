@@ -200,12 +200,13 @@
     {
       "id": "T019",
       "verse": 19,
-      "title": "名産品はなぜ生まれたか",
+      "title": "興津の名産品と地域の産業",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "okitsu-industry-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・原史料未照合。"
     },
     {
       "id": "T020",
