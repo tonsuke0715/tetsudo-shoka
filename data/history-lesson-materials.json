@@ -398,12 +398,13 @@
     {
       "id": "T037",
       "verse": 37,
-      "title": "なぜ交通の分岐点となったか",
+      "title": "琵琶湖と米原の交通網の発達",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "maibara-transport-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。交通網切替、立場別討論、追加資料。"
     },
     {
       "id": "T038",
