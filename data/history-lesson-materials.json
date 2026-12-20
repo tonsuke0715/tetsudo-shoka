@@ -475,12 +475,13 @@
     {
       "id": "T044",
       "verse": 44,
-      "title": "都の位置はなぜ変わったか",
+      "title": "近江大津宮と古代日本の都",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-37-44.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "otsu-capital-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。都の位置切替、討論、史料候補。"
     },
     {
       "id": "T045",
