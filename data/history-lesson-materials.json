@@ -332,12 +332,13 @@
     {
       "id": "T031",
       "verse": 31,
-      "title": "人物伝承をどう確かめるか",
+      "title": "徳川家康と江戸幕府の成立",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-31-36.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "okazaki-ieyasu-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。拠点切替、討論、伝承クイズ。歌詞全文保留。"
     },
     {
       "id": "T032",
