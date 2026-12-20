@@ -244,12 +244,13 @@
     {
       "id": "T023",
       "verse": 23,
-      "title": "交通の変化は仕事にどう影響したか",
+      "title": "大井川と交通の近代化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "oigawa-modernization-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。茶産業発展教材へのリンクあり。原史料未照合。"
     },
     {
       "id": "T024",
