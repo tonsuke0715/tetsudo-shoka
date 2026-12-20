@@ -299,12 +299,13 @@
     {
       "id": "T028",
       "verse": 28,
-      "title": "水上の鉄道はどう建設されたか",
+      "title": "浜名湖と鉄道橋の建設",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "hamana-bridge-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。仮想経路比較、道路橋と鉄道橋の区別。"
     },
     {
       "id": "T029",
