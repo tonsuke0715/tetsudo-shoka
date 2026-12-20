@@ -84,6 +84,7 @@ if(entry.id==='T026'&&entry.preview==='suwa-omiwatari-preview.html'){const link=
 if(entry.id==='T027'&&entry.preview==='hamamatsu-industry-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='浜松の楽器産業と近代工業の発展（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T028'&&entry.preview==='hamana-bridge-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='浜名湖と鉄道橋の建設（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T029'&&entry.preview==='hamana-lake-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='浜名湖の形成と人々の暮らし（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T030'&&entry.preview==='toyokawa-railway-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='豊川稲荷と参詣鉄道の発展（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
