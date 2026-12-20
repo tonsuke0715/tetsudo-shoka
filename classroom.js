@@ -99,6 +99,7 @@ if(entry.id==='T041'&&entry.preview==='awazu-yoshinaka-preview.html'){const link
 if(entry.id==='T042'&&entry.preview==='biwako-water-transport-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='琵琶湖の水運と地域経済（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T043'&&entry.preview==='biwako-faith-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='琵琶湖と人々の信仰・地域文化（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T044'&&entry.preview==='otsu-capital-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='近江大津宮と古代日本の都（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T045'&&entry.preview==='yamashina-ako-memory-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='大石良雄と赤穂事件の歴史認識（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
