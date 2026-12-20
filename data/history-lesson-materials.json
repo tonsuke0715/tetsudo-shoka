@@ -189,12 +189,13 @@
     {
       "id": "T018",
       "verse": 18,
-      "title": "伝承と交通史をどう区別するか",
+      "title": "富士川の戦いと歴史的事実",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-18-24.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "fujikawa-history-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。原歌詞・原史料未照合。"
     },
     {
       "id": "T019",
