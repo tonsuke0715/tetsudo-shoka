@@ -266,12 +266,13 @@
     {
       "id": "T025",
       "verse": 25,
-      "title": "河川は交通にどんな影響を与えたか",
+      "title": "天竜川と人々の暮らし",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-25-30.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "tenryu-river-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。流域模式図と治水討論。"
     },
     {
       "id": "T026",
