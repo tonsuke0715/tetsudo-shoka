@@ -717,12 +717,13 @@
     {
       "id": "T066",
       "verse": 66,
-      "title": "鉄道網の拡大は地域をどう結んだか",
+      "title": "全国鉄道網の形成と地域間の相互依存",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "national-rail-network-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。公開翻刻確認、初版原画像未照合。仮想交通網と史実を区別。"
     },
     {
       "id": "T001-shinbashi",
