@@ -618,12 +618,13 @@
     {
       "id": "T057",
       "verse": 57,
-      "title": "城の役割はなぜ変わったか",
+      "title": "大阪の商業都市としての発展と大阪城の役割",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "osaka-commerce-preview.html",
+      "sourceIds": [],
+      "note": "重点探究・成人模擬授業用。城の時代切替、流通モデル、討論。"
     },
     {
       "id": "T058",
