@@ -108,6 +108,7 @@ if(entry.id==='T050'&&entry.preview==='kyoto-tourism-preview.html'){const link=d
 if(entry.id==='T051'&&entry.preview==='biwako-canal-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='琵琶湖疏水と明治時代の京都の近代化（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T052'&&entry.preview==='nishijin-yuzen-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='西陣織・京友禅と伝統産業の近代化（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T053'&&entry.preview==='kyoto-products-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='京都の特産品と地域経済（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T054'&&entry.preview==='yamazaki-geography-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='山崎の地形と交通・政治（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
