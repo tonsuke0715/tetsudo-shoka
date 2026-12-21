@@ -34,12 +34,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像4コマ・本文1頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -95,7 +95,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -113,12 +114,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像4コマ・本文1頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -174,7 +175,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -192,12 +194,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像5コマ・本文2頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -253,7 +255,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -271,12 +274,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像5コマ・本文2頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -332,7 +335,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -350,12 +354,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像5コマ・本文3頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -411,7 +415,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -429,12 +434,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像5コマ・本文3頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -490,7 +495,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -508,12 +514,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像6コマ・本文4頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -569,7 +575,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -587,12 +594,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像6コマ・本文4頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -648,7 +655,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -666,12 +674,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像6コマ・本文5頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -727,7 +735,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -745,12 +754,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像6コマ・本文5頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -806,7 +815,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -824,12 +834,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像7コマ・本文6頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -885,7 +895,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -907,12 +918,12 @@
       ],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像7コマ・本文6頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。 確認語句：國府津おるれば馬車ありて"
             }
           ],
           "reviewer": null,
@@ -968,7 +979,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -986,12 +998,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像7コマ・本文7頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1047,7 +1059,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1065,12 +1078,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像7コマ・本文7頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1126,7 +1139,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1144,12 +1158,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像8コマ・本文8頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1205,7 +1219,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1223,12 +1238,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像8コマ・本文8頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1284,7 +1299,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1302,12 +1318,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像8コマ・本文9頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1363,7 +1379,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1381,12 +1398,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像8コマ・本文9頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1442,7 +1459,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1460,12 +1478,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像9コマ・本文10頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1521,7 +1539,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1539,12 +1558,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像9コマ・本文10頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1600,7 +1619,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1618,12 +1638,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像9コマ・本文11頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1679,7 +1699,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1697,12 +1718,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像9コマ・本文11頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1758,7 +1779,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1776,12 +1798,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像10コマ・本文12頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1837,7 +1859,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1855,12 +1878,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像10コマ・本文12頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1916,7 +1939,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -1934,12 +1958,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像10コマ・本文13頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -1995,7 +2019,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2013,12 +2038,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像10コマ・本文13頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2074,7 +2099,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2092,12 +2118,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像11コマ・本文14頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2153,7 +2179,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2171,12 +2198,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像11コマ・本文14頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2232,7 +2259,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2253,12 +2281,12 @@
       ],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像11コマ・本文15頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。 確認語句：左は入海しづかにて／右は遠州洋ちかく"
             }
           ],
           "reviewer": null,
@@ -2314,7 +2342,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2332,12 +2361,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像11コマ・本文15頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2393,7 +2422,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2411,12 +2441,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像12コマ・本文16頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2472,7 +2502,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2490,12 +2521,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像12コマ・本文16頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2551,7 +2582,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2569,12 +2601,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像12コマ・本文17頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2630,7 +2662,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2648,12 +2681,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像12コマ・本文17頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2709,7 +2742,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2727,12 +2761,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像13コマ・本文18頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2788,7 +2822,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2806,12 +2841,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像13コマ・本文18頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2867,7 +2902,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2885,12 +2921,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像13コマ・本文19頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -2946,7 +2982,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -2964,12 +3001,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像13コマ・本文19頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -3025,7 +3062,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3104,7 +3142,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3186,7 +3225,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3265,7 +3305,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3344,7 +3385,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3423,7 +3465,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3502,7 +3545,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3581,7 +3625,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3660,7 +3705,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3739,7 +3785,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3818,7 +3865,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3897,7 +3945,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -3976,7 +4025,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4055,7 +4105,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4134,7 +4185,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4213,7 +4265,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4292,7 +4345,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4371,7 +4425,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4450,7 +4505,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4529,7 +4585,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4608,7 +4665,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4687,7 +4745,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4766,7 +4825,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4845,7 +4905,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -4924,7 +4985,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5003,7 +5065,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5082,7 +5145,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5161,7 +5225,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5242,7 +5307,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5260,12 +5326,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像4コマ・本文1頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -5321,7 +5387,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5344,12 +5411,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像4コマ・本文1頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -5405,7 +5472,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     },
     {
@@ -5423,12 +5491,12 @@
       "reviewFlags": [],
       "checks": {
         "lyrics": {
-          "status": "blocked",
+          "status": "pending",
           "evidence": [
             {
-              "sourceId": "S001",
-              "locator": "書誌検索結果のみ",
-              "note": "原画像未取得。初版初刷・本文ページ未確認。"
+              "sourceId": "S010",
+              "locator": "画像9コマ・本文10頁",
+              "note": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
             }
           ],
           "reviewer": null,
@@ -5484,7 +5552,8 @@
       "lyricsCandidateSourceIds": [
         "S001",
         "S008",
-        "S009"
+        "S009",
+        "S010"
       ]
     }
   ]
