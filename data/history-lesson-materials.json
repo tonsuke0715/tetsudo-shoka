@@ -673,12 +673,13 @@
     {
       "id": "T062",
       "verse": 62,
-      "title": "港の国際的役割は何か",
+      "title": "神戸港の開港と国際貿易",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kobe-port-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。開港地比較、交通網模式図、討論。原画像未照合。"
     },
     {
       "id": "T063",
