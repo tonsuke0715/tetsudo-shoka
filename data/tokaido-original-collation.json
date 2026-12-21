@@ -46,7 +46,12 @@
         "愛宕の山に入りのこる",
         "月を旅路の友として"
       ],
-      "modernText": null,
+      "modernText": [
+        "汽笛一声新橋を",
+        "はや我汽車は離れたり",
+        "愛宕の山に入りのこる",
+        "月を旅路の友として"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 4,
@@ -76,7 +81,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 2,
@@ -88,7 +95,12 @@
         "雪は消えても消えのこる",
         "名は千載の後までも"
       ],
-      "modernText": null,
+      "modernText": [
+        "右は高輪泉岳寺",
+        "四十七士の墓どころ",
+        "雪は消えても消えのこる",
+        "名は千載の後までも"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 4,
@@ -110,7 +122,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 3,
@@ -122,7 +136,12 @@
         "海のあなたにうすがすむ",
         "山は上總か房州か"
       ],
-      "modernText": null,
+      "modernText": [
+        "窓より近く品川の",
+        "台場も見えて波白く",
+        "海のあなたにうすがすむ",
+        "山は上総か房州か"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
@@ -159,7 +178,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 4,
@@ -171,7 +192,12 @@
         "大師河原は程ちかし",
         "急げや電氣の道すぐに"
       ],
-      "modernText": null,
+      "modernText": [
+        "梅に名をえし大森を",
+        "すぐれば早も川崎の",
+        "大師河原は程ちかし",
+        "急げや電気の道すぐに"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
@@ -201,7 +227,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 5,
@@ -213,7 +241,12 @@
         "湊を見れば百舟の",
         "煙は空をこがすまで"
       ],
-      "modernText": null,
+      "modernText": [
+        "鶴見神奈川あとにして",
+        "ゆけば横浜ステーション",
+        "湊を見れば百舟の",
+        "煙は空をこがすまで"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
@@ -257,7 +290,9 @@
           "source": "S010",
           "status": "provisional-visual-observation"
         }
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 6,
@@ -269,7 +304,12 @@
         "つぎは鎌倉鶴が岡",
         "源氏の古跡や尋ね見ん"
       ],
-      "modernText": null,
+      "modernText": [
+        "横須賀ゆきは乗替と",
+        "呼ばれておるる大船の",
+        "つぎは鎌倉鶴が岡",
+        "源氏の古跡や尋ね見ん"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
@@ -306,7 +346,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 7,
@@ -318,7 +360,12 @@
         "別當公曉のかくれしと",
         "歴史にあるは此蔭よ"
       ],
-      "modernText": null,
+      "modernText": [
+        "八幡宮の石段に",
+        "立てる一木の大鴨脚樹",
+        "別当公暁のかくれしと",
+        "歴史にあるは此蔭よ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
@@ -378,7 +425,9 @@
           "source": "S010",
           "status": "provisional-visual-observation"
         }
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 8,
@@ -390,7 +439,12 @@
         "松風さむく日は暮れて",
         "こたへぬ石碑は苔あをし"
       ],
-      "modernText": null,
+      "modernText": [
+        "ここに開きし頼朝が",
+        "幕府のあとは何かたぞ",
+        "松風さむく日は暮れて",
+        "こたえぬ石碑は苔あおし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
@@ -420,7 +474,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 9,
@@ -432,7 +488,12 @@
         "片瀬腰越江の島も",
         "たゞ半日の道ぞかし"
       ],
-      "modernText": null,
+      "modernText": [
+        "北は円覚建長寺",
+        "南は大仏星月夜",
+        "片瀬腰越江の島も",
+        "ただ半日の道ぞかし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
@@ -483,7 +544,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 10,
@@ -495,7 +558,12 @@
         "見よやドックに集まりし",
         "わが軍艦の壯大を"
       ],
-      "modernText": null,
+      "modernText": [
+        "汽車より逗子をながめつつ",
+        "はや横須賀に着きにけり",
+        "見よやドックに集まりし",
+        "わが軍艦の壮大を"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
@@ -532,7 +600,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 11,
@@ -544,7 +614,12 @@
         "海水浴に名を得たる",
         "大磯みえて波すゞし"
       ],
-      "modernText": null,
+      "modernText": [
+        "支線をあとに立ちかえり",
+        "わたる相模の馬入川",
+        "海水浴に名を得たる",
+        "大磯みえて波すずし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
@@ -583,7 +658,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 12,
@@ -595,7 +672,12 @@
         "箱根八里の山道も",
         "あれ見よ雲の間より"
       ],
-      "modernText": null,
+      "modernText": [
+        "国府津おるれば馬車ありて",
+        "酒匂小田原こほからず",
+        "箱根八里の山道も",
+        "あれ見よ雲の間より"
+      ],
       "variantNote": "本所蔵本は馬車。版間比較未完了。",
       "status": "pending",
       "imageFrame": 7,
@@ -640,7 +722,9 @@
           "source": "S010",
           "status": "provisional-visual-observation"
         }
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 13,
@@ -652,7 +736,12 @@
         "今もわすれぬ鐵橋の",
         "下ゆく水のおもしろさ"
       ],
-      "modernText": null,
+      "modernText": [
+        "いでてはくぐるトンネルの",
+        "前後は山北小山駅",
+        "今もわすれぬ鉄橋の",
+        "下ゆく水のおもしろさ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
@@ -703,7 +792,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 14,
@@ -715,7 +806,12 @@
         "雪の冠雲の帶",
         "いつもけだかき姿にて"
       ],
-      "modernText": null,
+      "modernText": [
+        "はるかにみえし富士の嶺は",
+        "はや我そばに来りたり",
+        "雪の冠雲の帯",
+        "いつもけだかき姿にて"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
@@ -752,7 +848,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 15,
@@ -764,7 +862,12 @@
         "高さは一萬數千尺",
         "十三州もたゞ一目"
       ],
-      "modernText": null,
+      "modernText": [
+        "ここぞ御殿場夏ならば",
+        "われも登山をこころみん",
+        "高さは一万数千尺",
+        "十三州もただ一目"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
@@ -822,7 +925,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 16,
@@ -834,7 +939,12 @@
         "驛には此地の名をえたる",
         "官幣大社の宮居あり"
       ],
-      "modernText": null,
+      "modernText": [
+        "三島は近年ひらけたる",
+        "豆相線路のわかれみち",
+        "駅には此地の名をえたる",
+        "官幣大社の宮居あり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
@@ -864,7 +974,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 17,
@@ -876,7 +988,12 @@
         "春は花さく桃のころ",
         "夏はすゞしき海のそば"
       ],
-      "modernText": null,
+      "modernText": [
+        "沼津の海に聞えたる",
+        "里は牛伏我入道",
+        "春は花さく桃のころ",
+        "夏はすずしき海のそば"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
@@ -906,7 +1023,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 18,
@@ -918,7 +1037,12 @@
         "今は汽車ゆく富士川を",
         "下るは身延の歸り舟"
       ],
-      "modernText": null,
+      "modernText": [
+        "鳥の羽音におどろきし",
+        "平家の話は背にして",
+        "今は汽車ゆく富士川を",
+        "下るは身延の帰り舟"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
@@ -948,7 +1072,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 19,
@@ -960,7 +1086,12 @@
         "清水につゞく江尻より",
         "ゆけば程なき久能山"
       ],
-      "modernText": null,
+      "modernText": [
+        "世に名も高き興津鯛",
+        "鐘の音ひびく清見寺",
+        "清水につづく江尻より",
+        "ゆけば程なき久能山"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
@@ -997,7 +1128,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 20,
@@ -1009,7 +1142,12 @@
         "波にながむる舟人は",
         "夏も冬とや思ふらん"
       ],
-      "modernText": null,
+      "modernText": [
+        "三保の松原田子の浦",
+        "さかさにうつる富士の嶺を",
+        "波にながむる舟人は",
+        "夏も冬とや思うらん"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
@@ -1031,7 +1169,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 21,
@@ -1043,7 +1183,12 @@
         "わたればこゝぞ宇津の谷の",
         "山きりぬきし洞の道"
       ],
-      "modernText": null,
+      "modernText": [
+        "駿州一の大都会",
+        "静岡いでて阿部川を",
+        "わたればここぞ宇津の谷の",
+        "山きりぬきし洞の道"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
@@ -1094,7 +1239,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 22,
@@ -1106,7 +1253,12 @@
         "御威は千代に燃ゆる火の",
         "燒津の原はこゝなれや"
       ],
-      "modernText": null,
+      "modernText": [
+        "莽より抜けておのずから",
+        "草なぎはらいし御剣の",
+        "御威は千代に燃ゆる火の",
+        "焼津の原はここなれや"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
@@ -1171,7 +1323,9 @@
           "source": "S010",
           "status": "provisional-visual-observation"
         }
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 23,
@@ -1183,7 +1337,12 @@
         "むかしは人を肩にのせ",
         "わたりし話も夢のあと"
       ],
-      "modernText": null,
+      "modernText": [
+        "春さく花の藤枝も",
+        "すぎて島田の大井川",
+        "むかしは人を肩にのせ",
+        "わたりし話も夢のあと"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
@@ -1205,7 +1364,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 24,
@@ -1217,7 +1378,12 @@
         "小夜の中山夜泣石",
         "問へども知らぬよその空"
       ],
-      "modernText": null,
+      "modernText": [
+        "いつしか又も暗くなる",
+        "世界は夜かトンネルか",
+        "小夜の中山夜泣石",
+        "問へども知らぬよその空"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
@@ -1239,7 +1405,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 25,
@@ -1251,7 +1419,12 @@
         "さかまき來る天龍の",
         "川瀬の波に雪ぞちる"
       ],
-      "modernText": null,
+      "modernText": [
+        "掛川袋井中泉",
+        "いつしかあとに早なりて",
+        "さかまき来る天竜の",
+        "川瀬の波に雪ぞちる"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
@@ -1288,7 +1461,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 26,
@@ -1300,7 +1475,12 @@
         "雪と氷の懸橋を",
         "わたるは神か里人か"
       ],
-      "modernText": null,
+      "modernText": [
+        "この水上にありと聞く",
+        "諏訪の湖水の冬げしき",
+        "雪と氷の懸橋を",
+        "わたるは神か里人か"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
@@ -1322,7 +1502,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 27,
@@ -1334,7 +1516,12 @@
         "うしろに走る愉快さを",
         "うたふか磯の波のこゑ"
       ],
-      "modernText": null,
+      "modernText": [
+        "琴ひく風の浜松も",
+        "菜種に蝶の舞坂も",
+        "うしろに走る愉快さを",
+        "うたうか磯の波のこえ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
@@ -1364,7 +1551,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 28,
@@ -1376,7 +1565,12 @@
         "たもと涼しく吹く風に",
         "夏ものこらずなりにけり"
       ],
-      "modernText": null,
+      "modernText": [
+        "煙を水に横たえて",
+        "わたる浜名の橋の上",
+        "たもと涼しく吹く風に",
+        "夏ものこらずなりにけり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
@@ -1406,7 +1600,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 29,
@@ -1418,7 +1614,12 @@
         "右は遠州洋ちかく",
         "山なす波ぞ碎けちる"
       ],
-      "modernText": null,
+      "modernText": [
+        "左は入海しづかにて",
+        "空には富士の雪しろし",
+        "右は遠州洋ちかく",
+        "山なす波ぞ砕けちる"
+      ],
       "variantNote": "本所蔵本は左＝入海、右＝遠州洋。地理・版間比較未完了。",
       "status": "pending",
       "imageFrame": 11,
@@ -1449,7 +1650,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 30,
@@ -1461,7 +1664,12 @@
         "東海道にてすぐれたる",
         "海のながめは蒲郡"
       ],
-      "modernText": null,
+      "modernText": [
+        "豊橋おりて乗る汽車は",
+        "これぞ豊川稲荷道",
+        "東海道にてすぐれたる",
+        "海のながめは蒲郡"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
@@ -1512,7 +1720,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 31,
@@ -1524,7 +1734,12 @@
         "矢矧の橋に殘れるは",
         "藤吉郎のものがたり"
       ],
-      "modernText": null,
+      "modernText": [
+        "見よや徳川家康の",
+        "おこりし土地の岡崎を",
+        "矢矧の橋に残れるは",
+        "藤吉郎のものがたり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
@@ -1554,7 +1769,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 32,
@@ -1566,7 +1783,12 @@
         "下りておよそ一里半",
         "ゆけば昔の桶狹間"
       ],
-      "modernText": null,
+      "modernText": [
+        "鳴海しぼりの産地なる",
+        "鳴海に近き大高を",
+        "下りておよそ一里半",
+        "ゆけば昔の桶狭間"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
@@ -1596,7 +1818,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 33,
@@ -1608,7 +1832,12 @@
         "その草薙の神つるぎ",
         "あふげや同胞四千萬"
       ],
-      "modernText": null,
+      "modernText": [
+        "めぐみ熱田の御やしろは",
+        "三種の神器の一つなる",
+        "その草薙の神つるぎ",
+        "あおげや同胞四千万"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
@@ -1638,7 +1867,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 34,
@@ -1650,7 +1881,12 @@
         "地震のはなしまだ消えぬ",
         "岐阜の鵜飼も見てゆかん"
       ],
-      "modernText": null,
+      "modernText": [
+        "名だかき金の鯱は",
+        "名古屋の城の光なり",
+        "地震のはなしまだ消えぬ",
+        "岐阜の鵜飼も見てゆかん"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
@@ -1681,7 +1917,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 35,
@@ -1693,7 +1931,12 @@
         "三里へだてゝ流れたり",
         "孝子の名譽とゝもに"
       ],
-      "modernText": null,
+      "modernText": [
+        "父やしなひし養老の",
+        "滝は今なほ大垣を",
+        "三里へだてて流れたり",
+        "孝子の名誉とともに"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
@@ -1744,7 +1987,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 36,
@@ -1756,7 +2001,12 @@
         "草むす屍いまもなほ",
         "吹くか膽吹の山おろし"
       ],
-      "modernText": null,
+      "modernText": [
+        "天下の旗は徳川に",
+        "帰せしいくさの関が原",
+        "草むす屍いまもなほ",
+        "吹くか胆吹の山おろし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
@@ -1823,7 +2073,9 @@
           "source": "S010",
           "status": "provisional-visual-observation"
         }
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 37,
@@ -1835,7 +2087,12 @@
         "ほとりに沿ひし米原は",
         "北陸道の分岐線"
       ],
-      "modernText": null,
+      "modernText": [
+        "山はうしろに立ち去りて",
+        "前に来るは琵琶の海",
+        "ほとりに沿いし米原は",
+        "北陸道の分岐線"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
@@ -1865,7 +2122,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 38,
@@ -1877,7 +2136,12 @@
         "かはる名所も名物も",
         "旅の徒然のうさはらし"
       ],
-      "modernText": null,
+      "modernText": [
+        "彦根に立てる井伊の城",
+        "草津にひさぐ姥が餅",
+        "かわる名所も名物も",
+        "旅の徒然のうさはらし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
@@ -1899,7 +2163,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 39,
@@ -1911,7 +2177,12 @@
         "その八景も居ながらに",
         "見てゆく旅の樂しさよ"
       ],
-      "modernText": null,
+      "modernText": [
+        "いよいよ近く馴れくるは",
+        "近江の海の波のいろ",
+        "その八景も居ながらに",
+        "見てゆく旅の楽しさよ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
@@ -1963,7 +2234,9 @@
         ],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 40,
@@ -1975,7 +2248,12 @@
         "紫式部が筆のあと",
         "のこすはこゝよ月の夜に"
       ],
-      "modernText": null,
+      "modernText": [
+        "瀬田の長橋右に見て",
+        "ゆけば石山観世音",
+        "紫式部が筆のあと",
+        "のこすはここよ月の夜に"
+      ],
       "variantNote": "横／右",
       "status": "pending",
       "imageFrame": 14,
@@ -2035,7 +2313,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 41,
@@ -2047,7 +2327,12 @@
         "朝日將軍義仲の",
         "ほろびし深田は何かたぞ"
       ],
-      "modernText": null,
+      "modernText": [
+        "粟津の松にこととへば",
+        "答えがおなる風の声",
+        "朝日将軍義仲の",
+        "ほろびし深田は何かたぞ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
@@ -2107,7 +2392,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 42,
@@ -2119,7 +2406,12 @@
         "矢走にいそぐ舟の帆も",
         "みえてにぎはふ波の上"
       ],
-      "modernText": null,
+      "modernText": [
+        "比良の高嶺は雪ならで",
+        "花なす雲にかくれたり",
+        "矢走にいそぐ舟の帆も",
+        "みえてにぎわう波の上"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
@@ -2141,7 +2433,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 43,
@@ -2153,7 +2447,12 @@
         "夕ぐれさむき唐崎の",
         "松にや雨のかゝるらん"
       ],
-      "modernText": null,
+      "modernText": [
+        "堅田におつる雁がねの",
+        "たえまに響く三井の鐘",
+        "夕ぐれさむき唐崎の",
+        "松にや雨のかかるらん"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
@@ -2206,7 +2505,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 44,
@@ -2218,7 +2519,12 @@
         "都のあとは知らねども",
         "逢坂山はそのまゝに"
       ],
-      "modernText": null,
+      "modernText": [
+        "むかしながらの山ざくら",
+        "におうところや志賀の里",
+        "都のあとは知らねども",
+        "逢坂山はそのままに"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
@@ -2248,7 +2554,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 45,
@@ -2260,7 +2568,12 @@
         "赤き鳥居の神さびて",
         "立つは伏見の稻荷山"
       ],
-      "modernText": null,
+      "modernText": [
+        "大石良雄が山科の",
+        "その隠家はあともなし",
+        "赤き鳥居の神さびて",
+        "立つは伏見の稲荷山"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
@@ -2313,7 +2626,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 46,
@@ -2325,7 +2640,12 @@
         "京都〳〵と呼びたつる",
         "驛夫のこゑも勇ましや"
       ],
-      "modernText": null,
+      "modernText": [
+        "東寺の塔を左にて",
+        "とまれば七条ステーション",
+        "京都京都と呼びたつる",
+        "駅夫のこえも勇ましや"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
@@ -2375,7 +2695,9 @@
         ],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 47,
@@ -2387,7 +2709,12 @@
         "今も雲井の空たかく",
         "あふぐ清凉紫宸殿"
       ],
-      "modernText": null,
+      "modernText": [
+        "ここは桓武のみかどより",
+        "千有余年の都の地",
+        "今も雲井の空たかく",
+        "あおぐ清凉紫宸殿"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
@@ -2424,7 +2751,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 48,
@@ -2436,7 +2765,12 @@
         "かれとこれとの麓ゆく",
         "水は加茂川桂川"
       ],
-      "modernText": null,
+      "modernText": [
+        "東に立てる東山",
+        "西に聳ゆる嵐山",
+        "かれとこれとの麓ゆく",
+        "水は加茂川桂川"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
@@ -2458,7 +2792,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 49,
@@ -2470,7 +2806,12 @@
         "ながれも清き水上に",
         "君がよまもる加茂の宮"
       ],
-      "modernText": null,
+      "modernText": [
+        "祇園清水智恩院",
+        "吉田黒谷真如堂",
+        "ながれも清き水上に",
+        "君がよまもる加茂の宮"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
@@ -2500,7 +2841,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 50,
@@ -2512,7 +2855,12 @@
         "櫻は春の嵯峨御室",
         "紅葉は秋の高雄山"
       ],
-      "modernText": null,
+      "modernText": [
+        "夏は納凉の四条橋",
+        "冬は雪見の銀閣寺",
+        "桜は春の嵯峨御室",
+        "紅葉は秋の高雄山"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
@@ -2549,7 +2897,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 51,
@@ -2561,7 +2911,12 @@
         "岩切り拔きて舟をやる",
         "智識の進歩も見られたり"
       ],
-      "modernText": null,
+      "modernText": [
+        "琵琶湖を引きて通したる",
+        "疏水の工事は南禅寺",
+        "岩切り抜きて舟をやる",
+        "智識の進歩も見られたり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
@@ -2614,7 +2969,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 52,
@@ -2626,7 +2983,12 @@
         "西陣織の綾錦",
         "友禪染の花もみぢ"
       ],
-      "modernText": null,
+      "modernText": [
+        "神社仏閣山水の",
+        "外に京都の物産は",
+        "西陣織の綾錦",
+        "友禅染の花もみじ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
@@ -2663,7 +3025,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 53,
@@ -2675,7 +3039,12 @@
         "みやげを提げていざ立たん",
         "あとに名殘は殘れども"
       ],
-      "modernText": null,
+      "modernText": [
+        "扇おしろい京都紅",
+        "また加茂川の鷺しらず",
+        "みやげを提げていざ立たん",
+        "あとに名残は残れども"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
@@ -2712,7 +3081,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 54,
@@ -2724,7 +3095,12 @@
         "行幸ありし先帝の",
         "かしこきあとぞ忍ばるゝ"
       ],
-      "modernText": null,
+      "modernText": [
+        "山崎おりて淀川を",
+        "わたる向こうは男山",
+        "行幸ありし先帝の",
+        "かしこきあとぞ忍ばるる"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
@@ -2754,7 +3130,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 55,
@@ -2766,7 +3144,12 @@
         "またゝくひまに今はゆく",
         "煙たえせぬ陸の道"
       ],
-      "modernText": null,
+      "modernText": [
+        "淀の川舟さをさして",
+        "くだりし旅はむかしにて",
+        "またたくひまに今はゆく",
+        "煙たえせぬ陸の道"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
@@ -2796,7 +3179,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 56,
@@ -2808,7 +3193,12 @@
         "はや大阪につきにけり",
         "梅田は我をむかへたり"
       ],
-      "modernText": null,
+      "modernText": [
+        "おくり迎うる程もなく",
+        "茨木吹田うちすぎて",
+        "はや大阪につきにけり",
+        "梅田は我をむかえたり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
@@ -2830,7 +3220,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 57,
@@ -2842,7 +3234,12 @@
         "豐太閤のきづきたる",
         "城に師團はおかれたり"
       ],
-      "modernText": null,
+      "modernText": [
+        "三府の一に位して",
+        "商業繁華の大阪市",
+        "豊太閤のきづきたる",
+        "城に師団はおかれたり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
@@ -2879,7 +3276,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 58,
@@ -2891,7 +3290,12 @@
         "安治川口に入る舟の",
         "煙は日夜たえまなし"
       ],
-      "modernText": null,
+      "modernText": [
+        "ここぞ昔の難波の津",
+        "ここぞ高津の宮のあと",
+        "安治川口に入る舟の",
+        "煙は日夜たえまなし"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
@@ -2928,7 +3332,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 59,
@@ -2940,7 +3346,12 @@
         "佛法最初の寺と聞く",
         "四天王寺はあれかとよ"
       ],
-      "modernText": null,
+      "modernText": [
+        "鳥も翔らぬ大空に",
+        "かすむ五重の塔の影",
+        "仏法最初の寺と聞く",
+        "四天王寺はあれかとよ"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
@@ -2970,7 +3381,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 60,
@@ -2982,7 +3395,12 @@
         "神崎川のながれのみ",
         "淺黄にゆくぞ美しき"
       ],
-      "modernText": null,
+      "modernText": [
+        "大阪いでて右左",
+        "菜種ならざる畑もなし",
+        "神崎川のながれのみ",
+        "浅黄にゆくぞ美しき"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
@@ -3019,7 +3437,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 61,
@@ -3031,7 +3451,12 @@
         "池田伊丹と名にきゝし",
         "酒の産地もとほるなり"
       ],
-      "modernText": null,
+      "modernText": [
+        "神崎よりはのりかえて",
+        "ゆあみにのぼる有馬山",
+        "池田伊丹と名にききし",
+        "酒の産地もとおるなり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
@@ -3077,7 +3502,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 62,
@@ -3089,7 +3516,12 @@
         "亞米利加露西亞支那印度",
         "瀬戸内がよひも交じりたり"
       ],
-      "modernText": null,
+      "modernText": [
+        "神戸は五港の一つにて",
+        "あつまる汽船のかずかずは",
+        "亜米利加露西亜支那印度",
+        "瀬戸内がよいも交じりたり"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
@@ -3139,7 +3571,9 @@
         ],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 63,
@@ -3151,7 +3585,12 @@
         "山には絶えず布引の",
         "瀧見に人ものぼりゆく"
       ],
-      "modernText": null,
+      "modernText": [
+        "磯にはながめ晴れわたる",
+        "和田のみさきを控へつつ",
+        "山には絶えず布引の",
+        "滝見に人ものぼりゆく"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 20,
@@ -3204,7 +3643,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 64,
@@ -3216,7 +3657,12 @@
         "いしぶみ高き湊川",
         "ながれて世々の人ぞ知る"
       ],
-      "modernText": null,
+      "modernText": [
+        "七度うまれて君が代を",
+        "まもるといいし楠公の",
+        "いしぶみ高き湊川",
+        "ながれて世々の人ぞ知る"
+      ],
       "variantNote": null,
       "status": "pending",
       "imageFrame": 20,
@@ -3246,7 +3692,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 65,
@@ -3258,7 +3706,12 @@
         "神戸のやどに身をおくも",
         "人に翼の汽車の恩"
       ],
-      "modernText": null,
+      "modernText": [
+        "おもえば夢か時のまに",
+        "五十三次はしりきて",
+        "神戸のやどに身をおくも",
+        "人に翼の汽車の恩"
+      ],
       "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
       "status": "pending",
       "imageFrame": 20,
@@ -3281,7 +3734,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     },
     {
       "verse": 66,
@@ -3293,7 +3748,12 @@
         "天氣は明日も望あり",
         "柳にかすむ月の影"
       ],
-      "modernText": null,
+      "modernText": [
+        "明けなば更に乗りかえて",
+        "山陽道を進ままし",
+        "天気は明日も望あり",
+        "柳にかすむ月の影"
+      ],
       "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
       "status": "pending",
       "imageFrame": 20,
@@ -3347,7 +3807,9 @@
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
-      }
+      },
+      "modernTextStatus": "draft-pending-human-review",
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
     }
   ],
   "precisionAudit": {
@@ -3372,5 +3834,12 @@
     "releaseBlocked": true,
     "priorityObservations": 5,
     "remaining": "全66番のルビ逐字照合、異体字の原字形確認、第39・46・62番の縦書き踊り字再確認、版間比較。"
+  },
+  "modernTextAudit": {
+    "date": "2026-12-21",
+    "scope": "66番264句",
+    "status": "draft",
+    "changedLines": 111,
+    "releaseBlocked": true
   }
 }
