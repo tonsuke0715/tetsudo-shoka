@@ -31,7 +31,7 @@
       "call": "PID 1869906",
       "provider": "国立国会図書館",
       "url": "https://jpsearch.go.jp/item/dignl-1869906",
-      "note": "利用者提供画像コマ2、4–13。奥付未確認。",
+      "note": "PID 1869906。利用者提供画像コマ2、4–21。本文1–33頁全66番、奥付確認。1900-05-05印刷、1900-05-10発行、三木佐助発行、野村宗十郎印刷、定価6銭。初版初刷未確定。",
       "rights": "未確認"
     }
   ],
@@ -535,254 +535,368 @@
     {
       "verse": 39,
       "originalImageVerified": false,
-      "page": null,
+      "page": 20,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 14,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 40,
       "originalImageVerified": false,
-      "page": null,
+      "page": 20,
       "transcription": null,
       "modernText": null,
       "variantNote": "横／右",
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 14,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 41,
       "originalImageVerified": false,
-      "page": null,
+      "page": 21,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 14,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 42,
       "originalImageVerified": false,
-      "page": null,
+      "page": 21,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 14,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 43,
       "originalImageVerified": false,
-      "page": null,
+      "page": 22,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 15,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 44,
       "originalImageVerified": false,
-      "page": null,
+      "page": 22,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 15,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 45,
       "originalImageVerified": false,
-      "page": null,
+      "page": 23,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 15,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 46,
       "originalImageVerified": false,
-      "page": null,
+      "page": 23,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 15,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 47,
       "originalImageVerified": false,
-      "page": null,
+      "page": 24,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 16,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 48,
       "originalImageVerified": false,
-      "page": null,
+      "page": 24,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 16,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 49,
       "originalImageVerified": false,
-      "page": null,
+      "page": 25,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 16,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 50,
       "originalImageVerified": false,
-      "page": null,
+      "page": 25,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 16,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 51,
       "originalImageVerified": false,
-      "page": null,
+      "page": 26,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 17,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 52,
       "originalImageVerified": false,
-      "page": null,
+      "page": 26,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 17,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 53,
       "originalImageVerified": false,
-      "page": null,
+      "page": 27,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 17,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 54,
       "originalImageVerified": false,
-      "page": null,
+      "page": 27,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 17,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 55,
       "originalImageVerified": false,
-      "page": null,
+      "page": 28,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 18,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 56,
       "originalImageVerified": false,
-      "page": null,
+      "page": 28,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 18,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 57,
       "originalImageVerified": false,
-      "page": null,
+      "page": 29,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 18,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 58,
       "originalImageVerified": false,
-      "page": null,
+      "page": 29,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 18,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 59,
       "originalImageVerified": false,
-      "page": null,
+      "page": 30,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 19,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 60,
       "originalImageVerified": false,
-      "page": null,
+      "page": 30,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 19,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 61,
       "originalImageVerified": false,
-      "page": null,
+      "page": 31,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 19,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 62,
       "originalImageVerified": false,
-      "page": null,
+      "page": 31,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 19,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 63,
       "originalImageVerified": false,
-      "page": null,
+      "page": 32,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 20,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 64,
       "originalImageVerified": false,
-      "page": null,
+      "page": 32,
       "transcription": null,
       "modernText": null,
       "variantNote": null,
-      "status": "blocked"
+      "status": "pending",
+      "imageFrame": 20,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
     },
     {
       "verse": 65,
       "originalImageVerified": false,
-      "page": null,
+      "page": 33,
       "transcription": null,
       "modernText": null,
-      "variantNote": null,
-      "status": "blocked"
+      "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
+      "status": "pending",
+      "imageFrame": 20,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "verifiedExcerpt": "おもへば夢か時のまに／五十三次はしりきて／神戸のやどに身をおくも／人に翼の汽車の恩"
     },
     {
       "verse": 66,
       "originalImageVerified": false,
-      "page": null,
+      "page": 33,
       "transcription": null,
       "modernText": null,
-      "variantNote": "翻刻確認記録と台帳の不整合",
-      "status": "blocked"
+      "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
+      "status": "pending",
+      "imageFrame": 20,
+      "imageSourceId": "S010",
+      "imageAvailable": true,
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "verifiedExcerpt": "明けなば更に乘りかへて／山陽道を進まゝし／天氣は明日も望あり／柳にかすむ月の影"
     }
   ]
 }
