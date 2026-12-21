@@ -1,0 +1,7058 @@
+{
+  "status": "draft",
+  "changes": [
+    {
+      "verse": 1,
+      "line": 1,
+      "before": [
+        {
+          "base": "汽",
+          "reading": "き"
+        },
+        {
+          "base": "笛一声新橋",
+          "reading": "てきいっせいしんばし"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "汽笛",
+          "reading": "きてき"
+        },
+        {
+          "base": "一声",
+          "reading": "いっせい"
+        },
+        {
+          "base": "新橋",
+          "reading": "しんばし"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 1,
+      "line": 2,
+      "before": [
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "我",
+          "reading": "わが"
+        },
+        {
+          "base": "汽",
+          "reading": "き"
+        },
+        {
+          "base": "車",
+          "reading": "しゃ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "離",
+          "reading": "はな"
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "はや",
+          "reading": null
+        },
+        {
+          "base": "我",
+          "reading": "わが"
+        },
+        {
+          "base": "汽車",
+          "reading": "きしゃ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "離",
+          "reading": "はな"
+        },
+        {
+          "base": "れたり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 1,
+      "line": 3,
+      "before": [
+        {
+          "base": "愛",
+          "reading": "あた"
+        },
+        {
+          "base": "宕",
+          "reading": "ご"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "入",
+          "reading": "い"
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "愛宕",
+          "reading": "あたご"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "入",
+          "reading": "い"
+        },
+        {
+          "base": "りのこる",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 1,
+      "line": 4,
+      "before": [
+        {
+          "base": "月",
+          "reading": "つき"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "旅",
+          "reading": "たび"
+        },
+        {
+          "base": "路",
+          "reading": "じ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "友",
+          "reading": "とも"
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "月",
+          "reading": "つき"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "旅路",
+          "reading": "たびじ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "友",
+          "reading": "とも"
+        },
+        {
+          "base": "として",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "line": 1,
+      "before": [
+        {
+          "base": "右",
+          "reading": "みぎ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "高輪泉岳",
+          "reading": "たかなわせんがく"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        }
+      ],
+      "after": [
+        {
+          "base": "右",
+          "reading": "みぎ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "高輪",
+          "reading": "たかなわ"
+        },
+        {
+          "base": "泉岳寺",
+          "reading": "せんがくじ"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "line": 2,
+      "before": [
+        {
+          "base": "四",
+          "reading": "し"
+        },
+        {
+          "base": "十七",
+          "reading": "じゅうしち"
+        },
+        {
+          "base": "士",
+          "reading": "し"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "墓",
+          "reading": "はか"
+        },
+        {
+          "base": "ど",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "四十七士",
+          "reading": "しじゅうしちし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "墓",
+          "reading": "はか"
+        },
+        {
+          "base": "どころ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "line": 4,
+      "before": [
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "上",
+          "reading": "かず"
+        },
+        {
+          "base": "総",
+          "reading": "さ"
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "房州",
+          "reading": "ぼうしゅう"
+        },
+        {
+          "base": "か",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "上総",
+          "reading": "かずさ"
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "房州",
+          "reading": "ぼうしゅう"
+        },
+        {
+          "base": "か",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "line": 3,
+      "before": [
+        {
+          "base": "大",
+          "reading": "だい"
+        },
+        {
+          "base": "師河",
+          "reading": "しが"
+        },
+        {
+          "base": "原",
+          "reading": "はら"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "程",
+          "reading": "ほど"
+        },
+        {
+          "base": "ち",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "大師河原",
+          "reading": "だいしがわら"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "程",
+          "reading": "ほど"
+        },
+        {
+          "base": "ちかし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "line": 4,
+      "before": [
+        {
+          "base": "急",
+          "reading": "いそ"
+        },
+        {
+          "base": "げ",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "電",
+          "reading": "でん"
+        },
+        {
+          "base": "気",
+          "reading": "き"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "道",
+          "reading": "みち"
+        },
+        {
+          "base": "す",
+          "reading": null
+        },
+        {
+          "base": "ぐ",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "急",
+          "reading": "いそ"
+        },
+        {
+          "base": "げや",
+          "reading": null
+        },
+        {
+          "base": "電気",
+          "reading": "でんき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "道",
+          "reading": "みち"
+        },
+        {
+          "base": "すぐに",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "line": 1,
+      "before": [
+        {
+          "base": "鶴",
+          "reading": "つる"
+        },
+        {
+          "base": "見神奈",
+          "reading": "みかな"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "鶴見",
+          "reading": "つるみ"
+        },
+        {
+          "base": "神奈川",
+          "reading": "かながわ"
+        },
+        {
+          "base": "あとにして",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "line": 3,
+      "before": [
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "ぎ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "鎌倉",
+          "reading": "かまくら"
+        },
+        {
+          "base": "鶴",
+          "reading": "つる"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "岡",
+          "reading": "をか"
+        }
+      ],
+      "after": [
+        {
+          "base": "つぎは",
+          "reading": null
+        },
+        {
+          "base": "鎌倉",
+          "reading": "かまくら"
+        },
+        {
+          "base": "鶴",
+          "reading": "つる"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "岡",
+          "reading": "おか"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "line": 4,
+      "before": [
+        {
+          "base": "源",
+          "reading": "げん"
+        },
+        {
+          "base": "氏",
+          "reading": "じ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "古",
+          "reading": "こ"
+        },
+        {
+          "base": "跡",
+          "reading": "せき"
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "尋",
+          "reading": "たず"
+        },
+        {
+          "base": "ね",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "ん",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "源氏",
+          "reading": "げんじ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "古跡",
+          "reading": "こせき"
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "尋",
+          "reading": "たず"
+        },
+        {
+          "base": "ね",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "ん",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "line": 3,
+      "before": [
+        {
+          "base": "別当",
+          "reading": "べっとう"
+        },
+        {
+          "base": "公",
+          "reading": "く"
+        },
+        {
+          "base": "暁",
+          "reading": "げう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "別当",
+          "reading": "べっとう"
+        },
+        {
+          "base": "公暁",
+          "reading": "くぎょう"
+        },
+        {
+          "base": "のかくれしと",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "line": 2,
+      "before": [
+        {
+          "base": "幕",
+          "reading": "ばく"
+        },
+        {
+          "base": "府",
+          "reading": "ふ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "何",
+          "reading": "いず"
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "幕府",
+          "reading": "ばくふ"
+        },
+        {
+          "base": "のあとは",
+          "reading": null
+        },
+        {
+          "base": "何",
+          "reading": "いず"
+        },
+        {
+          "base": "かたぞ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "line": 4,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "ぬ",
+          "reading": null
+        },
+        {
+          "base": "石",
+          "reading": "せき"
+        },
+        {
+          "base": "碑",
+          "reading": "ひ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "苔",
+          "reading": "こけ"
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "こたえぬ",
+          "reading": null
+        },
+        {
+          "base": "石碑",
+          "reading": "せきひ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "苔",
+          "reading": "こけ"
+        },
+        {
+          "base": "あおし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "line": 1,
+      "before": [
+        {
+          "base": "北",
+          "reading": "きた"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "円覚建",
+          "reading": "えんがくけん"
+        },
+        {
+          "base": "長",
+          "reading": "ちょう"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        }
+      ],
+      "after": [
+        {
+          "base": "北",
+          "reading": "きた"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "円覚",
+          "reading": "えんがく"
+        },
+        {
+          "base": "建長寺",
+          "reading": "けんちょうじ"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "line": 2,
+      "before": [
+        {
+          "base": "南",
+          "reading": "みなみ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "大仏星月",
+          "reading": "だいぶつほしずき"
+        },
+        {
+          "base": "夜",
+          "reading": "よ"
+        }
+      ],
+      "after": [
+        {
+          "base": "南",
+          "reading": "みなみ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "大仏",
+          "reading": "だいぶつ"
+        },
+        {
+          "base": "星月夜",
+          "reading": "ほしづきよ"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "line": 3,
+      "before": [
+        {
+          "base": "片",
+          "reading": "かた"
+        },
+        {
+          "base": "瀬",
+          "reading": "せ"
+        },
+        {
+          "base": "腰越",
+          "reading": "こしごえ"
+        },
+        {
+          "base": "江",
+          "reading": "え"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "島",
+          "reading": "しま"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "片瀬",
+          "reading": "かたせ"
+        },
+        {
+          "base": "腰越",
+          "reading": "こしごえ"
+        },
+        {
+          "base": "江",
+          "reading": "え"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "島",
+          "reading": "しま"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "line": 1,
+      "before": [
+        {
+          "base": "汽",
+          "reading": "き"
+        },
+        {
+          "base": "車",
+          "reading": "しゃ"
+        },
+        {
+          "base": "よ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "逗子",
+          "reading": "ずし"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "め",
+          "reading": null
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "つ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "汽車",
+          "reading": "きしゃ"
+        },
+        {
+          "base": "より",
+          "reading": null
+        },
+        {
+          "base": "逗子",
+          "reading": "ずし"
+        },
+        {
+          "base": "をながめつつ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "line": 1,
+      "before": [
+        {
+          "base": "支",
+          "reading": "し"
+        },
+        {
+          "base": "線",
+          "reading": "せん"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "ち",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "支線",
+          "reading": "しせん"
+        },
+        {
+          "base": "をあとに",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "ちかえり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "line": 2,
+      "before": [
+        {
+          "base": "わ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "相",
+          "reading": "さが"
+        },
+        {
+          "base": "模",
+          "reading": "み"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "馬",
+          "reading": "ば"
+        },
+        {
+          "base": "入川",
+          "reading": "にゅうがわ"
+        }
+      ],
+      "after": [
+        {
+          "base": "わたる",
+          "reading": null
+        },
+        {
+          "base": "相模",
+          "reading": "さがみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "馬入川",
+          "reading": "ばにゅうがわ"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "line": 2,
+      "before": [
+        {
+          "base": "前",
+          "reading": "ぜん"
+        },
+        {
+          "base": "後",
+          "reading": "ご"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "山北",
+          "reading": "やまきた"
+        },
+        {
+          "base": "小",
+          "reading": "を"
+        },
+        {
+          "base": "山駅",
+          "reading": "やまえき"
+        }
+      ],
+      "after": [
+        {
+          "base": "前後",
+          "reading": "ぜんご"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "山北",
+          "reading": "やまきた"
+        },
+        {
+          "base": "小山駅",
+          "reading": "おやまえき"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "line": 1,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        },
+        {
+          "base": "御",
+          "reading": "ご"
+        },
+        {
+          "base": "殿",
+          "reading": "てん"
+        },
+        {
+          "base": "場",
+          "reading": "ば"
+        },
+        {
+          "base": "夏",
+          "reading": "なつ"
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "ら",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "ここぞ",
+          "reading": null
+        },
+        {
+          "base": "御殿場",
+          "reading": "ごてんば"
+        },
+        {
+          "base": "夏",
+          "reading": "なつ"
+        },
+        {
+          "base": "ならば",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "line": 2,
+      "before": [
+        {
+          "base": "わ",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "登",
+          "reading": "と"
+        },
+        {
+          "base": "山",
+          "reading": "ざん"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "ん",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "われも",
+          "reading": null
+        },
+        {
+          "base": "登山",
+          "reading": "とざん"
+        },
+        {
+          "base": "をこころみん",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "line": 3,
+      "before": [
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "一万",
+          "reading": "いちまん"
+        },
+        {
+          "base": "数",
+          "reading": "す"
+        },
+        {
+          "base": "千",
+          "reading": "せん"
+        },
+        {
+          "base": "尺",
+          "reading": "じゃく"
+        }
+      ],
+      "after": [
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "さは",
+          "reading": null
+        },
+        {
+          "base": "一万",
+          "reading": "いちまん"
+        },
+        {
+          "base": "数千尺",
+          "reading": "すうせんじゃく"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "line": 2,
+      "before": [
+        {
+          "base": "豆",
+          "reading": "ず"
+        },
+        {
+          "base": "相線",
+          "reading": "そうせん"
+        },
+        {
+          "base": "路",
+          "reading": "ろ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "わ",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "ち",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "豆相線路",
+          "reading": "ずそうせんろ"
+        },
+        {
+          "base": "のわかれみち",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "line": 4,
+      "before": [
+        {
+          "base": "官",
+          "reading": "かん"
+        },
+        {
+          "base": "幣大社",
+          "reading": "ぺいたいしゃ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "宮",
+          "reading": "みや"
+        },
+        {
+          "base": "居",
+          "reading": "い"
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "官幣大社",
+          "reading": "かんぺいたいしゃ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "宮居",
+          "reading": "みやい"
+        },
+        {
+          "base": "あり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "line": 1,
+      "before": [
+        {
+          "base": "沼",
+          "reading": "ぬま"
+        },
+        {
+          "base": "津",
+          "reading": "ず"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "聞",
+          "reading": "きこ"
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "沼津",
+          "reading": "ぬまづ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "聞",
+          "reading": "きこ"
+        },
+        {
+          "base": "えたる",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "line": 2,
+      "before": [
+        {
+          "base": "里",
+          "reading": "さと"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "牛伏",
+          "reading": "うしぶせ"
+        },
+        {
+          "base": "我",
+          "reading": "が"
+        },
+        {
+          "base": "入道",
+          "reading": "にふだう"
+        }
+      ],
+      "after": [
+        {
+          "base": "里",
+          "reading": "さと"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "牛伏",
+          "reading": "うしぶせ"
+        },
+        {
+          "base": "我入道",
+          "reading": "がにゅうどう"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "line": 1,
+      "before": [
+        {
+          "base": "鳥",
+          "reading": "とり"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "羽",
+          "reading": "は"
+        },
+        {
+          "base": "音",
+          "reading": "おと"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "ど",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "鳥",
+          "reading": "とり"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "羽音",
+          "reading": "はおと"
+        },
+        {
+          "base": "におどろきし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "line": 3,
+      "before": [
+        {
+          "base": "今",
+          "reading": "いま"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "汽",
+          "reading": "き"
+        },
+        {
+          "base": "車",
+          "reading": "しゃ"
+        },
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "富士",
+          "reading": "ふじ"
+        },
+        {
+          "base": "川",
+          "reading": "かわ"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "今",
+          "reading": "いま"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "汽車",
+          "reading": "きしゃ"
+        },
+        {
+          "base": "ゆく",
+          "reading": null
+        },
+        {
+          "base": "富士川",
+          "reading": "ふじかわ"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "line": 4,
+      "before": [
+        {
+          "base": "下",
+          "reading": "くだ"
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "身",
+          "reading": "み"
+        },
+        {
+          "base": "延",
+          "reading": "のぶ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "帰",
+          "reading": "かえ"
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ぶね"
+        }
+      ],
+      "after": [
+        {
+          "base": "下",
+          "reading": "くだ"
+        },
+        {
+          "base": "るは",
+          "reading": null
+        },
+        {
+          "base": "身延",
+          "reading": "みのぶ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "帰",
+          "reading": "かえ"
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ぶね"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "line": 1,
+      "before": [
+        {
+          "base": "世",
+          "reading": "よ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "名",
+          "reading": "な"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "興",
+          "reading": "おき"
+        },
+        {
+          "base": "津",
+          "reading": "つ"
+        },
+        {
+          "base": "鯛",
+          "reading": "だい"
+        }
+      ],
+      "after": [
+        {
+          "base": "世",
+          "reading": "よ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "名",
+          "reading": "な"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "興津鯛",
+          "reading": "おきつだい"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "line": 2,
+      "before": [
+        {
+          "base": "鐘",
+          "reading": "かね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "音",
+          "reading": "ね"
+        },
+        {
+          "base": "ひ",
+          "reading": null
+        },
+        {
+          "base": "び",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "清見",
+          "reading": "せいけん"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        }
+      ],
+      "after": [
+        {
+          "base": "鐘",
+          "reading": "かね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "音",
+          "reading": "ね"
+        },
+        {
+          "base": "ひびく",
+          "reading": null
+        },
+        {
+          "base": "清見寺",
+          "reading": "せいけんじ"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "line": 3,
+      "before": [
+        {
+          "base": "清",
+          "reading": "し"
+        },
+        {
+          "base": "水",
+          "reading": "みず"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "づ",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "江",
+          "reading": "え"
+        },
+        {
+          "base": "尻",
+          "reading": "じり"
+        },
+        {
+          "base": "よ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "清水",
+          "reading": "しみず"
+        },
+        {
+          "base": "につづく",
+          "reading": null
+        },
+        {
+          "base": "江尻",
+          "reading": "えじり"
+        },
+        {
+          "base": "より",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "line": 4,
+      "before": [
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "け",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        },
+        {
+          "base": "程",
+          "reading": "ほど"
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "久",
+          "reading": "く"
+        },
+        {
+          "base": "能山",
+          "reading": "のうざん"
+        }
+      ],
+      "after": [
+        {
+          "base": "ゆけば",
+          "reading": null
+        },
+        {
+          "base": "程",
+          "reading": "ほど"
+        },
+        {
+          "base": "なき",
+          "reading": null
+        },
+        {
+          "base": "久能山",
+          "reading": "くのうざん"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "line": 1,
+      "before": [
+        {
+          "base": "駿州一",
+          "reading": "すんしゅういち"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大",
+          "reading": "だい"
+        },
+        {
+          "base": "都",
+          "reading": "と"
+        },
+        {
+          "base": "会",
+          "reading": "かい"
+        }
+      ],
+      "after": [
+        {
+          "base": "駿州一",
+          "reading": "すんしゅういち"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大都会",
+          "reading": "だいとかい"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "line": 2,
+      "before": [
+        {
+          "base": "静岡",
+          "reading": "しずおか"
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "で",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        },
+        {
+          "base": "阿部",
+          "reading": "あべ"
+        },
+        {
+          "base": "川",
+          "reading": "かわ"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "静岡",
+          "reading": "しずおか"
+        },
+        {
+          "base": "いでて",
+          "reading": null
+        },
+        {
+          "base": "阿部川",
+          "reading": "あべかわ"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "line": 3,
+      "before": [
+        {
+          "base": "わ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        },
+        {
+          "base": "宇津",
+          "reading": "うつ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "谷",
+          "reading": "や"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "わたればここぞ",
+          "reading": null
+        },
+        {
+          "base": "宇津",
+          "reading": "うつ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "谷",
+          "reading": "や"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "line": 3,
+      "before": [
+        {
+          "base": "御",
+          "reading": "み"
+        },
+        {
+          "base": "威",
+          "reading": "いつ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "千代",
+          "reading": "ちよ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "燃",
+          "reading": "も"
+        },
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "火",
+          "reading": "ひ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "御威",
+          "reading": "みいつ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "千代",
+          "reading": "ちよ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "燃",
+          "reading": "も"
+        },
+        {
+          "base": "ゆる",
+          "reading": null
+        },
+        {
+          "base": "火",
+          "reading": "ひ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "line": 4,
+      "before": [
+        {
+          "base": "焼",
+          "reading": "やい"
+        },
+        {
+          "base": "津",
+          "reading": "ず"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "原",
+          "reading": "はら"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "焼津",
+          "reading": "やいづ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "原",
+          "reading": "はら"
+        },
+        {
+          "base": "はここなれや",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "line": 2,
+      "before": [
+        {
+          "base": "す",
+          "reading": null
+        },
+        {
+          "base": "ぎ",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        },
+        {
+          "base": "島",
+          "reading": "しま"
+        },
+        {
+          "base": "田",
+          "reading": "だ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大",
+          "reading": "おほ"
+        },
+        {
+          "base": "井",
+          "reading": "い"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        }
+      ],
+      "after": [
+        {
+          "base": "すぎて",
+          "reading": null
+        },
+        {
+          "base": "島田",
+          "reading": "しまだ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大井川",
+          "reading": "おおいがわ"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "line": 3,
+      "before": [
+        {
+          "base": "小夜",
+          "reading": "さよ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "中山",
+          "reading": "なかやま"
+        },
+        {
+          "base": "夜",
+          "reading": "よ"
+        },
+        {
+          "base": "泣石",
+          "reading": "なきいし"
+        }
+      ],
+      "after": [
+        {
+          "base": "小夜",
+          "reading": "さよ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "中山",
+          "reading": "なかやま"
+        },
+        {
+          "base": "夜泣石",
+          "reading": "よなきいし"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "line": 1,
+      "before": [
+        {
+          "base": "掛川",
+          "reading": "かけがわ"
+        },
+        {
+          "base": "袋",
+          "reading": "ふくろ"
+        },
+        {
+          "base": "井",
+          "reading": "い"
+        },
+        {
+          "base": "中",
+          "reading": "なか"
+        },
+        {
+          "base": "泉",
+          "reading": "いずみ"
+        }
+      ],
+      "after": [
+        {
+          "base": "掛川",
+          "reading": "かけがわ"
+        },
+        {
+          "base": "袋井",
+          "reading": "ふくろい"
+        },
+        {
+          "base": "中泉",
+          "reading": "なかいずみ"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "line": 2,
+      "before": [
+        {
+          "base": "諏訪",
+          "reading": "すわ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "湖",
+          "reading": "こ"
+        },
+        {
+          "base": "水",
+          "reading": "すい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "冬",
+          "reading": "ふゆ"
+        },
+        {
+          "base": "げ",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "諏訪",
+          "reading": "すわ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "湖水",
+          "reading": "こすい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "冬",
+          "reading": "ふゆ"
+        },
+        {
+          "base": "げしき",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "line": 2,
+      "before": [
+        {
+          "base": "菜",
+          "reading": "な"
+        },
+        {
+          "base": "種",
+          "reading": "たね"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "蝶",
+          "reading": "ちょう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "舞坂",
+          "reading": "まいさか"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "菜種",
+          "reading": "なたね"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "蝶",
+          "reading": "ちょう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "舞坂",
+          "reading": "まいさか"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "line": 3,
+      "before": [
+        {
+          "base": "う",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "走",
+          "reading": "はし"
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "愉",
+          "reading": "ゆ"
+        },
+        {
+          "base": "快",
+          "reading": "かい"
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "うしろに",
+          "reading": null
+        },
+        {
+          "base": "走",
+          "reading": "はし"
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "愉快",
+          "reading": "ゆかい"
+        },
+        {
+          "base": "さを",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "line": 2,
+      "before": [
+        {
+          "base": "わ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "浜",
+          "reading": "はま"
+        },
+        {
+          "base": "名",
+          "reading": "な"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "橋",
+          "reading": "はし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "上",
+          "reading": "うえ"
+        }
+      ],
+      "after": [
+        {
+          "base": "わたる",
+          "reading": null
+        },
+        {
+          "base": "浜名",
+          "reading": "はまな"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "橋",
+          "reading": "はし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "上",
+          "reading": "うえ"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "line": 2,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        },
+        {
+          "base": "豊川",
+          "reading": "とよかわ"
+        },
+        {
+          "base": "稲",
+          "reading": "い"
+        },
+        {
+          "base": "荷道",
+          "reading": "なりみち"
+        }
+      ],
+      "after": [
+        {
+          "base": "これぞ",
+          "reading": null
+        },
+        {
+          "base": "豊川",
+          "reading": "とよかわ"
+        },
+        {
+          "base": "稲荷道",
+          "reading": "いなりみち"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "line": 4,
+      "before": [
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "め",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "蒲",
+          "reading": "かま"
+        },
+        {
+          "base": "郡",
+          "reading": "ごおり"
+        }
+      ],
+      "after": [
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "のながめは",
+          "reading": null
+        },
+        {
+          "base": "蒲郡",
+          "reading": "がまごおり"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "line": 3,
+      "before": [
+        {
+          "base": "矢",
+          "reading": "や"
+        },
+        {
+          "base": "矧",
+          "reading": "はぎ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "橋",
+          "reading": "はし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "残",
+          "reading": "のこ"
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "矢矧",
+          "reading": "やはぎ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "橋",
+          "reading": "はし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "残",
+          "reading": "のこ"
+        },
+        {
+          "base": "れるは",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "line": 1,
+      "before": [
+        {
+          "base": "鳴",
+          "reading": "なる"
+        },
+        {
+          "base": "海",
+          "reading": "み"
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ぼ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "産",
+          "reading": "さん"
+        },
+        {
+          "base": "地",
+          "reading": "ち"
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "鳴海",
+          "reading": "なるみ"
+        },
+        {
+          "base": "しぼりの",
+          "reading": null
+        },
+        {
+          "base": "産地",
+          "reading": "さんち"
+        },
+        {
+          "base": "なる",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "line": 2,
+      "before": [
+        {
+          "base": "鳴",
+          "reading": "なる"
+        },
+        {
+          "base": "海",
+          "reading": "み"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "近",
+          "reading": "ちか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "大高",
+          "reading": "おおたか"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "鳴海",
+          "reading": "なるみ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "近",
+          "reading": "ちか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "大高",
+          "reading": "おおたか"
+        },
+        {
+          "base": "を",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "line": 4,
+      "before": [
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "け",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        },
+        {
+          "base": "昔",
+          "reading": "むかし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "桶狭",
+          "reading": "おけはざ"
+        },
+        {
+          "base": "間",
+          "reading": "ま"
+        }
+      ],
+      "after": [
+        {
+          "base": "ゆけば",
+          "reading": null
+        },
+        {
+          "base": "昔",
+          "reading": "むかし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "桶狭間",
+          "reading": "おけはざま"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "line": 1,
+      "before": [
+        {
+          "base": "め",
+          "reading": null
+        },
+        {
+          "base": "ぐ",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "熱",
+          "reading": "あつ"
+        },
+        {
+          "base": "田",
+          "reading": "た"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "御",
+          "reading": "み"
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "めぐみ",
+          "reading": null
+        },
+        {
+          "base": "熱田",
+          "reading": "あつた"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "御",
+          "reading": "み"
+        },
+        {
+          "base": "やしろは",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "line": 2,
+      "before": [
+        {
+          "base": "三種",
+          "reading": "さんしゅ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "神",
+          "reading": "じん"
+        },
+        {
+          "base": "器",
+          "reading": "ぎ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": "ひと"
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "三種",
+          "reading": "さんしゅ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "神器",
+          "reading": "じんぎ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": "ひと"
+        },
+        {
+          "base": "つなる",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "line": 4,
+      "before": [
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "げ",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "同胞",
+          "reading": "どうほう"
+        },
+        {
+          "base": "四",
+          "reading": "し"
+        },
+        {
+          "base": "千万",
+          "reading": "せんまん"
+        }
+      ],
+      "after": [
+        {
+          "base": "あおげや",
+          "reading": null
+        },
+        {
+          "base": "同胞",
+          "reading": "どうほう"
+        },
+        {
+          "base": "四千万",
+          "reading": "しせんまん"
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "line": 3,
+      "before": [
+        {
+          "base": "地",
+          "reading": "じ"
+        },
+        {
+          "base": "震",
+          "reading": "しん"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ま",
+          "reading": null
+        },
+        {
+          "base": "だ",
+          "reading": null
+        },
+        {
+          "base": "消",
+          "reading": "き"
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "ぬ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "地震",
+          "reading": "じしん"
+        },
+        {
+          "base": "のはなしまだ",
+          "reading": null
+        },
+        {
+          "base": "消",
+          "reading": "き"
+        },
+        {
+          "base": "えぬ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "line": 4,
+      "before": [
+        {
+          "base": "岐阜",
+          "reading": "ぎふ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "鵜",
+          "reading": "う"
+        },
+        {
+          "base": "飼",
+          "reading": "かい"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "て",
+          "reading": null
+        },
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "ん",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "岐阜",
+          "reading": "ぎふ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "鵜飼",
+          "reading": "うかい"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "てゆかん",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "line": 2,
+      "before": [
+        {
+          "base": "帰",
+          "reading": "き"
+        },
+        {
+          "base": "せ",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "関",
+          "reading": "せき"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "原",
+          "reading": "はら"
+        }
+      ],
+      "after": [
+        {
+          "base": "帰",
+          "reading": "き"
+        },
+        {
+          "base": "せしいくさの",
+          "reading": null
+        },
+        {
+          "base": "関",
+          "reading": "せき"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "原",
+          "reading": "はら"
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "line": 4,
+      "before": [
+        {
+          "base": "吹",
+          "reading": "ふ"
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "胆",
+          "reading": "い"
+        },
+        {
+          "base": "吹",
+          "reading": "ぶき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "吹",
+          "reading": "ふ"
+        },
+        {
+          "base": "くか",
+          "reading": null
+        },
+        {
+          "base": "胆吹",
+          "reading": "いぶき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        },
+        {
+          "base": "おろし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "line": 4,
+      "before": [
+        {
+          "base": "北陸道",
+          "reading": "ほくりくどう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "分",
+          "reading": "ぶん"
+        },
+        {
+          "base": "岐",
+          "reading": "ぎ"
+        },
+        {
+          "base": "線",
+          "reading": "せん"
+        }
+      ],
+      "after": [
+        {
+          "base": "北陸道",
+          "reading": "ほくりくどう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "分岐線",
+          "reading": "ぶんきせん"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "line": 1,
+      "before": [
+        {
+          "base": "彦",
+          "reading": "ひこ"
+        },
+        {
+          "base": "根",
+          "reading": "ね"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "て",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "井伊",
+          "reading": "いい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "城",
+          "reading": "しろ"
+        }
+      ],
+      "after": [
+        {
+          "base": "彦根",
+          "reading": "ひこね"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "てる",
+          "reading": null
+        },
+        {
+          "base": "井伊",
+          "reading": "いい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "城",
+          "reading": "しろ"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "line": 2,
+      "before": [
+        {
+          "base": "草",
+          "reading": "くさ"
+        },
+        {
+          "base": "津",
+          "reading": "つ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "ひ",
+          "reading": null
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "ぐ",
+          "reading": null
+        },
+        {
+          "base": "姥",
+          "reading": "うば"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "餅",
+          "reading": "もち"
+        }
+      ],
+      "after": [
+        {
+          "base": "草津",
+          "reading": "くさつ"
+        },
+        {
+          "base": "にひさぐ",
+          "reading": null
+        },
+        {
+          "base": "姥",
+          "reading": "うば"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "餅",
+          "reading": "もち"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "line": 4,
+      "before": [
+        {
+          "base": "旅",
+          "reading": "たび"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "徒",
+          "reading": "と"
+        },
+        {
+          "base": "然",
+          "reading": "ぜん"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "う",
+          "reading": null
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "ら",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "旅",
+          "reading": "たび"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "徒然",
+          "reading": "とぜん"
+        },
+        {
+          "base": "のうさはらし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "line": 2,
+      "before": [
+        {
+          "base": "近",
+          "reading": "あふ"
+        },
+        {
+          "base": "江",
+          "reading": "み"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "波",
+          "reading": "なみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "近江",
+          "reading": "おうみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "海",
+          "reading": "うみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "波",
+          "reading": "なみ"
+        },
+        {
+          "base": "のいろ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "line": 2,
+      "before": [
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "け",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        },
+        {
+          "base": "石山",
+          "reading": "いしやま"
+        },
+        {
+          "base": "観",
+          "reading": "かん"
+        },
+        {
+          "base": "世",
+          "reading": "ぜ"
+        },
+        {
+          "base": "音",
+          "reading": "おん"
+        }
+      ],
+      "after": [
+        {
+          "base": "ゆけば",
+          "reading": null
+        },
+        {
+          "base": "石山",
+          "reading": "いしやま"
+        },
+        {
+          "base": "観世音",
+          "reading": "かんぜおん"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "line": 3,
+      "before": [
+        {
+          "base": "紫",
+          "reading": "むらさき"
+        },
+        {
+          "base": "式",
+          "reading": "しき"
+        },
+        {
+          "base": "部",
+          "reading": "ぶ"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "筆",
+          "reading": "ふで"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "紫式部",
+          "reading": "むらさきしきぶ"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "筆",
+          "reading": "ふで"
+        },
+        {
+          "base": "のあと",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 41,
+      "line": 1,
+      "before": [
+        {
+          "base": "粟",
+          "reading": "あは"
+        },
+        {
+          "base": "津",
+          "reading": "ず"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "松",
+          "reading": "まつ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "ば",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "粟津",
+          "reading": "あわづ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "松",
+          "reading": "まつ"
+        },
+        {
+          "base": "にこととえば",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 41,
+      "line": 3,
+      "before": [
+        {
+          "base": "朝",
+          "reading": "あさ"
+        },
+        {
+          "base": "日",
+          "reading": "ひ"
+        },
+        {
+          "base": "将",
+          "reading": "しょう"
+        },
+        {
+          "base": "軍",
+          "reading": "ぐん"
+        },
+        {
+          "base": "義仲",
+          "reading": "よしなか"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "朝日将軍",
+          "reading": "あさひしょうぐん"
+        },
+        {
+          "base": "義仲",
+          "reading": "よしなか"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 41,
+      "line": 4,
+      "before": [
+        {
+          "base": "ほ",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "び",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "深",
+          "reading": "ふか"
+        },
+        {
+          "base": "田",
+          "reading": "た"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "何",
+          "reading": "いず"
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "ほろびし",
+          "reading": null
+        },
+        {
+          "base": "深田",
+          "reading": "ふかだ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "何",
+          "reading": "いず"
+        },
+        {
+          "base": "かたぞ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 42,
+      "line": 3,
+      "before": [
+        {
+          "base": "矢",
+          "reading": "や"
+        },
+        {
+          "base": "走",
+          "reading": "ばせ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "そ",
+          "reading": null
+        },
+        {
+          "base": "ぐ",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ふね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "帆",
+          "reading": "ほ"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "矢走",
+          "reading": "やばせ"
+        },
+        {
+          "base": "にいそぐ",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ふね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "帆",
+          "reading": "ほ"
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 43,
+      "line": 1,
+      "before": [
+        {
+          "base": "堅",
+          "reading": "かた"
+        },
+        {
+          "base": "田",
+          "reading": "た"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "雁",
+          "reading": "かり"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "ね",
+          "reading": null
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "堅田",
+          "reading": "かたた"
+        },
+        {
+          "base": "におつる",
+          "reading": null
+        },
+        {
+          "base": "雁",
+          "reading": "かり"
+        },
+        {
+          "base": "がねの",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "line": 1,
+      "before": [
+        {
+          "base": "大石",
+          "reading": "おおいし"
+        },
+        {
+          "base": "良",
+          "reading": "よし"
+        },
+        {
+          "base": "雄",
+          "reading": "お"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "山科",
+          "reading": "やましな"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "大石",
+          "reading": "おおいし"
+        },
+        {
+          "base": "良雄",
+          "reading": "よしお"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "山科",
+          "reading": "やましな"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "line": 3,
+      "before": [
+        {
+          "base": "赤",
+          "reading": "あか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "鳥",
+          "reading": "とり"
+        },
+        {
+          "base": "居",
+          "reading": "い"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "神",
+          "reading": "かみ"
+        },
+        {
+          "base": "さ",
+          "reading": null
+        },
+        {
+          "base": "び",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "赤",
+          "reading": "あか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "鳥居",
+          "reading": "とりい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "神",
+          "reading": "かみ"
+        },
+        {
+          "base": "さびて",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "line": 4,
+      "before": [
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "伏",
+          "reading": "ふし"
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "稲",
+          "reading": "いな"
+        },
+        {
+          "base": "荷",
+          "reading": "り"
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        }
+      ],
+      "after": [
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "つは",
+          "reading": null
+        },
+        {
+          "base": "伏見",
+          "reading": "ふしみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "稲荷山",
+          "reading": "いなりやま"
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "line": 1,
+      "before": [
+        {
+          "base": "東",
+          "reading": "とう"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "塔",
+          "reading": "とう"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "左",
+          "reading": "ひだり"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "東寺",
+          "reading": "とうじ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "塔",
+          "reading": "とう"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "左",
+          "reading": "ひだり"
+        },
+        {
+          "base": "にて",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "line": 4,
+      "before": [
+        {
+          "base": "駅",
+          "reading": "えき"
+        },
+        {
+          "base": "夫",
+          "reading": "ふ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "勇",
+          "reading": "いさ"
+        },
+        {
+          "base": "ま",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "駅夫",
+          "reading": "えきふ"
+        },
+        {
+          "base": "のこえも",
+          "reading": null
+        },
+        {
+          "base": "勇",
+          "reading": "いさ"
+        },
+        {
+          "base": "ましや",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "line": 1,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "桓",
+          "reading": "かん"
+        },
+        {
+          "base": "武",
+          "reading": "む"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "ど",
+          "reading": null
+        },
+        {
+          "base": "よ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "ここは",
+          "reading": null
+        },
+        {
+          "base": "桓武",
+          "reading": "かんむ"
+        },
+        {
+          "base": "のみかどより",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "line": 2,
+      "before": [
+        {
+          "base": "千有",
+          "reading": "せんいう"
+        },
+        {
+          "base": "余",
+          "reading": "よ"
+        },
+        {
+          "base": "年",
+          "reading": "ねん"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "都",
+          "reading": "みやこ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "地",
+          "reading": "ち"
+        }
+      ],
+      "after": [
+        {
+          "base": "千有余年",
+          "reading": "せんゆうよねん"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "都",
+          "reading": "みやこ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "地",
+          "reading": "ち"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "line": 3,
+      "before": [
+        {
+          "base": "今",
+          "reading": "いま"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "雲",
+          "reading": "くも"
+        },
+        {
+          "base": "井",
+          "reading": "い"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "空",
+          "reading": "そら"
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "今",
+          "reading": "いま"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "雲井",
+          "reading": "くもい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "空",
+          "reading": "そら"
+        },
+        {
+          "base": "たかく",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "line": 4,
+      "before": [
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "ぐ",
+          "reading": null
+        },
+        {
+          "base": "清",
+          "reading": "せい"
+        },
+        {
+          "base": "涼",
+          "reading": "りょう"
+        },
+        {
+          "base": "紫",
+          "reading": "し"
+        },
+        {
+          "base": "宸殿",
+          "reading": "しんでん"
+        }
+      ],
+      "after": [
+        {
+          "base": "あおぐ",
+          "reading": null
+        },
+        {
+          "base": "清涼",
+          "reading": "せいりょう"
+        },
+        {
+          "base": "紫宸殿",
+          "reading": "ししんでん"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "line": 1,
+      "before": [
+        {
+          "base": "東",
+          "reading": "ひがし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "て",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "東",
+          "reading": "ひがし"
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        }
+      ],
+      "after": [
+        {
+          "base": "東",
+          "reading": "ひがし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "立",
+          "reading": "た"
+        },
+        {
+          "base": "てる",
+          "reading": null
+        },
+        {
+          "base": "東山",
+          "reading": "ひがしやま"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "line": 2,
+      "before": [
+        {
+          "base": "西",
+          "reading": "にし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "聳",
+          "reading": "そび"
+        },
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "嵐",
+          "reading": "あらし"
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        }
+      ],
+      "after": [
+        {
+          "base": "西",
+          "reading": "にし"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "聳",
+          "reading": "そび"
+        },
+        {
+          "base": "ゆる",
+          "reading": null
+        },
+        {
+          "base": "嵐山",
+          "reading": "あらしやま"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "line": 4,
+      "before": [
+        {
+          "base": "水",
+          "reading": "みず"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "加茂",
+          "reading": "かも"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        },
+        {
+          "base": "桂",
+          "reading": "かつら"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        }
+      ],
+      "after": [
+        {
+          "base": "水",
+          "reading": "みず"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "加茂川",
+          "reading": "かもがわ"
+        },
+        {
+          "base": "桂川",
+          "reading": "かつらがわ"
+        }
+      ]
+    },
+    {
+      "verse": 49,
+      "line": 2,
+      "before": [
+        {
+          "base": "吉",
+          "reading": "よし"
+        },
+        {
+          "base": "田",
+          "reading": "だ"
+        },
+        {
+          "base": "黒谷真如堂",
+          "reading": "くろだにしんにょどう"
+        }
+      ],
+      "after": [
+        {
+          "base": "吉田",
+          "reading": "よしだ"
+        },
+        {
+          "base": "黒谷",
+          "reading": "くろたに"
+        },
+        {
+          "base": "真如堂",
+          "reading": "しんにょどう"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "line": 1,
+      "before": [
+        {
+          "base": "夏",
+          "reading": "なつ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "納涼",
+          "reading": "すずみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "四",
+          "reading": "し"
+        },
+        {
+          "base": "条橋",
+          "reading": "じょうばし"
+        }
+      ],
+      "after": [
+        {
+          "base": "夏",
+          "reading": "なつ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "納涼",
+          "reading": "すずみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "四条橋",
+          "reading": "しじょうばし"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "line": 2,
+      "before": [
+        {
+          "base": "冬",
+          "reading": "ふゆ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "雪",
+          "reading": "ゆき"
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "銀閣",
+          "reading": "ぎんかく"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        }
+      ],
+      "after": [
+        {
+          "base": "冬",
+          "reading": "ふゆ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "雪見",
+          "reading": "ゆきみ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "銀閣寺",
+          "reading": "ぎんかくじ"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "line": 3,
+      "before": [
+        {
+          "base": "桜",
+          "reading": "さくら"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "春",
+          "reading": "はる"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "嵯峨御",
+          "reading": "さがお"
+        },
+        {
+          "base": "室",
+          "reading": "むろ"
+        }
+      ],
+      "after": [
+        {
+          "base": "桜",
+          "reading": "さくら"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "春",
+          "reading": "はる"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "嵯峨",
+          "reading": "さが"
+        },
+        {
+          "base": "御室",
+          "reading": "おむろ"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "line": 4,
+      "before": [
+        {
+          "base": "紅",
+          "reading": "もみ"
+        },
+        {
+          "base": "葉",
+          "reading": "じ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "秋",
+          "reading": "あき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "雄",
+          "reading": "お"
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        }
+      ],
+      "after": [
+        {
+          "base": "紅葉",
+          "reading": "もみじ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "秋",
+          "reading": "あき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "高雄山",
+          "reading": "たかおやま"
+        }
+      ]
+    },
+    {
+      "verse": 51,
+      "line": 2,
+      "before": [
+        {
+          "base": "疏",
+          "reading": "そ"
+        },
+        {
+          "base": "水",
+          "reading": "すい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "工",
+          "reading": "こう"
+        },
+        {
+          "base": "事",
+          "reading": "じ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "南禅",
+          "reading": "なんぜん"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        }
+      ],
+      "after": [
+        {
+          "base": "疏水",
+          "reading": "そすい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "工事",
+          "reading": "こうじ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "南禅寺",
+          "reading": "なんぜんじ"
+        }
+      ]
+    },
+    {
+      "verse": 51,
+      "line": 4,
+      "before": [
+        {
+          "base": "智",
+          "reading": "ち"
+        },
+        {
+          "base": "識",
+          "reading": "しき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "進",
+          "reading": "しん"
+        },
+        {
+          "base": "歩",
+          "reading": "ぽ"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "ら",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "智識",
+          "reading": "ちしき"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "進歩",
+          "reading": "しんぽ"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "見",
+          "reading": "み"
+        },
+        {
+          "base": "られたり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 52,
+      "line": 1,
+      "before": [
+        {
+          "base": "神社仏閣山水",
+          "reading": "じんじゃぶつかくさんすい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "神社",
+          "reading": "じんじゃ"
+        },
+        {
+          "base": "仏閣",
+          "reading": "ぶっかく"
+        },
+        {
+          "base": "山水",
+          "reading": "さんすい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 52,
+      "line": 2,
+      "before": [
+        {
+          "base": "外",
+          "reading": "ほか"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "京",
+          "reading": "きやう"
+        },
+        {
+          "base": "都",
+          "reading": "と"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "物産",
+          "reading": "ぶつさん"
+        },
+        {
+          "base": "は",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "外",
+          "reading": "ほか"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "京都",
+          "reading": "きょうと"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "物産",
+          "reading": "ぶっさん"
+        },
+        {
+          "base": "は",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 53,
+      "line": 1,
+      "before": [
+        {
+          "base": "扇",
+          "reading": "あふぎ"
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ろ",
+          "reading": null
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "京",
+          "reading": "きやう"
+        },
+        {
+          "base": "都",
+          "reading": "と"
+        },
+        {
+          "base": "紅",
+          "reading": "べに"
+        }
+      ],
+      "after": [
+        {
+          "base": "扇",
+          "reading": "おうぎ"
+        },
+        {
+          "base": "おしろい",
+          "reading": null
+        },
+        {
+          "base": "京都",
+          "reading": "きょうと"
+        },
+        {
+          "base": "紅",
+          "reading": "べに"
+        }
+      ]
+    },
+    {
+      "verse": 53,
+      "line": 2,
+      "before": [
+        {
+          "base": "ま",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "加茂",
+          "reading": "かも"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "鷺",
+          "reading": "さぎ"
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ら",
+          "reading": null
+        },
+        {
+          "base": "ず",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "また",
+          "reading": null
+        },
+        {
+          "base": "加茂川",
+          "reading": "かもがわ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "鷺",
+          "reading": "さぎ"
+        },
+        {
+          "base": "しらず",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 54,
+      "line": 3,
+      "before": [
+        {
+          "base": "行",
+          "reading": "ぎょう"
+        },
+        {
+          "base": "幸",
+          "reading": "こう"
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "先帝",
+          "reading": "せんてい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "行幸",
+          "reading": "ぎょうこう"
+        },
+        {
+          "base": "ありし",
+          "reading": null
+        },
+        {
+          "base": "先帝",
+          "reading": "せんてい"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 56,
+      "line": 2,
+      "before": [
+        {
+          "base": "茨",
+          "reading": "いばら"
+        },
+        {
+          "base": "木",
+          "reading": "き"
+        },
+        {
+          "base": "吹",
+          "reading": "すい"
+        },
+        {
+          "base": "田",
+          "reading": "た"
+        },
+        {
+          "base": "う",
+          "reading": null
+        },
+        {
+          "base": "ち",
+          "reading": null
+        },
+        {
+          "base": "す",
+          "reading": null
+        },
+        {
+          "base": "ぎ",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "茨木",
+          "reading": "いばらき"
+        },
+        {
+          "base": "吹田",
+          "reading": "すいた"
+        },
+        {
+          "base": "うちすぎて",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 56,
+      "line": 4,
+      "before": [
+        {
+          "base": "梅",
+          "reading": "うめ"
+        },
+        {
+          "base": "田",
+          "reading": "だ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "我",
+          "reading": "われ"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "む",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "梅田",
+          "reading": "うめだ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "我",
+          "reading": "われ"
+        },
+        {
+          "base": "をむかえたり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 57,
+      "line": 1,
+      "before": [
+        {
+          "base": "三",
+          "reading": "さん"
+        },
+        {
+          "base": "府",
+          "reading": "ぷ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": "いつ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "位",
+          "reading": "くらい"
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "三府",
+          "reading": "さんぷ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": "いつ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "位",
+          "reading": "くらい"
+        },
+        {
+          "base": "して",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 57,
+      "line": 2,
+      "before": [
+        {
+          "base": "商",
+          "reading": "しょう"
+        },
+        {
+          "base": "業繁華",
+          "reading": "ぎょうはんか"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大阪",
+          "reading": "おおさか"
+        },
+        {
+          "base": "市",
+          "reading": "し"
+        }
+      ],
+      "after": [
+        {
+          "base": "商業",
+          "reading": "しょうぎょう"
+        },
+        {
+          "base": "繁華",
+          "reading": "はんか"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "大阪市",
+          "reading": "おおさかし"
+        }
+      ]
+    },
+    {
+      "verse": 57,
+      "line": 4,
+      "before": [
+        {
+          "base": "城",
+          "reading": "しろ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "師",
+          "reading": "し"
+        },
+        {
+          "base": "団",
+          "reading": "だん"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "城",
+          "reading": "しろ"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "師団",
+          "reading": "しだん"
+        },
+        {
+          "base": "はおかれたり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 58,
+      "line": 1,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        },
+        {
+          "base": "昔",
+          "reading": "むかし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "難",
+          "reading": "なに"
+        },
+        {
+          "base": "波",
+          "reading": "は"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "津",
+          "reading": "つ"
+        }
+      ],
+      "after": [
+        {
+          "base": "ここぞ",
+          "reading": null
+        },
+        {
+          "base": "昔",
+          "reading": "むかし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "難波",
+          "reading": "なにわ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "津",
+          "reading": "つ"
+        }
+      ]
+    },
+    {
+      "verse": 58,
+      "line": 2,
+      "before": [
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "こ",
+          "reading": null
+        },
+        {
+          "base": "ぞ",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "津",
+          "reading": "つ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "宮",
+          "reading": "みや"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "ここぞ",
+          "reading": null
+        },
+        {
+          "base": "高津",
+          "reading": "たかつ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "宮",
+          "reading": "みや"
+        },
+        {
+          "base": "のあと",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 58,
+      "line": 3,
+      "before": [
+        {
+          "base": "安治",
+          "reading": "あじ"
+        },
+        {
+          "base": "川口",
+          "reading": "かわぐち"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "入",
+          "reading": "い"
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ふね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "安治川口",
+          "reading": "あじかわぐち"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "入",
+          "reading": "い"
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "舟",
+          "reading": "ふね"
+        },
+        {
+          "base": "の",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 58,
+      "line": 4,
+      "before": [
+        {
+          "base": "煙",
+          "reading": "けむり"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "日",
+          "reading": "にち"
+        },
+        {
+          "base": "夜",
+          "reading": "や"
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "え",
+          "reading": null
+        },
+        {
+          "base": "ま",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "煙",
+          "reading": "けむり"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "日夜",
+          "reading": "にちや"
+        },
+        {
+          "base": "たえまなし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 59,
+      "line": 2,
+      "before": [
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "す",
+          "reading": null
+        },
+        {
+          "base": "む",
+          "reading": null
+        },
+        {
+          "base": "五",
+          "reading": "ご"
+        },
+        {
+          "base": "重",
+          "reading": "じゅう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "塔",
+          "reading": "とう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "影",
+          "reading": "かげ"
+        }
+      ],
+      "after": [
+        {
+          "base": "かすむ",
+          "reading": null
+        },
+        {
+          "base": "五重",
+          "reading": "ごじゅう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "塔",
+          "reading": "とう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "影",
+          "reading": "かげ"
+        }
+      ]
+    },
+    {
+      "verse": 59,
+      "line": 3,
+      "before": [
+        {
+          "base": "仏法最初",
+          "reading": "ぶっぽうさいしょ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "寺",
+          "reading": "てら"
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "聞",
+          "reading": "き"
+        },
+        {
+          "base": "く",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "仏法",
+          "reading": "ぶっぽう"
+        },
+        {
+          "base": "最初",
+          "reading": "さいしょ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "寺",
+          "reading": "てら"
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "聞",
+          "reading": "き"
+        },
+        {
+          "base": "く",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 59,
+      "line": 4,
+      "before": [
+        {
+          "base": "四",
+          "reading": "し"
+        },
+        {
+          "base": "天王",
+          "reading": "てんのう"
+        },
+        {
+          "base": "寺",
+          "reading": "じ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "れ",
+          "reading": null
+        },
+        {
+          "base": "か",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "よ",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "四天王寺",
+          "reading": "してんのうじ"
+        },
+        {
+          "base": "はあれかとよ",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 61,
+      "line": 2,
+      "before": [
+        {
+          "base": "ゆ",
+          "reading": null
+        },
+        {
+          "base": "あ",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "ぼ",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "有",
+          "reading": "あり"
+        },
+        {
+          "base": "馬",
+          "reading": "ま"
+        },
+        {
+          "base": "山",
+          "reading": "やま"
+        }
+      ],
+      "after": [
+        {
+          "base": "ゆあみにのぼる",
+          "reading": null
+        },
+        {
+          "base": "有馬山",
+          "reading": "ありまやま"
+        }
+      ]
+    },
+    {
+      "verse": 61,
+      "line": 3,
+      "before": [
+        {
+          "base": "池",
+          "reading": "いけ"
+        },
+        {
+          "base": "田伊",
+          "reading": "だい"
+        },
+        {
+          "base": "丹",
+          "reading": "たみ"
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "名",
+          "reading": "な"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "池田",
+          "reading": "いけだ"
+        },
+        {
+          "base": "伊丹",
+          "reading": "いたみ"
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "名",
+          "reading": "な"
+        },
+        {
+          "base": "にききし",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 61,
+      "line": 4,
+      "before": [
+        {
+          "base": "酒",
+          "reading": "さけ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "産",
+          "reading": "さん"
+        },
+        {
+          "base": "地",
+          "reading": "ち"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "と",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "る",
+          "reading": null
+        },
+        {
+          "base": "な",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "酒",
+          "reading": "さけ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "産地",
+          "reading": "さんち"
+        },
+        {
+          "base": "もとおるなり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 62,
+      "line": 1,
+      "before": [
+        {
+          "base": "神",
+          "reading": "こう"
+        },
+        {
+          "base": "戸",
+          "reading": "べ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "五",
+          "reading": "ご"
+        },
+        {
+          "base": "港",
+          "reading": "かう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": null
+        },
+        {
+          "base": "つ",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "神戸",
+          "reading": "こうべ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "五港",
+          "reading": "ごこう"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "一",
+          "reading": "ひと"
+        },
+        {
+          "base": "つにて",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 62,
+      "line": 4,
+      "before": [
+        {
+          "base": "瀬戸",
+          "reading": "せと"
+        },
+        {
+          "base": "内",
+          "reading": "うち"
+        },
+        {
+          "base": "が",
+          "reading": null
+        },
+        {
+          "base": "よ",
+          "reading": null
+        },
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "交",
+          "reading": "ま"
+        },
+        {
+          "base": "じ",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "た",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "瀬戸内",
+          "reading": "せとうち"
+        },
+        {
+          "base": "がよいも",
+          "reading": null
+        },
+        {
+          "base": "交",
+          "reading": "ま"
+        },
+        {
+          "base": "じりたり",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 64,
+      "line": 3,
+      "before": [
+        {
+          "base": "い",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "ぶ",
+          "reading": null
+        },
+        {
+          "base": "み",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "湊",
+          "reading": "みなと"
+        },
+        {
+          "base": "川",
+          "reading": "がわ"
+        }
+      ],
+      "after": [
+        {
+          "base": "いしぶみ",
+          "reading": null
+        },
+        {
+          "base": "高",
+          "reading": "たか"
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "湊川",
+          "reading": "みなとがわ"
+        }
+      ]
+    },
+    {
+      "verse": 65,
+      "line": 2,
+      "before": [
+        {
+          "base": "五",
+          "reading": "ご"
+        },
+        {
+          "base": "十三次",
+          "reading": "じゅうさんつぎ"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "し",
+          "reading": null
+        },
+        {
+          "base": "り",
+          "reading": null
+        },
+        {
+          "base": "き",
+          "reading": null
+        },
+        {
+          "base": "て",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "五十三次",
+          "reading": "ごじゅうさんつぎ"
+        },
+        {
+          "base": "はしりきて",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 65,
+      "line": 3,
+      "before": [
+        {
+          "base": "神",
+          "reading": "こう"
+        },
+        {
+          "base": "戸",
+          "reading": "べ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "や",
+          "reading": null
+        },
+        {
+          "base": "ど",
+          "reading": null
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "身",
+          "reading": "み"
+        },
+        {
+          "base": "を",
+          "reading": null
+        },
+        {
+          "base": "お",
+          "reading": null
+        },
+        {
+          "base": "く",
+          "reading": null
+        },
+        {
+          "base": "も",
+          "reading": null
+        }
+      ],
+      "after": [
+        {
+          "base": "神戸",
+          "reading": "こうべ"
+        },
+        {
+          "base": "のやどに",
+          "reading": null
+        },
+        {
+          "base": "身",
+          "reading": "み"
+        },
+        {
+          "base": "をおくも",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 65,
+      "line": 4,
+      "before": [
+        {
+          "base": "人",
+          "reading": "ひと"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "翼",
+          "reading": "つばさ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "汽",
+          "reading": "き"
+        },
+        {
+          "base": "車",
+          "reading": "しゃ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "恩",
+          "reading": "おん"
+        }
+      ],
+      "after": [
+        {
+          "base": "人",
+          "reading": "ひと"
+        },
+        {
+          "base": "に",
+          "reading": null
+        },
+        {
+          "base": "翼",
+          "reading": "つばさ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "汽車",
+          "reading": "きしゃ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "恩",
+          "reading": "おん"
+        }
+      ]
+    }
+  ],
+  "note": "現代ルビのみ編集。固有名詞の外部出典照合・原画像確認は未実施。"
+}

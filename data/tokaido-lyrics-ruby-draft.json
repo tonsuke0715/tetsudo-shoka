@@ -41,12 +41,16 @@
           ],
           "modernRuby": [
             {
-              "base": "汽",
-              "reading": "き"
+              "base": "汽笛",
+              "reading": "きてき"
             },
             {
-              "base": "笛一声新橋",
-              "reading": "てきいっせいしんばし"
+              "base": "一声",
+              "reading": "いっせい"
+            },
+            {
+              "base": "新橋",
+              "reading": "しんばし"
             },
             {
               "base": "を",
@@ -54,7 +58,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -105,11 +110,7 @@
           ],
           "modernRuby": [
             {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "や",
+              "base": "はや",
               "reading": null
             },
             {
@@ -117,12 +118,8 @@
               "reading": "わが"
             },
             {
-              "base": "汽",
-              "reading": "き"
-            },
-            {
-              "base": "車",
-              "reading": "しゃ"
+              "base": "汽車",
+              "reading": "きしゃ"
             },
             {
               "base": "は",
@@ -133,20 +130,13 @@
               "reading": "はな"
             },
             {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "れたり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -197,12 +187,8 @@
           ],
           "modernRuby": [
             {
-              "base": "愛",
-              "reading": "あた"
-            },
-            {
-              "base": "宕",
-              "reading": "ご"
+              "base": "愛宕",
+              "reading": "あたご"
             },
             {
               "base": "の",
@@ -221,24 +207,13 @@
               "reading": "い"
             },
             {
-              "base": "り",
-              "reading": null
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "りのこる",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -293,12 +268,8 @@
               "reading": null
             },
             {
-              "base": "旅",
-              "reading": "たび"
-            },
-            {
-              "base": "路",
-              "reading": "じ"
+              "base": "旅路",
+              "reading": "たびじ"
             },
             {
               "base": "の",
@@ -309,20 +280,13 @@
               "reading": "とも"
             },
             {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "として",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -374,16 +338,17 @@
               "reading": null
             },
             {
-              "base": "高輪泉岳",
-              "reading": "たかなわせんがく"
+              "base": "高輪",
+              "reading": "たかなわ"
             },
             {
-              "base": "寺",
-              "reading": "じ"
+              "base": "泉岳寺",
+              "reading": "せんがくじ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -426,16 +391,8 @@
           ],
           "modernRuby": [
             {
-              "base": "四",
-              "reading": "し"
-            },
-            {
-              "base": "十七",
-              "reading": "じゅうしち"
-            },
-            {
-              "base": "士",
-              "reading": "し"
+              "base": "四十七士",
+              "reading": "しじゅうしちし"
             },
             {
               "base": "の",
@@ -446,20 +403,13 @@
               "reading": "はか"
             },
             {
-              "base": "ど",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ろ",
+              "base": "どころ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -943,12 +893,8 @@
               "reading": null
             },
             {
-              "base": "上",
-              "reading": "かず"
-            },
-            {
-              "base": "総",
-              "reading": "さ"
+              "base": "上総",
+              "reading": "かずさ"
             },
             {
               "base": "か",
@@ -964,7 +910,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -1183,16 +1130,8 @@
           ],
           "modernRuby": [
             {
-              "base": "大",
-              "reading": "だい"
-            },
-            {
-              "base": "師河",
-              "reading": "しが"
-            },
-            {
-              "base": "原",
-              "reading": "はら"
+              "base": "大師河原",
+              "reading": "だいしがわら"
             },
             {
               "base": "は",
@@ -1203,20 +1142,13 @@
               "reading": "ほど"
             },
             {
-              "base": "ち",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "ちかし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -1271,20 +1203,12 @@
               "reading": "いそ"
             },
             {
-              "base": "げ",
+              "base": "げや",
               "reading": null
             },
             {
-              "base": "や",
-              "reading": null
-            },
-            {
-              "base": "電",
-              "reading": "でん"
-            },
-            {
-              "base": "気",
-              "reading": "き"
+              "base": "電気",
+              "reading": "でんき"
             },
             {
               "base": "の",
@@ -1295,20 +1219,13 @@
               "reading": "みち"
             },
             {
-              "base": "す",
-              "reading": null
-            },
-            {
-              "base": "ぐ",
-              "reading": null
-            },
-            {
-              "base": "に",
+              "base": "すぐに",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -1375,40 +1292,21 @@
           ],
           "modernRuby": [
             {
-              "base": "鶴",
-              "reading": "つる"
+              "base": "鶴見",
+              "reading": "つるみ"
             },
             {
-              "base": "見神奈",
-              "reading": "みかな"
+              "base": "神奈川",
+              "reading": "かながわ"
             },
             {
-              "base": "川",
-              "reading": "がわ"
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "あとにして",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -1789,15 +1687,7 @@
           ],
           "modernRuby": [
             {
-              "base": "つ",
-              "reading": null
-            },
-            {
-              "base": "ぎ",
-              "reading": null
-            },
-            {
-              "base": "は",
+              "base": "つぎは",
               "reading": null
             },
             {
@@ -1814,11 +1704,12 @@
             },
             {
               "base": "岡",
-              "reading": "をか"
+              "reading": "おか"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -1869,24 +1760,16 @@
           ],
           "modernRuby": [
             {
-              "base": "源",
-              "reading": "げん"
-            },
-            {
-              "base": "氏",
-              "reading": "じ"
+              "base": "源氏",
+              "reading": "げんじ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "古",
-              "reading": "こ"
-            },
-            {
-              "base": "跡",
-              "reading": "せき"
+              "base": "古跡",
+              "reading": "こせき"
             },
             {
               "base": "や",
@@ -1910,7 +1793,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -2105,40 +1989,17 @@
               "reading": "べっとう"
             },
             {
-              "base": "公",
-              "reading": "く"
+              "base": "公暁",
+              "reading": "くぎょう"
             },
             {
-              "base": "暁",
-              "reading": "げう"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "と",
+              "base": "のかくれしと",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -2365,27 +2226,11 @@
           ],
           "modernRuby": [
             {
-              "base": "幕",
-              "reading": "ばく"
+              "base": "幕府",
+              "reading": "ばくふ"
             },
             {
-              "base": "府",
-              "reading": "ふ"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "は",
+              "base": "のあとは",
               "reading": null
             },
             {
@@ -2393,20 +2238,13 @@
               "reading": "いず"
             },
             {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
+              "base": "かたぞ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -2545,28 +2383,12 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
+              "base": "こたえぬ",
               "reading": null
             },
             {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "ぬ",
-              "reading": null
-            },
-            {
-              "base": "石",
-              "reading": "せき"
-            },
-            {
-              "base": "碑",
-              "reading": "ひ"
+              "base": "石碑",
+              "reading": "せきひ"
             },
             {
               "base": "は",
@@ -2577,20 +2399,13 @@
               "reading": "こけ"
             },
             {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "あおし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -2653,20 +2468,17 @@
               "reading": null
             },
             {
-              "base": "円覚建",
-              "reading": "えんがくけん"
+              "base": "円覚",
+              "reading": "えんがく"
             },
             {
-              "base": "長",
-              "reading": "ちょう"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
+              "base": "建長寺",
+              "reading": "けんちょうじ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -2701,16 +2513,17 @@
               "reading": null
             },
             {
-              "base": "大仏星月",
-              "reading": "だいぶつほしずき"
+              "base": "大仏",
+              "reading": "だいぶつ"
             },
             {
-              "base": "夜",
-              "reading": "よ"
+              "base": "星月夜",
+              "reading": "ほしづきよ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -2749,12 +2562,8 @@
           ],
           "modernRuby": [
             {
-              "base": "片",
-              "reading": "かた"
-            },
-            {
-              "base": "瀬",
-              "reading": "せ"
+              "base": "片瀬",
+              "reading": "かたせ"
             },
             {
               "base": "腰越",
@@ -2778,7 +2587,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -2933,19 +2743,11 @@
           ],
           "modernRuby": [
             {
-              "base": "汽",
-              "reading": "き"
+              "base": "汽車",
+              "reading": "きしゃ"
             },
             {
-              "base": "車",
-              "reading": "しゃ"
-            },
-            {
-              "base": "よ",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "より",
               "reading": null
             },
             {
@@ -2953,32 +2755,13 @@
               "reading": "ずし"
             },
             {
-              "base": "を",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "が",
-              "reading": null
-            },
-            {
-              "base": "め",
-              "reading": null
-            },
-            {
-              "base": "つ",
-              "reading": null
-            },
-            {
-              "base": "つ",
+              "base": "をながめつつ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -3215,27 +2998,11 @@
           ],
           "modernRuby": [
             {
-              "base": "支",
-              "reading": "し"
+              "base": "支線",
+              "reading": "しせん"
             },
             {
-              "base": "線",
-              "reading": "せん"
-            },
-            {
-              "base": "を",
-              "reading": null
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "に",
+              "base": "をあとに",
               "reading": null
             },
             {
@@ -3243,24 +3010,13 @@
               "reading": "た"
             },
             {
-              "base": "ち",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "ちかえり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -3303,40 +3059,25 @@
           ],
           "modernRuby": [
             {
-              "base": "わ",
+              "base": "わたる",
               "reading": null
             },
             {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "相",
-              "reading": "さが"
-            },
-            {
-              "base": "模",
-              "reading": "み"
+              "base": "相模",
+              "reading": "さがみ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "馬",
-              "reading": "ば"
-            },
-            {
-              "base": "入川",
-              "reading": "にゅうがわ"
+              "base": "馬入川",
+              "reading": "ばにゅうがわ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -3846,12 +3587,8 @@
           ],
           "modernRuby": [
             {
-              "base": "前",
-              "reading": "ぜん"
-            },
-            {
-              "base": "後",
-              "reading": "ご"
+              "base": "前後",
+              "reading": "ぜんご"
             },
             {
               "base": "は",
@@ -3862,16 +3599,13 @@
               "reading": "やまきた"
             },
             {
-              "base": "小",
-              "reading": "を"
-            },
-            {
-              "base": "山駅",
-              "reading": "やまえき"
+              "base": "小山駅",
+              "reading": "おやまえき"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -4482,48 +4216,25 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
+              "base": "ここぞ",
               "reading": null
             },
             {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
-              "reading": null
-            },
-            {
-              "base": "御",
-              "reading": "ご"
-            },
-            {
-              "base": "殿",
-              "reading": "てん"
-            },
-            {
-              "base": "場",
-              "reading": "ば"
+              "base": "御殿場",
+              "reading": "ごてんば"
             },
             {
               "base": "夏",
               "reading": "なつ"
             },
             {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "ら",
-              "reading": null
-            },
-            {
-              "base": "ば",
+              "base": "ならば",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -4578,52 +4289,21 @@
           ],
           "modernRuby": [
             {
-              "base": "わ",
+              "base": "われも",
               "reading": null
             },
             {
-              "base": "れ",
-              "reading": null
+              "base": "登山",
+              "reading": "とざん"
             },
             {
-              "base": "も",
-              "reading": null
-            },
-            {
-              "base": "登",
-              "reading": "と"
-            },
-            {
-              "base": "山",
-              "reading": "ざん"
-            },
-            {
-              "base": "を",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "み",
-              "reading": null
-            },
-            {
-              "base": "ん",
+              "base": "をこころみん",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -4666,11 +4346,7 @@
               "reading": "たか"
             },
             {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "は",
+              "base": "さは",
               "reading": null
             },
             {
@@ -4678,20 +4354,13 @@
               "reading": "いちまん"
             },
             {
-              "base": "数",
-              "reading": "す"
-            },
-            {
-              "base": "千",
-              "reading": "せん"
-            },
-            {
-              "base": "尺",
-              "reading": "じゃく"
+              "base": "数千尺",
+              "reading": "すうせんじゃく"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -4867,44 +4536,17 @@
           ],
           "modernRuby": [
             {
-              "base": "豆",
-              "reading": "ず"
+              "base": "豆相線路",
+              "reading": "ずそうせんろ"
             },
             {
-              "base": "相線",
-              "reading": "そうせん"
-            },
-            {
-              "base": "路",
-              "reading": "ろ"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "わ",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "み",
-              "reading": null
-            },
-            {
-              "base": "ち",
+              "base": "のわかれみち",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -5043,36 +4685,25 @@
           ],
           "modernRuby": [
             {
-              "base": "官",
-              "reading": "かん"
-            },
-            {
-              "base": "幣大社",
-              "reading": "ぺいたいしゃ"
+              "base": "官幣大社",
+              "reading": "かんぺいたいしゃ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "宮",
-              "reading": "みや"
+              "base": "宮居",
+              "reading": "みやい"
             },
             {
-              "base": "居",
-              "reading": "い"
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "あり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -5143,12 +4774,8 @@
           ],
           "modernRuby": [
             {
-              "base": "沼",
-              "reading": "ぬま"
-            },
-            {
-              "base": "津",
-              "reading": "ず"
+              "base": "沼津",
+              "reading": "ぬまづ"
             },
             {
               "base": "の",
@@ -5167,20 +4794,13 @@
               "reading": "きこ"
             },
             {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "えたる",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -5223,16 +4843,13 @@
               "reading": "うしぶせ"
             },
             {
-              "base": "我",
-              "reading": "が"
-            },
-            {
-              "base": "入道",
-              "reading": "にふだう"
+              "base": "我入道",
+              "reading": "がにゅうどう"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -5506,40 +5123,17 @@
               "reading": null
             },
             {
-              "base": "羽",
-              "reading": "は"
+              "base": "羽音",
+              "reading": "はおと"
             },
             {
-              "base": "音",
-              "reading": "おと"
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "ど",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "き",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "におどろきし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -5663,28 +5257,16 @@
               "reading": null
             },
             {
-              "base": "汽",
-              "reading": "き"
+              "base": "汽車",
+              "reading": "きしゃ"
             },
             {
-              "base": "車",
-              "reading": "しゃ"
-            },
-            {
-              "base": "ゆ",
+              "base": "ゆく",
               "reading": null
             },
             {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "富士",
-              "reading": "ふじ"
-            },
-            {
-              "base": "川",
-              "reading": "かわ"
+              "base": "富士川",
+              "reading": "ふじかわ"
             },
             {
               "base": "を",
@@ -5692,7 +5274,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -5743,20 +5326,12 @@
               "reading": "くだ"
             },
             {
-              "base": "る",
+              "base": "るは",
               "reading": null
             },
             {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "身",
-              "reading": "み"
-            },
-            {
-              "base": "延",
-              "reading": "のぶ"
+              "base": "身延",
+              "reading": "みのぶ"
             },
             {
               "base": "の",
@@ -5776,7 +5351,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -5871,20 +5447,13 @@
               "reading": null
             },
             {
-              "base": "興",
-              "reading": "おき"
-            },
-            {
-              "base": "津",
-              "reading": "つ"
-            },
-            {
-              "base": "鯛",
-              "reading": "だい"
+              "base": "興津鯛",
+              "reading": "おきつだい"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -5939,28 +5508,17 @@
               "reading": "ね"
             },
             {
-              "base": "ひ",
+              "base": "ひびく",
               "reading": null
             },
             {
-              "base": "び",
-              "reading": null
-            },
-            {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "清見",
-              "reading": "せいけん"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
+              "base": "清見寺",
+              "reading": "せいけんじ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -6011,48 +5569,25 @@
           ],
           "modernRuby": [
             {
-              "base": "清",
-              "reading": "し"
+              "base": "清水",
+              "reading": "しみず"
             },
             {
-              "base": "水",
-              "reading": "みず"
-            },
-            {
-              "base": "に",
+              "base": "につづく",
               "reading": null
             },
             {
-              "base": "つ",
-              "reading": null
+              "base": "江尻",
+              "reading": "えじり"
             },
             {
-              "base": "づ",
-              "reading": null
-            },
-            {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "江",
-              "reading": "え"
-            },
-            {
-              "base": "尻",
-              "reading": "じり"
-            },
-            {
-              "base": "よ",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "より",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -6095,15 +5630,7 @@
           ],
           "modernRuby": [
             {
-              "base": "ゆ",
-              "reading": null
-            },
-            {
-              "base": "け",
-              "reading": null
-            },
-            {
-              "base": "ば",
+              "base": "ゆけば",
               "reading": null
             },
             {
@@ -6111,24 +5638,17 @@
               "reading": "ほど"
             },
             {
-              "base": "な",
+              "base": "なき",
               "reading": null
             },
             {
-              "base": "き",
-              "reading": null
-            },
-            {
-              "base": "久",
-              "reading": "く"
-            },
-            {
-              "base": "能山",
-              "reading": "のうざん"
+              "base": "久能山",
+              "reading": "くのうざん"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -6535,20 +6055,13 @@
               "reading": null
             },
             {
-              "base": "大",
-              "reading": "だい"
-            },
-            {
-              "base": "都",
-              "reading": "と"
-            },
-            {
-              "base": "会",
-              "reading": "かい"
+              "base": "大都会",
+              "reading": "だいとかい"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -6591,24 +6104,12 @@
               "reading": "しずおか"
             },
             {
-              "base": "い",
+              "base": "いでて",
               "reading": null
             },
             {
-              "base": "で",
-              "reading": null
-            },
-            {
-              "base": "て",
-              "reading": null
-            },
-            {
-              "base": "阿部",
-              "reading": "あべ"
-            },
-            {
-              "base": "川",
-              "reading": "かわ"
+              "base": "阿部川",
+              "reading": "あべかわ"
             },
             {
               "base": "を",
@@ -6616,7 +6117,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -6671,31 +6173,7 @@
           ],
           "modernRuby": [
             {
-              "base": "わ",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "ば",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
+              "base": "わたればここぞ",
               "reading": null
             },
             {
@@ -6716,7 +6194,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -7004,12 +6483,8 @@
           ],
           "modernRuby": [
             {
-              "base": "御",
-              "reading": "み"
-            },
-            {
-              "base": "威",
-              "reading": "いつ"
+              "base": "御威",
+              "reading": "みいつ"
             },
             {
               "base": "は",
@@ -7028,11 +6503,7 @@
               "reading": "も"
             },
             {
-              "base": "ゆ",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "ゆる",
               "reading": null
             },
             {
@@ -7045,7 +6516,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -7096,12 +6568,8 @@
           ],
           "modernRuby": [
             {
-              "base": "焼",
-              "reading": "やい"
-            },
-            {
-              "base": "津",
-              "reading": "ず"
+              "base": "焼津",
+              "reading": "やいづ"
             },
             {
               "base": "の",
@@ -7112,32 +6580,13 @@
               "reading": "はら"
             },
             {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "や",
+              "base": "はここなれや",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -7276,44 +6725,25 @@
           ],
           "modernRuby": [
             {
-              "base": "す",
+              "base": "すぎて",
               "reading": null
             },
             {
-              "base": "ぎ",
-              "reading": null
-            },
-            {
-              "base": "て",
-              "reading": null
-            },
-            {
-              "base": "島",
-              "reading": "しま"
-            },
-            {
-              "base": "田",
-              "reading": "だ"
+              "base": "島田",
+              "reading": "しまだ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "大",
-              "reading": "おほ"
-            },
-            {
-              "base": "井",
-              "reading": "い"
-            },
-            {
-              "base": "川",
-              "reading": "がわ"
+              "base": "大井川",
+              "reading": "おおいがわ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -7662,16 +7092,13 @@
               "reading": "なかやま"
             },
             {
-              "base": "夜",
-              "reading": "よ"
-            },
-            {
-              "base": "泣石",
-              "reading": "なきいし"
+              "base": "夜泣石",
+              "reading": "よなきいし"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -7830,24 +7257,17 @@
               "reading": "かけがわ"
             },
             {
-              "base": "袋",
-              "reading": "ふくろ"
+              "base": "袋井",
+              "reading": "ふくろい"
             },
             {
-              "base": "井",
-              "reading": "い"
-            },
-            {
-              "base": "中",
-              "reading": "なか"
-            },
-            {
-              "base": "泉",
-              "reading": "いずみ"
+              "base": "中泉",
+              "reading": "なかいずみ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -8270,12 +7690,8 @@
               "reading": null
             },
             {
-              "base": "湖",
-              "reading": "こ"
-            },
-            {
-              "base": "水",
-              "reading": "すい"
+              "base": "湖水",
+              "reading": "こすい"
             },
             {
               "base": "の",
@@ -8286,20 +7702,13 @@
               "reading": "ふゆ"
             },
             {
-              "base": "げ",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "き",
+              "base": "げしき",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -8566,12 +7975,8 @@
           ],
           "modernRuby": [
             {
-              "base": "菜",
-              "reading": "な"
-            },
-            {
-              "base": "種",
-              "reading": "たね"
+              "base": "菜種",
+              "reading": "なたね"
             },
             {
               "base": "に",
@@ -8595,7 +8000,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -8646,19 +8052,7 @@
           ],
           "modernRuby": [
             {
-              "base": "う",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "に",
+              "base": "うしろに",
               "reading": null
             },
             {
@@ -8670,24 +8064,17 @@
               "reading": null
             },
             {
-              "base": "愉",
-              "reading": "ゆ"
+              "base": "愉快",
+              "reading": "ゆかい"
             },
             {
-              "base": "快",
-              "reading": "かい"
-            },
-            {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "を",
+              "base": "さを",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -8926,24 +8313,12 @@
           ],
           "modernRuby": [
             {
-              "base": "わ",
+              "base": "わたる",
               "reading": null
             },
             {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "浜",
-              "reading": "はま"
-            },
-            {
-              "base": "名",
-              "reading": "な"
+              "base": "浜名",
+              "reading": "はまな"
             },
             {
               "base": "の",
@@ -8963,7 +8338,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -9612,15 +8988,7 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
+              "base": "これぞ",
               "reading": null
             },
             {
@@ -9628,16 +8996,13 @@
               "reading": "とよかわ"
             },
             {
-              "base": "稲",
-              "reading": "い"
-            },
-            {
-              "base": "荷道",
-              "reading": "なりみち"
+              "base": "稲荷道",
+              "reading": "いなりみち"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -9760,36 +9125,17 @@
               "reading": "うみ"
             },
             {
-              "base": "の",
+              "base": "のながめは",
               "reading": null
             },
             {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "が",
-              "reading": null
-            },
-            {
-              "base": "め",
-              "reading": null
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "蒲",
-              "reading": "かま"
-            },
-            {
-              "base": "郡",
-              "reading": "ごおり"
+              "base": "蒲郡",
+              "reading": "がまごおり"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -9988,12 +9334,8 @@
           ],
           "modernRuby": [
             {
-              "base": "矢",
-              "reading": "や"
-            },
-            {
-              "base": "矧",
-              "reading": "はぎ"
+              "base": "矢矧",
+              "reading": "やはぎ"
             },
             {
               "base": "の",
@@ -10012,20 +9354,13 @@
               "reading": "のこ"
             },
             {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "は",
+              "base": "れるは",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -10168,48 +9503,25 @@
           ],
           "modernRuby": [
             {
-              "base": "鳴",
-              "reading": "なる"
+              "base": "鳴海",
+              "reading": "なるみ"
             },
             {
-              "base": "海",
-              "reading": "み"
-            },
-            {
-              "base": "し",
+              "base": "しぼりの",
               "reading": null
             },
             {
-              "base": "ぼ",
-              "reading": null
+              "base": "産地",
+              "reading": "さんち"
             },
             {
-              "base": "り",
-              "reading": null
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "産",
-              "reading": "さん"
-            },
-            {
-              "base": "地",
-              "reading": "ち"
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "なる",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -10248,12 +9560,8 @@
           ],
           "modernRuby": [
             {
-              "base": "鳴",
-              "reading": "なる"
-            },
-            {
-              "base": "海",
-              "reading": "み"
+              "base": "鳴海",
+              "reading": "なるみ"
             },
             {
               "base": "に",
@@ -10277,7 +9585,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -10400,15 +9709,7 @@
           ],
           "modernRuby": [
             {
-              "base": "ゆ",
-              "reading": null
-            },
-            {
-              "base": "け",
-              "reading": null
-            },
-            {
-              "base": "ば",
+              "base": "ゆけば",
               "reading": null
             },
             {
@@ -10420,16 +9721,13 @@
               "reading": null
             },
             {
-              "base": "桶狭",
-              "reading": "おけはざ"
-            },
-            {
-              "base": "間",
-              "reading": "ま"
+              "base": "桶狭間",
+              "reading": "おけはざま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -10508,24 +9806,12 @@
           ],
           "modernRuby": [
             {
-              "base": "め",
+              "base": "めぐみ",
               "reading": null
             },
             {
-              "base": "ぐ",
-              "reading": null
-            },
-            {
-              "base": "み",
-              "reading": null
-            },
-            {
-              "base": "熱",
-              "reading": "あつ"
-            },
-            {
-              "base": "田",
-              "reading": "た"
+              "base": "熱田",
+              "reading": "あつた"
             },
             {
               "base": "の",
@@ -10536,24 +9822,13 @@
               "reading": "み"
             },
             {
-              "base": "や",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "は",
+              "base": "やしろは",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -10608,12 +9883,8 @@
               "reading": null
             },
             {
-              "base": "神",
-              "reading": "じん"
-            },
-            {
-              "base": "器",
-              "reading": "ぎ"
+              "base": "神器",
+              "reading": "じんぎ"
             },
             {
               "base": "の",
@@ -10624,20 +9895,13 @@
               "reading": "ひと"
             },
             {
-              "base": "つ",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "つなる",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -10752,19 +10016,7 @@
           ],
           "modernRuby": [
             {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "げ",
-              "reading": null
-            },
-            {
-              "base": "や",
+              "base": "あおげや",
               "reading": null
             },
             {
@@ -10772,16 +10024,13 @@
               "reading": "どうほう"
             },
             {
-              "base": "四",
-              "reading": "し"
-            },
-            {
-              "base": "千万",
-              "reading": "せんまん"
+              "base": "四千万",
+              "reading": "しせんまん"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -10989,35 +10238,11 @@
           ],
           "modernRuby": [
             {
-              "base": "地",
-              "reading": "じ"
+              "base": "地震",
+              "reading": "じしん"
             },
             {
-              "base": "震",
-              "reading": "しん"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ま",
-              "reading": null
-            },
-            {
-              "base": "だ",
+              "base": "のはなしまだ",
               "reading": null
             },
             {
@@ -11025,16 +10250,13 @@
               "reading": "き"
             },
             {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "ぬ",
+              "base": "えぬ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -11093,12 +10315,8 @@
               "reading": null
             },
             {
-              "base": "鵜",
-              "reading": "う"
-            },
-            {
-              "base": "飼",
-              "reading": "かい"
+              "base": "鵜飼",
+              "reading": "うかい"
             },
             {
               "base": "も",
@@ -11109,24 +10327,13 @@
               "reading": "み"
             },
             {
-              "base": "て",
-              "reading": null
-            },
-            {
-              "base": "ゆ",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "ん",
+              "base": "てゆかん",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -11578,27 +10785,7 @@
               "reading": "き"
             },
             {
-              "base": "せ",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "の",
+              "base": "せしいくさの",
               "reading": null
             },
             {
@@ -11615,7 +10802,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -11754,20 +10942,12 @@
               "reading": "ふ"
             },
             {
-              "base": "く",
+              "base": "くか",
               "reading": null
             },
             {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "胆",
-              "reading": "い"
-            },
-            {
-              "base": "吹",
-              "reading": "ぶき"
+              "base": "胆吹",
+              "reading": "いぶき"
             },
             {
               "base": "の",
@@ -11778,20 +10958,13 @@
               "reading": "やま"
             },
             {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "おろし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -12114,20 +11287,13 @@
               "reading": null
             },
             {
-              "base": "分",
-              "reading": "ぶん"
-            },
-            {
-              "base": "岐",
-              "reading": "ぎ"
-            },
-            {
-              "base": "線",
-              "reading": "せん"
+              "base": "分岐線",
+              "reading": "ぶんきせん"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -12198,12 +11364,8 @@
           ],
           "modernRuby": [
             {
-              "base": "彦",
-              "reading": "ひこ"
-            },
-            {
-              "base": "根",
-              "reading": "ね"
+              "base": "彦根",
+              "reading": "ひこね"
             },
             {
               "base": "に",
@@ -12214,11 +11376,7 @@
               "reading": "た"
             },
             {
-              "base": "て",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "てる",
               "reading": null
             },
             {
@@ -12235,7 +11393,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -12282,27 +11441,11 @@
           ],
           "modernRuby": [
             {
-              "base": "草",
-              "reading": "くさ"
+              "base": "草津",
+              "reading": "くさつ"
             },
             {
-              "base": "津",
-              "reading": "つ"
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "ひ",
-              "reading": null
-            },
-            {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "ぐ",
+              "base": "にひさぐ",
               "reading": null
             },
             {
@@ -12319,7 +11462,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -12446,40 +11590,17 @@
               "reading": null
             },
             {
-              "base": "徒",
-              "reading": "と"
+              "base": "徒然",
+              "reading": "とぜん"
             },
             {
-              "base": "然",
-              "reading": "ぜん"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "う",
-              "reading": null
-            },
-            {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "ら",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "のうさはらし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -12603,12 +11724,8 @@
           ],
           "modernRuby": [
             {
-              "base": "近",
-              "reading": "あふ"
-            },
-            {
-              "base": "江",
-              "reading": "み"
+              "base": "近江",
+              "reading": "おうみ"
             },
             {
               "base": "の",
@@ -12627,20 +11744,13 @@
               "reading": "なみ"
             },
             {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "ろ",
+              "base": "のいろ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -12976,15 +12086,7 @@
           ],
           "modernRuby": [
             {
-              "base": "ゆ",
-              "reading": null
-            },
-            {
-              "base": "け",
-              "reading": null
-            },
-            {
-              "base": "ば",
+              "base": "ゆけば",
               "reading": null
             },
             {
@@ -12992,20 +12094,13 @@
               "reading": "いしやま"
             },
             {
-              "base": "観",
-              "reading": "かん"
-            },
-            {
-              "base": "世",
-              "reading": "ぜ"
-            },
-            {
-              "base": "音",
-              "reading": "おん"
+              "base": "観世音",
+              "reading": "かんぜおん"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -13048,16 +12143,8 @@
           ],
           "modernRuby": [
             {
-              "base": "紫",
-              "reading": "むらさき"
-            },
-            {
-              "base": "式",
-              "reading": "しき"
-            },
-            {
-              "base": "部",
-              "reading": "ぶ"
+              "base": "紫式部",
+              "reading": "むらさきしきぶ"
             },
             {
               "base": "が",
@@ -13068,20 +12155,13 @@
               "reading": "ふで"
             },
             {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "と",
+              "base": "のあと",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -13256,12 +12336,8 @@
           ],
           "modernRuby": [
             {
-              "base": "粟",
-              "reading": "あは"
-            },
-            {
-              "base": "津",
-              "reading": "ず"
+              "base": "粟津",
+              "reading": "あわづ"
             },
             {
               "base": "の",
@@ -13272,32 +12348,13 @@
               "reading": "まつ"
             },
             {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "ば",
+              "base": "にこととえば",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -13416,20 +12473,8 @@
           ],
           "modernRuby": [
             {
-              "base": "朝",
-              "reading": "あさ"
-            },
-            {
-              "base": "日",
-              "reading": "ひ"
-            },
-            {
-              "base": "将",
-              "reading": "しょう"
-            },
-            {
-              "base": "軍",
-              "reading": "ぐん"
+              "base": "朝日将軍",
+              "reading": "あさひしょうぐん"
             },
             {
               "base": "義仲",
@@ -13441,7 +12486,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -13496,28 +12542,12 @@
           ],
           "modernRuby": [
             {
-              "base": "ほ",
+              "base": "ほろびし",
               "reading": null
             },
             {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "び",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "深",
-              "reading": "ふか"
-            },
-            {
-              "base": "田",
-              "reading": "た"
+              "base": "深田",
+              "reading": "ふかだ"
             },
             {
               "base": "は",
@@ -13528,20 +12558,13 @@
               "reading": "いず"
             },
             {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
+              "base": "かたぞ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -13792,27 +12815,11 @@
           ],
           "modernRuby": [
             {
-              "base": "矢",
-              "reading": "や"
+              "base": "矢走",
+              "reading": "やばせ"
             },
             {
-              "base": "走",
-              "reading": "ばせ"
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "そ",
-              "reading": null
-            },
-            {
-              "base": "ぐ",
+              "base": "にいそぐ",
               "reading": null
             },
             {
@@ -13833,7 +12840,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -14015,27 +13023,11 @@
           ],
           "modernRuby": [
             {
-              "base": "堅",
-              "reading": "かた"
+              "base": "堅田",
+              "reading": "かたた"
             },
             {
-              "base": "田",
-              "reading": "た"
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "つ",
-              "reading": null
-            },
-            {
-              "base": "る",
+              "base": "におつる",
               "reading": null
             },
             {
@@ -14043,20 +13035,13 @@
               "reading": "かり"
             },
             {
-              "base": "が",
-              "reading": null
-            },
-            {
-              "base": "ね",
-              "reading": null
-            },
-            {
-              "base": "の",
+              "base": "がねの",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -14708,12 +13693,8 @@
               "reading": "おおいし"
             },
             {
-              "base": "良",
-              "reading": "よし"
-            },
-            {
-              "base": "雄",
-              "reading": "お"
+              "base": "良雄",
+              "reading": "よしお"
             },
             {
               "base": "が",
@@ -14729,7 +13710,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -14876,12 +13858,8 @@
               "reading": null
             },
             {
-              "base": "鳥",
-              "reading": "とり"
-            },
-            {
-              "base": "居",
-              "reading": "い"
+              "base": "鳥居",
+              "reading": "とりい"
             },
             {
               "base": "の",
@@ -14892,20 +13870,13 @@
               "reading": "かみ"
             },
             {
-              "base": "さ",
-              "reading": null
-            },
-            {
-              "base": "び",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "さびて",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -14956,40 +13927,25 @@
               "reading": "た"
             },
             {
-              "base": "つ",
+              "base": "つは",
               "reading": null
             },
             {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "伏",
-              "reading": "ふし"
-            },
-            {
-              "base": "見",
-              "reading": "み"
+              "base": "伏見",
+              "reading": "ふしみ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "稲",
-              "reading": "いな"
-            },
-            {
-              "base": "荷",
-              "reading": "り"
-            },
-            {
-              "base": "山",
-              "reading": "やま"
+              "base": "稲荷山",
+              "reading": "いなりやま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -15056,12 +14012,8 @@
           ],
           "modernRuby": [
             {
-              "base": "東",
-              "reading": "とう"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
+              "base": "東寺",
+              "reading": "とうじ"
             },
             {
               "base": "の",
@@ -15080,16 +14032,13 @@
               "reading": "ひだり"
             },
             {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "にて",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -15222,27 +14171,11 @@
           ],
           "modernRuby": [
             {
-              "base": "駅",
-              "reading": "えき"
+              "base": "駅夫",
+              "reading": "えきふ"
             },
             {
-              "base": "夫",
-              "reading": "ふ"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "も",
+              "base": "のこえも",
               "reading": null
             },
             {
@@ -15250,20 +14183,13 @@
               "reading": "いさ"
             },
             {
-              "base": "ま",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "や",
+              "base": "ましや",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -15342,52 +14268,21 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
+              "base": "ここは",
               "reading": null
             },
             {
-              "base": "こ",
-              "reading": null
+              "base": "桓武",
+              "reading": "かんむ"
             },
             {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "桓",
-              "reading": "かん"
-            },
-            {
-              "base": "武",
-              "reading": "む"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "み",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "ど",
-              "reading": null
-            },
-            {
-              "base": "よ",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "のみかどより",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -15426,16 +14321,8 @@
           ],
           "modernRuby": [
             {
-              "base": "千有",
-              "reading": "せんいう"
-            },
-            {
-              "base": "余",
-              "reading": "よ"
-            },
-            {
-              "base": "年",
-              "reading": "ねん"
+              "base": "千有余年",
+              "reading": "せんゆうよねん"
             },
             {
               "base": "の",
@@ -15455,7 +14342,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -15510,12 +14398,8 @@
               "reading": null
             },
             {
-              "base": "雲",
-              "reading": "くも"
-            },
-            {
-              "base": "井",
-              "reading": "い"
+              "base": "雲井",
+              "reading": "くもい"
             },
             {
               "base": "の",
@@ -15526,20 +14410,13 @@
               "reading": "そら"
             },
             {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "く",
+              "base": "たかく",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -15578,36 +14455,21 @@
           ],
           "modernRuby": [
             {
-              "base": "あ",
+              "base": "あおぐ",
               "reading": null
             },
             {
-              "base": "お",
-              "reading": null
+              "base": "清涼",
+              "reading": "せいりょう"
             },
             {
-              "base": "ぐ",
-              "reading": null
-            },
-            {
-              "base": "清",
-              "reading": "せい"
-            },
-            {
-              "base": "涼",
-              "reading": "りょう"
-            },
-            {
-              "base": "紫",
-              "reading": "し"
-            },
-            {
-              "base": "宸殿",
-              "reading": "しんでん"
+              "base": "紫宸殿",
+              "reading": "ししんでん"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -15682,24 +14544,17 @@
               "reading": "た"
             },
             {
-              "base": "て",
+              "base": "てる",
               "reading": null
             },
             {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "東",
-              "reading": "ひがし"
-            },
-            {
-              "base": "山",
-              "reading": "やま"
+              "base": "東山",
+              "reading": "ひがしやま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -15750,24 +14605,17 @@
               "reading": "そび"
             },
             {
-              "base": "ゆ",
+              "base": "ゆる",
               "reading": null
             },
             {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "嵐",
-              "reading": "あらし"
-            },
-            {
-              "base": "山",
-              "reading": "やま"
+              "base": "嵐山",
+              "reading": "あらしやま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -15902,24 +14750,17 @@
               "reading": null
             },
             {
-              "base": "加茂",
-              "reading": "かも"
+              "base": "加茂川",
+              "reading": "かもがわ"
             },
             {
-              "base": "川",
-              "reading": "がわ"
-            },
-            {
-              "base": "桂",
-              "reading": "かつら"
-            },
-            {
-              "base": "川",
-              "reading": "がわ"
+              "base": "桂川",
+              "reading": "かつらがわ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -16003,20 +14844,21 @@
           ],
           "modernRuby": [
             {
-              "base": "吉",
-              "reading": "よし"
+              "base": "吉田",
+              "reading": "よしだ"
             },
             {
-              "base": "田",
-              "reading": "だ"
+              "base": "黒谷",
+              "reading": "くろたに"
             },
             {
-              "base": "黒谷真如堂",
-              "reading": "くろだにしんにょどう"
+              "base": "真如堂",
+              "reading": "しんにょどう"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -16251,16 +15093,13 @@
               "reading": null
             },
             {
-              "base": "四",
-              "reading": "し"
-            },
-            {
-              "base": "条橋",
-              "reading": "じょうばし"
+              "base": "四条橋",
+              "reading": "しじょうばし"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -16307,28 +15146,21 @@
               "reading": null
             },
             {
-              "base": "雪",
-              "reading": "ゆき"
-            },
-            {
-              "base": "見",
-              "reading": "み"
+              "base": "雪見",
+              "reading": "ゆきみ"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "銀閣",
-              "reading": "ぎんかく"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
+              "base": "銀閣寺",
+              "reading": "ぎんかくじ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -16379,16 +15211,17 @@
               "reading": null
             },
             {
-              "base": "嵯峨御",
-              "reading": "さがお"
+              "base": "嵯峨",
+              "reading": "さが"
             },
             {
-              "base": "室",
-              "reading": "むろ"
+              "base": "御室",
+              "reading": "おむろ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -16431,12 +15264,8 @@
           ],
           "modernRuby": [
             {
-              "base": "紅",
-              "reading": "もみ"
-            },
-            {
-              "base": "葉",
-              "reading": "じ"
+              "base": "紅葉",
+              "reading": "もみじ"
             },
             {
               "base": "は",
@@ -16451,20 +15280,13 @@
               "reading": null
             },
             {
-              "base": "高",
-              "reading": "たか"
-            },
-            {
-              "base": "雄",
-              "reading": "お"
-            },
-            {
-              "base": "山",
-              "reading": "やま"
+              "base": "高雄山",
+              "reading": "たかおやま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -16615,40 +15437,29 @@
           ],
           "modernRuby": [
             {
-              "base": "疏",
-              "reading": "そ"
-            },
-            {
-              "base": "水",
-              "reading": "すい"
+              "base": "疏水",
+              "reading": "そすい"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "工",
-              "reading": "こう"
-            },
-            {
-              "base": "事",
-              "reading": "じ"
+              "base": "工事",
+              "reading": "こうじ"
             },
             {
               "base": "は",
               "reading": null
             },
             {
-              "base": "南禅",
-              "reading": "なんぜん"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
+              "base": "南禅寺",
+              "reading": "なんぜんじ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -16795,24 +15606,16 @@
           ],
           "modernRuby": [
             {
-              "base": "智",
-              "reading": "ち"
-            },
-            {
-              "base": "識",
-              "reading": "しき"
+              "base": "智識",
+              "reading": "ちしき"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "進",
-              "reading": "しん"
-            },
-            {
-              "base": "歩",
-              "reading": "ぽ"
+              "base": "進歩",
+              "reading": "しんぽ"
             },
             {
               "base": "も",
@@ -16823,24 +15626,13 @@
               "reading": "み"
             },
             {
-              "base": "ら",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "られたり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -16883,8 +15675,16 @@
           ],
           "modernRuby": [
             {
-              "base": "神社仏閣山水",
-              "reading": "じんじゃぶつかくさんすい"
+              "base": "神社",
+              "reading": "じんじゃ"
+            },
+            {
+              "base": "仏閣",
+              "reading": "ぶっかく"
+            },
+            {
+              "base": "山水",
+              "reading": "さんすい"
             },
             {
               "base": "の",
@@ -16892,7 +15692,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -16939,12 +15740,8 @@
               "reading": null
             },
             {
-              "base": "京",
-              "reading": "きやう"
-            },
-            {
-              "base": "都",
-              "reading": "と"
+              "base": "京都",
+              "reading": "きょうと"
             },
             {
               "base": "の",
@@ -16952,7 +15749,7 @@
             },
             {
               "base": "物産",
-              "reading": "ぶつさん"
+              "reading": "ぶっさん"
             },
             {
               "base": "は",
@@ -16960,7 +15757,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -17132,31 +15930,15 @@
           "modernRuby": [
             {
               "base": "扇",
-              "reading": "あふぎ"
+              "reading": "おうぎ"
             },
             {
-              "base": "お",
+              "base": "おしろい",
               "reading": null
             },
             {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ろ",
-              "reading": null
-            },
-            {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "京",
-              "reading": "きやう"
-            },
-            {
-              "base": "都",
-              "reading": "と"
+              "base": "京都",
+              "reading": "きょうと"
             },
             {
               "base": "紅",
@@ -17164,7 +15946,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -17211,20 +15994,12 @@
           ],
           "modernRuby": [
             {
-              "base": "ま",
+              "base": "また",
               "reading": null
             },
             {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "加茂",
-              "reading": "かも"
-            },
-            {
-              "base": "川",
-              "reading": "がわ"
+              "base": "加茂川",
+              "reading": "かもがわ"
             },
             {
               "base": "の",
@@ -17235,20 +16010,13 @@
               "reading": "さぎ"
             },
             {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ら",
-              "reading": null
-            },
-            {
-              "base": "ず",
+              "base": "しらず",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -17632,23 +16400,11 @@
           ],
           "modernRuby": [
             {
-              "base": "行",
-              "reading": "ぎょう"
+              "base": "行幸",
+              "reading": "ぎょうこう"
             },
             {
-              "base": "幸",
-              "reading": "こう"
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "り",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "ありし",
               "reading": null
             },
             {
@@ -17661,7 +16417,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -18300,44 +17057,21 @@
           ],
           "modernRuby": [
             {
-              "base": "茨",
-              "reading": "いばら"
+              "base": "茨木",
+              "reading": "いばらき"
             },
             {
-              "base": "木",
-              "reading": "き"
+              "base": "吹田",
+              "reading": "すいた"
             },
             {
-              "base": "吹",
-              "reading": "すい"
-            },
-            {
-              "base": "田",
-              "reading": "た"
-            },
-            {
-              "base": "う",
-              "reading": null
-            },
-            {
-              "base": "ち",
-              "reading": null
-            },
-            {
-              "base": "す",
-              "reading": null
-            },
-            {
-              "base": "ぎ",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "うちすぎて",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -18472,12 +17206,8 @@
           ],
           "modernRuby": [
             {
-              "base": "梅",
-              "reading": "うめ"
-            },
-            {
-              "base": "田",
-              "reading": "だ"
+              "base": "梅田",
+              "reading": "うめだ"
             },
             {
               "base": "は",
@@ -18488,32 +17218,13 @@
               "reading": "われ"
             },
             {
-              "base": "を",
-              "reading": null
-            },
-            {
-              "base": "む",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "をむかえたり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -18580,12 +17291,8 @@
           ],
           "modernRuby": [
             {
-              "base": "三",
-              "reading": "さん"
-            },
-            {
-              "base": "府",
-              "reading": "ぷ"
+              "base": "三府",
+              "reading": "さんぷ"
             },
             {
               "base": "の",
@@ -18604,16 +17311,13 @@
               "reading": "くらい"
             },
             {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "して",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -18644,28 +17348,25 @@
           ],
           "modernRuby": [
             {
-              "base": "商",
-              "reading": "しょう"
+              "base": "商業",
+              "reading": "しょうぎょう"
             },
             {
-              "base": "業繁華",
-              "reading": "ぎょうはんか"
+              "base": "繁華",
+              "reading": "はんか"
             },
             {
               "base": "の",
               "reading": null
             },
             {
-              "base": "大阪",
-              "reading": "おおさか"
-            },
-            {
-              "base": "市",
-              "reading": "し"
+              "base": "大阪市",
+              "reading": "おおさかし"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -18792,40 +17493,17 @@
               "reading": null
             },
             {
-              "base": "師",
-              "reading": "し"
+              "base": "師団",
+              "reading": "しだん"
             },
             {
-              "base": "団",
-              "reading": "だん"
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "はおかれたり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -18896,15 +17574,7 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
+              "base": "ここぞ",
               "reading": null
             },
             {
@@ -18916,12 +17586,8 @@
               "reading": null
             },
             {
-              "base": "難",
-              "reading": "なに"
-            },
-            {
-              "base": "波",
-              "reading": "は"
+              "base": "難波",
+              "reading": "なにわ"
             },
             {
               "base": "の",
@@ -18933,7 +17599,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -18984,24 +17651,12 @@
           ],
           "modernRuby": [
             {
-              "base": "こ",
+              "base": "ここぞ",
               "reading": null
             },
             {
-              "base": "こ",
-              "reading": null
-            },
-            {
-              "base": "ぞ",
-              "reading": null
-            },
-            {
-              "base": "高",
-              "reading": "たか"
-            },
-            {
-              "base": "津",
-              "reading": "つ"
+              "base": "高津",
+              "reading": "たかつ"
             },
             {
               "base": "の",
@@ -19012,20 +17667,13 @@
               "reading": "みや"
             },
             {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "と",
+              "base": "のあと",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -19064,12 +17712,8 @@
           ],
           "modernRuby": [
             {
-              "base": "安治",
-              "reading": "あじ"
-            },
-            {
-              "base": "川口",
-              "reading": "かわぐち"
+              "base": "安治川口",
+              "reading": "あじかわぐち"
             },
             {
               "base": "に",
@@ -19093,7 +17737,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -19148,36 +17793,17 @@
               "reading": null
             },
             {
-              "base": "日",
-              "reading": "にち"
+              "base": "日夜",
+              "reading": "にちや"
             },
             {
-              "base": "夜",
-              "reading": "や"
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "え",
-              "reading": null
-            },
-            {
-              "base": "ま",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "たえまなし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -19316,24 +17942,12 @@
           ],
           "modernRuby": [
             {
-              "base": "か",
+              "base": "かすむ",
               "reading": null
             },
             {
-              "base": "す",
-              "reading": null
-            },
-            {
-              "base": "む",
-              "reading": null
-            },
-            {
-              "base": "五",
-              "reading": "ご"
-            },
-            {
-              "base": "重",
-              "reading": "じゅう"
+              "base": "五重",
+              "reading": "ごじゅう"
             },
             {
               "base": "の",
@@ -19353,7 +17967,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -19388,8 +18003,12 @@
           ],
           "modernRuby": [
             {
-              "base": "仏法最初",
-              "reading": "ぶっぽうさいしょ"
+              "base": "仏法",
+              "reading": "ぶっぽう"
+            },
+            {
+              "base": "最初",
+              "reading": "さいしょ"
             },
             {
               "base": "の",
@@ -19413,7 +18032,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -19460,44 +18080,17 @@
           ],
           "modernRuby": [
             {
-              "base": "四",
-              "reading": "し"
+              "base": "四天王寺",
+              "reading": "してんのうじ"
             },
             {
-              "base": "天王",
-              "reading": "てんのう"
-            },
-            {
-              "base": "寺",
-              "reading": "じ"
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "れ",
-              "reading": null
-            },
-            {
-              "base": "か",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "よ",
+              "base": "はあれかとよ",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -19945,48 +18538,17 @@
           ],
           "modernRuby": [
             {
-              "base": "ゆ",
+              "base": "ゆあみにのぼる",
               "reading": null
             },
             {
-              "base": "あ",
-              "reading": null
-            },
-            {
-              "base": "み",
-              "reading": null
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "ぼ",
-              "reading": null
-            },
-            {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "有",
-              "reading": "あり"
-            },
-            {
-              "base": "馬",
-              "reading": "ま"
-            },
-            {
-              "base": "山",
-              "reading": "やま"
+              "base": "有馬山",
+              "reading": "ありまやま"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -20033,16 +18595,12 @@
           ],
           "modernRuby": [
             {
-              "base": "池",
-              "reading": "いけ"
+              "base": "池田",
+              "reading": "いけだ"
             },
             {
-              "base": "田伊",
-              "reading": "だい"
-            },
-            {
-              "base": "丹",
-              "reading": "たみ"
+              "base": "伊丹",
+              "reading": "いたみ"
             },
             {
               "base": "と",
@@ -20053,24 +18611,13 @@
               "reading": "な"
             },
             {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "き",
-              "reading": null
-            },
-            {
-              "base": "き",
-              "reading": null
-            },
-            {
-              "base": "し",
+              "base": "にききし",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -20129,40 +18676,17 @@
               "reading": null
             },
             {
-              "base": "産",
-              "reading": "さん"
+              "base": "産地",
+              "reading": "さんち"
             },
             {
-              "base": "地",
-              "reading": "ち"
-            },
-            {
-              "base": "も",
-              "reading": null
-            },
-            {
-              "base": "と",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "る",
-              "reading": null
-            },
-            {
-              "base": "な",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "もとおるなり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -20252,24 +18776,16 @@
           ],
           "modernRuby": [
             {
-              "base": "神",
-              "reading": "こう"
-            },
-            {
-              "base": "戸",
-              "reading": "べ"
+              "base": "神戸",
+              "reading": "こうべ"
             },
             {
               "base": "は",
               "reading": null
             },
             {
-              "base": "五",
-              "reading": "ご"
-            },
-            {
-              "base": "港",
-              "reading": "かう"
+              "base": "五港",
+              "reading": "ごこう"
             },
             {
               "base": "の",
@@ -20277,23 +18793,16 @@
             },
             {
               "base": "一",
-              "reading": null
+              "reading": "ひと"
             },
             {
-              "base": "つ",
-              "reading": null
-            },
-            {
-              "base": "に",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "つにて",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 2,
@@ -20438,27 +18947,11 @@
           ],
           "modernRuby": [
             {
-              "base": "瀬戸",
-              "reading": "せと"
+              "base": "瀬戸内",
+              "reading": "せとうち"
             },
             {
-              "base": "内",
-              "reading": "うち"
-            },
-            {
-              "base": "が",
-              "reading": null
-            },
-            {
-              "base": "よ",
-              "reading": null
-            },
-            {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "も",
+              "base": "がよいも",
               "reading": null
             },
             {
@@ -20466,24 +18959,13 @@
               "reading": "ま"
             },
             {
-              "base": "じ",
-              "reading": null
-            },
-            {
-              "base": "り",
-              "reading": null
-            },
-            {
-              "base": "た",
-              "reading": null
-            },
-            {
-              "base": "り",
+              "base": "じりたり",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
@@ -21102,19 +19584,7 @@
           ],
           "modernRuby": [
             {
-              "base": "い",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "ぶ",
-              "reading": null
-            },
-            {
-              "base": "み",
+              "base": "いしぶみ",
               "reading": null
             },
             {
@@ -21126,16 +19596,13 @@
               "reading": null
             },
             {
-              "base": "湊",
-              "reading": "みなと"
-            },
-            {
-              "base": "川",
-              "reading": "がわ"
+              "base": "湊川",
+              "reading": "みなとがわ"
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -21382,36 +19849,17 @@
           ],
           "modernRuby": [
             {
-              "base": "五",
-              "reading": "ご"
+              "base": "五十三次",
+              "reading": "ごじゅうさんつぎ"
             },
             {
-              "base": "十三次",
-              "reading": "じゅうさんつぎ"
-            },
-            {
-              "base": "は",
-              "reading": null
-            },
-            {
-              "base": "し",
-              "reading": null
-            },
-            {
-              "base": "り",
-              "reading": null
-            },
-            {
-              "base": "き",
-              "reading": null
-            },
-            {
-              "base": "て",
+              "base": "はしりきて",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 3,
@@ -21466,27 +19914,11 @@
           ],
           "modernRuby": [
             {
-              "base": "神",
-              "reading": "こう"
+              "base": "神戸",
+              "reading": "こうべ"
             },
             {
-              "base": "戸",
-              "reading": "べ"
-            },
-            {
-              "base": "の",
-              "reading": null
-            },
-            {
-              "base": "や",
-              "reading": null
-            },
-            {
-              "base": "ど",
-              "reading": null
-            },
-            {
-              "base": "に",
+              "base": "のやどに",
               "reading": null
             },
             {
@@ -21494,24 +19926,13 @@
               "reading": "み"
             },
             {
-              "base": "を",
-              "reading": null
-            },
-            {
-              "base": "お",
-              "reading": null
-            },
-            {
-              "base": "く",
-              "reading": null
-            },
-            {
-              "base": "も",
+              "base": "をおくも",
               "reading": null
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         },
         {
           "line": 4,
@@ -21570,12 +19991,8 @@
               "reading": null
             },
             {
-              "base": "汽",
-              "reading": "き"
-            },
-            {
-              "base": "車",
-              "reading": "しゃ"
+              "base": "汽車",
+              "reading": "きしゃ"
             },
             {
               "base": "の",
@@ -21587,7 +20004,8 @@
             }
           ],
           "status": "candidate-pending-image-review",
-          "variants": []
+          "variants": [],
+          "modernRubyReview": "editorial-word-group-candidate"
         }
       ]
     },
