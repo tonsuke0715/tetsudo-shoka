@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "copies": [
+    {
+      "id": "S001",
+      "call": "文庫03A 00168",
+      "provider": "早稲田大学図書館",
+      "url": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00168/index.html",
+      "note": "うぐいす色・黒インク。書誌検索結果確認、原画像取得失敗。",
+      "rights": "未確認"
+    },
+    {
+      "id": "S008",
+      "call": "文庫03A 00169",
+      "provider": "早稲田大学図書館",
+      "url": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00169/index.html",
+      "note": "うぐいす色・紫インク。書誌検索結果確認。原画像未取得。",
+      "rights": "未確認"
+    },
+    {
+      "id": "S009",
+      "call": "H-735-23-1",
+      "provider": "国立歴史民俗博物館",
+      "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_collection/H-735-23-1.html",
+      "note": "1900年実物、14.80×10.70cm。月日・版未確認。",
+      "rights": "資料ページにCC BY-SA 4.0表示。画像個別条件未確認"
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 2,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 3,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 4,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 5,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 6,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 7,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 8,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 9,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 10,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 11,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 12,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": "電車／馬車",
+      "status": "blocked"
+    },
+    {
+      "verse": 13,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 14,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 15,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 16,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 17,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 18,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 19,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 20,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 21,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 22,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 23,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 24,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 25,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 26,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 27,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 28,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 29,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": "左右",
+      "status": "blocked"
+    },
+    {
+      "verse": 30,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 31,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 32,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 33,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 34,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 35,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 36,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 37,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 38,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 39,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 40,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": "横／右",
+      "status": "blocked"
+    },
+    {
+      "verse": 41,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 42,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 43,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 44,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 45,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 46,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 47,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 48,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 49,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 50,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 51,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 52,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 53,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 54,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 55,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 56,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 57,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 58,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 59,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 60,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 61,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 62,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 63,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 64,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 65,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": null,
+      "status": "blocked"
+    },
+    {
+      "verse": 66,
+      "originalImageVerified": false,
+      "page": null,
+      "transcription": null,
+      "modernText": null,
+      "variantNote": "翻刻確認記録と台帳の不整合",
+      "status": "blocked"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "sources": [
     {
       "id": "S001",
@@ -10,8 +10,8 @@
       "provider": "早稲田大学図書館",
       "type": "刊行物",
       "url": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00168/index.html",
-      "teacherNote": "1872年の開業時の記録ではない。歌詞の原画像照合が必要。",
-      "verification": "台帳転記・原典再確認待ち",
+      "teacherNote": "文庫03A 00168。うぐいす色・黒インク。書誌検索結果確認、原画像取得失敗。 初版初刷未確定。",
+      "verification": "書誌検索結果確認・原画像未照合",
       "rights": "未確認",
       "status": "draft",
       "studentVisible": false,
@@ -106,6 +106,36 @@
       "status": "draft",
       "studentVisible": false,
       "segments": []
+    },
+    {
+      "id": "S008",
+      "title": "地理教育鉄道唱歌 第1集",
+      "date": "1900-05-10",
+      "creator": "大和田建樹",
+      "provider": "早稲田大学図書館",
+      "type": "刊行物",
+      "url": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko03a/bunko03a_00169/index.html",
+      "status": "draft",
+      "studentVisible": false,
+      "segments": [],
+      "teacherNote": "文庫03A 00169。うぐいす色・紫インク。書誌検索結果確認。原画像未取得。 初版初刷未確定。",
+      "verification": "書誌検索結果確認・原画像未照合",
+      "rights": "未確認"
+    },
+    {
+      "id": "S009",
+      "title": "地理教育鉄道唱歌 第1集",
+      "date": "1900",
+      "creator": "大和田建樹",
+      "provider": "国立歴史民俗博物館",
+      "type": "刊行物",
+      "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_collection/H-735-23-1.html",
+      "status": "draft",
+      "studentVisible": false,
+      "segments": [],
+      "teacherNote": "H-735-23-1。1900年実物、14.80×10.70cm。月日・版未確認。 初版初刷未確定。",
+      "verification": "書誌検索結果確認・原画像未照合",
+      "rights": "資料ページにCC BY-SA 4.0表示。画像個別条件未確認"
     }
   ]
 }
