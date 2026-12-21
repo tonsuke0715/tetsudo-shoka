@@ -61,6 +61,21 @@
         "source": "S010",
         "frame": 4,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "聲",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -88,6 +103,13 @@
         "source": "S010",
         "frame": 4,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -115,6 +137,28 @@
         "source": "S010",
         "frame": 5,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "臺",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "總",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -142,6 +186,21 @@
         "source": "S010",
         "frame": 5,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "氣",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -169,6 +228,27 @@
         "source": "S010",
         "frame": 5,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "濱",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 1,
+            "token": "あと",
+            "reason": "前回修正箇所。原画像で仮名の字形を再確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -196,6 +276,28 @@
         "source": "S010",
         "frame": 5,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "乘",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -232,7 +334,35 @@
           "status": "candidate",
           "note": "読みの候補。原画像の小字を高解像度で再確認する必要がある。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "當",
+            "offset": 1,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "曉",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 2,
+            "token": "大鴨脚樹",
+            "reason": "脚・樹の字形および熟字訓のルビを確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 8,
@@ -259,6 +389,21 @@
         "source": "S010",
         "frame": 6,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -286,6 +431,42 @@
         "source": "S010",
         "frame": 6,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "圓",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 1,
+            "token": "覺",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "佛",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "ゞ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -313,6 +494,28 @@
         "source": "S010",
         "frame": 6,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 11,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "壯",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -349,7 +552,22 @@
           "status": "candidate",
           "note": "読みの候補。原画像の小字を高解像度で再確認する必要がある。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "ゞ",
+            "offset": 7,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 12,
@@ -377,6 +595,27 @@
         "source": "S010",
         "frame": 7,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "國",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 1,
+            "token": "馬車",
+            "reason": "版間異同の候補。S010の表記を維持する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -404,6 +643,42 @@
         "source": "S010",
         "frame": 7,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 2,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 1,
+            "token": "ゞ",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "驛",
+            "offset": 7,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "鐵",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -431,6 +706,28 @@
         "source": "S010",
         "frame": 7,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "來",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "帶",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -458,6 +755,49 @@
         "source": "S010",
         "frame": 8,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 7,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "萬",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "數",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "ゞ",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -485,6 +825,21 @@
         "source": "S010",
         "frame": 8,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "驛",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -512,6 +867,21 @@
         "source": "S010",
         "frame": 8,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "ゞ",
+            "offset": 3,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -539,6 +909,21 @@
         "source": "S010",
         "frame": 8,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "歸",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -566,6 +951,28 @@
         "source": "S010",
         "frame": 9,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "ゞ",
+            "offset": 4,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "ゞ",
+            "offset": 4,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -593,6 +1000,13 @@
         "source": "S010",
         "frame": 9,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -620,6 +1034,42 @@
         "source": "S010",
         "frame": 9,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "會",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 4,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "靜",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "ゝ",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -647,6 +1097,48 @@
         "source": "S010",
         "frame": 9,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "拔",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "劍",
+            "offset": 8,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "燒",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 1,
+            "token": "莽",
+            "reason": "草冠以下の字形が不鮮明。別字への置換は保留する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -674,6 +1166,13 @@
         "source": "S010",
         "frame": 10,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -701,6 +1200,13 @@
         "source": "S010",
         "frame": 10,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -728,6 +1234,28 @@
         "source": "S010",
         "frame": 10,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "來",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "龍",
+            "offset": 7,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -755,6 +1283,13 @@
         "source": "S010",
         "frame": 10,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -782,6 +1317,21 @@
         "source": "S010",
         "frame": 11,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "濱",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -809,6 +1359,21 @@
         "source": "S010",
         "frame": 11,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "濱",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -837,6 +1402,21 @@
         "source": "S010",
         "frame": 11,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "碎",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -864,6 +1444,42 @@
         "source": "S010",
         "frame": 11,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "豐",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 1,
+            "token": "乘",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "豐",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "稻",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -891,6 +1507,21 @@
         "source": "S010",
         "frame": 12,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "殘",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -918,6 +1549,21 @@
         "source": "S010",
         "frame": 12,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "狹",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -945,6 +1591,21 @@
         "source": "S010",
         "frame": 12,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "萬",
+            "offset": 8,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -981,7 +1642,14 @@
           "status": "candidate",
           "note": "読みの候補。原画像の小字を高解像度で再確認する必要がある。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 35,
@@ -1008,6 +1676,42 @@
         "source": "S010",
         "frame": 13,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "瀧",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "ゝ",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "譽",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1044,7 +1748,42 @@
           "status": "candidate",
           "note": "読みの候補。原画像の小字を高解像度で再確認する必要がある。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "歸",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "關",
+            "offset": 7,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "膽",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 4,
+            "token": "膽吹",
+            "reason": "旧字体と地名のルビを確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 37,
@@ -1071,6 +1810,21 @@
         "source": "S010",
         "frame": 13,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "來",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1098,6 +1852,13 @@
         "source": "S010",
         "frame": 13,
         "scope": "提供画像4〜13コマの本文目視再確認。字形・ルビの厳密な照合は未完了。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1134,7 +1895,35 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "〳〵",
+            "offset": 2,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "樂",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 1,
+            "token": "〳〵",
+            "reason": "縦書き踊り字の形状を確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 40,
@@ -1184,7 +1973,29 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "觀",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 41,
@@ -1227,7 +2038,36 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 7,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "聲",
+            "offset": 8,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "將",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 42,
@@ -1254,6 +2094,13 @@
         "source": "S010",
         "frame": 14,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1304,7 +2151,22 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 44,
@@ -1331,6 +2193,21 @@
         "source": "S010",
         "frame": 15,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 7,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1374,7 +2251,29 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "隱",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "稻",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 46,
@@ -1401,6 +2300,41 @@
         "source": "S010",
         "frame": 15,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "條",
+            "offset": 5,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "〳〵",
+            "offset": 2,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "驛",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 3,
+            "token": "〳〵",
+            "reason": "前回修正箇所。縦書き踊り字の範囲と字形を確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1428,6 +2362,28 @@
         "source": "S010",
         "frame": 16,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "餘",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1455,6 +2411,13 @@
         "source": "S010",
         "frame": 16,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1482,6 +2445,21 @@
         "source": "S010",
         "frame": 16,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "眞",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1509,6 +2487,28 @@
         "source": "S010",
         "frame": 16,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "條",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "櫻",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1552,7 +2552,29 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "禪",
+            "offset": 7,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "拔",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 52,
@@ -1579,6 +2601,28 @@
         "source": "S010",
         "frame": 17,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "佛",
+            "offset": 2,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "禪",
+            "offset": 1,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1606,6 +2650,28 @@
         "source": "S010",
         "frame": 17,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "殘",
+            "offset": 4,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "殘",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1633,6 +2699,21 @@
         "source": "S010",
         "frame": 17,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 10,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1660,6 +2741,21 @@
         "source": "S010",
         "frame": 18,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "ゝ",
+            "offset": 2,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1687,6 +2783,13 @@
         "source": "S010",
         "frame": 18,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1714,6 +2817,28 @@
         "source": "S010",
         "frame": 18,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "豐",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "團",
+            "offset": 3,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1741,6 +2866,28 @@
         "source": "S010",
         "frame": 18,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 1,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1768,6 +2915,21 @@
         "source": "S010",
         "frame": 19,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "佛",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1795,6 +2957,28 @@
         "source": "S010",
         "frame": 19,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "ゝ",
+            "offset": 4,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "淺",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1838,7 +3022,22 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 3,
+            "token": "ゝ",
+            "offset": 8,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 62,
@@ -1865,6 +3064,41 @@
         "source": "S010",
         "frame": 19,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "〳〵",
+            "offset": 9,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "亞",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "亞",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [
+          {
+            "line": 2,
+            "token": "〳〵",
+            "reason": "縦書き踊り字の形状を確認する。"
+          }
+        ],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1908,7 +3142,29 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 10,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 4,
+            "token": "瀧",
+            "offset": 0,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     },
     {
       "verse": 64,
@@ -1935,6 +3191,21 @@
         "source": "S010",
         "frame": 20,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 4,
+            "token": "々",
+            "offset": 5,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -1963,6 +3234,13 @@
         "source": "S010",
         "frame": 20,
         "scope": "提供画像14〜20コマの本文目視再確認。異体字・踊り字の厳密な字形は未確定。"
+      },
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       }
     },
     {
@@ -2000,7 +3278,57 @@
           "status": "candidate",
           "note": "画像の小字と歴史的仮名遣いからの暫定候補。拡大画像による逐字確認が必要。"
         }
-      ]
+      ],
+      "precisionReview": {
+        "status": "inventory-complete-image-check-pending",
+        "flags": [
+          {
+            "line": 1,
+            "token": "乘",
+            "offset": 6,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 2,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          },
+          {
+            "line": 3,
+            "token": "氣",
+            "offset": 1,
+            "kind": "old-glyph",
+            "status": "pending-image-check"
+          }
+        ],
+        "priority": [],
+        "rubyStatus": "pending-full-line-image-check",
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+      }
     }
-  ]
+  ],
+  "precisionAudit": {
+    "date": "2026-12-21",
+    "scope": "全66番264句の現行翻刻文字列",
+    "method": "踊り字と指定旧字体の機械抽出、重点箇所の個別登録。指定旧字体一覧は網羅的ではない。",
+    "counts": {
+      "iteration": 35,
+      "oldGlyph": 71
+    },
+    "priorityVerses": [
+      5,
+      7,
+      12,
+      22,
+      36,
+      39,
+      46,
+      62
+    ],
+    "status": "inventory-complete-image-check-pending",
+    "releaseBlocked": true
+  }
 }
