@@ -541,12 +541,13 @@
     {
       "id": "T050",
       "verse": 50,
-      "title": "季節の観光はどう形成されたか",
+      "title": "京都の文化財と観光の形成",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kyoto-tourism-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。名所・時代切替、仮想条件比較、討論。"
     },
     {
       "id": "T051",
