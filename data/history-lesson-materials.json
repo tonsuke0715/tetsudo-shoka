@@ -695,12 +695,13 @@
     {
       "id": "T064",
       "verse": 64,
-      "title": "明治期の人物評価はなぜ形成されたか",
+      "title": "楠木正成と歴史的人物の評価",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kusunoki-memory-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。時代比較、史料の証明範囲、討論。碑文・教科書・原歌詞未照合。"
     },
     {
       "id": "T065",
