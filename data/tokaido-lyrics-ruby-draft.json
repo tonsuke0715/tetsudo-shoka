@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "status": "draft",
   "sourceCollation": "data/tokaido-original-collation.json",
-  "referenceProvenance": "User supplied inline ruby text; edition unspecified. Raw strings preserved, not parsed as verified ruby.",
+  "referenceProvenance": "User supplied inline ruby text from Japanese Wikipedia; specific revision not independently verified. Raw strings preserved.",
   "verses": [
     {
       "verse": 1,
@@ -748,7 +748,13 @@
               "firstEditionReadingReported": "國府津おるれば馬車ありて",
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "wikipediaVariant": {
+            "firstEditionReported": "國府津おるれば馬車ありて",
+            "wikipediaBody": "國府津おるれば電車あり",
+            "provenance": "User supplied Wikipedia note",
+            "status": "reported-not-independently-verified"
+          }
         },
         {
           "line": 2,
@@ -1896,7 +1902,13 @@
               "firstEditionReadingReported": "左は入海しづかにて",
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "wikipediaVariant": {
+            "firstEditionReported": "左は入海しづかにて",
+            "wikipediaBody": "右は入海しづかにて",
+            "provenance": "User supplied Wikipedia note",
+            "status": "reported-not-independently-verified"
+          }
         },
         {
           "line": 2,
@@ -1924,7 +1936,13 @@
               "firstEditionReadingReported": "右は遠州洋ちかく",
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "wikipediaVariant": {
+            "firstEditionReported": "右は遠州洋ちかく",
+            "wikipediaBody": "左は遠州洋ちかく",
+            "provenance": "User supplied Wikipedia note",
+            "status": "reported-not-independently-verified"
+          }
         },
         {
           "line": 4,
@@ -2631,7 +2649,13 @@
               "firstEditionReadingReported": "瀬田の長橋右に見て",
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "wikipediaVariant": {
+            "firstEditionReported": "瀬田の長橋右に見て",
+            "wikipediaBody": "瀬田の長橋横に見て",
+            "provenance": "User supplied Wikipedia note",
+            "status": "reported-not-independently-verified"
+          }
         },
         {
           "line": 2,
