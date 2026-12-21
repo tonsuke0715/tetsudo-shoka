@@ -706,12 +706,13 @@
     {
       "id": "T065",
       "verse": 65,
-      "title": "鉄道の恩恵は誰に及んだか",
+      "title": "鉄道の恩恵と負担から考える日本の近代化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "railway-benefits-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。既習教材横断、立場別比較、反証資料、討論。原歌詞・個別史料未照合。"
     },
     {
       "id": "T066",

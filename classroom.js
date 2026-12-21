@@ -119,6 +119,7 @@ if(entry.id==='T061'&&entry.preview==='ikeda-itami-industry-preview.html'){const
 if(entry.id==='T062'&&entry.preview==='kobe-port-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='神戸港の開港と国際貿易（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T063'&&entry.preview==='kobe-landscape-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='和田岬・布引の滝から考える地形と都市形成（成人模擬授業用）';panel.append(link);}
 if(entry.id==='T064'&&entry.preview==='kusunoki-memory-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='楠木正成と歴史的人物の評価（成人模擬授業用）';panel.append(link);}
+if(entry.id==='T065'&&entry.preview==='railway-benefits-preview.html'){const link=document.createElement('a');link.href=entry.preview;link.target='_blank';link.rel='noopener noreferrer';link.textContent='鉄道の恩恵と負担から考える日本の近代化（成人模擬授業用）';panel.append(link);}
 if(entry.note){const note=document.createElement('p');note.textContent=entry.note;panel.append(note);}
  const guide=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');summary.textContent='授業進行案（教師用・暫定）';guide.append(summary,body);panel.append(guide);body.textContent='読み込み中';
  fetch('data/history-lesson-plans.json').then(r=>{if(!r.ok)throw Error('指導案取得失敗');return r.json()}).then(d=>{
