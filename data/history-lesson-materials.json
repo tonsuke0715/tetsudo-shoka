@@ -574,12 +574,13 @@
     {
       "id": "T053",
       "verse": 53,
-      "title": "土産物と旅はどう関係したか",
+      "title": "京都の特産品と地域経済",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kyoto-products-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。歌詞翻刻、分業切替、流通モデル、討論。"
     },
     {
       "id": "T054",
