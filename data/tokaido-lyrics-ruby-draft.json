@@ -5137,8 +5137,8 @@
         },
         {
           "line": 2,
-          "originalDraft": "平家の話は背にして",
-          "modernDraft": "平家の話は背にして",
+          "originalDraft": "平家の話は昔にて",
+          "modernDraft": "平家の話は昔にて",
           "referenceInlineRuby": "平へい家けの話はなしは昔むかしにて",
           "originalRuby": [
             {
@@ -5158,11 +5158,11 @@
               "reading": null
             },
             {
-              "base": "背",
-              "reading": "せ"
+              "base": "昔",
+              "reading": "むかし"
             },
             {
-              "base": "にして",
+              "base": "にて",
               "reading": null
             }
           ],
@@ -5184,15 +5184,15 @@
               "reading": null
             },
             {
-              "base": "背",
-              "reading": "せ"
+              "base": "昔",
+              "reading": "むかし"
             },
             {
-              "base": "にして",
+              "base": "にて",
               "reading": null
             }
           ],
-          "status": "editorial-reading-candidate-pending-image-review",
+          "status": "targeted-body-recheck-ruby-candidate",
           "variants": [
             {
               "line": 2,
@@ -6307,12 +6307,16 @@
       "lines": [
         {
           "line": 1,
-          "originalDraft": "莽より拔けておのづから",
-          "modernDraft": "莽より抜けておのずから",
+          "originalDraft": "鞘より拔けておのづから",
+          "modernDraft": "鞘より抜けておのずから",
           "referenceInlineRuby": "鞘さやより拔ぬけておのづから",
           "originalRuby": [
             {
-              "base": "莽より",
+              "base": "鞘",
+              "reading": "さや"
+            },
+            {
+              "base": "より",
               "reading": null
             },
             {
@@ -6326,7 +6330,11 @@
           ],
           "modernRuby": [
             {
-              "base": "莽より",
+              "base": "鞘",
+              "reading": "さや"
+            },
+            {
+              "base": "より",
               "reading": null
             },
             {
@@ -6338,7 +6346,7 @@
               "reading": null
             }
           ],
-          "status": "editorial-reading-candidate-pending-image-review",
+          "status": "targeted-body-recheck-ruby-candidate",
           "variants": [],
           "editorialNote": "読みの補完案。原資料のルビを確認したものではない。 冒頭の莽は字形・読み未確定のためルビなし。"
         },
@@ -6955,8 +6963,8 @@
       "lines": [
         {
           "line": 1,
-          "originalDraft": "いつしか又も暗くなる",
-          "modernDraft": "いつしか又も暗くなる",
+          "originalDraft": "いつしか又も暗となる",
+          "modernDraft": "いつしか又も暗となる",
           "referenceInlineRuby": "いつしか又またも暗やみとなる",
           "originalRuby": [
             {
@@ -6973,10 +6981,10 @@
             },
             {
               "base": "暗",
-              "reading": "くら"
+              "reading": "やみ"
             },
             {
-              "base": "くなる",
+              "base": "となる",
               "reading": null
             }
           ],
@@ -6995,14 +7003,14 @@
             },
             {
               "base": "暗",
-              "reading": "くら"
+              "reading": "やみ"
             },
             {
-              "base": "くなる",
+              "base": "となる",
               "reading": null
             }
           ],
-          "status": "editorial-reading-candidate-pending-image-review",
+          "status": "targeted-body-recheck-ruby-candidate",
           "variants": [],
           "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
@@ -10597,8 +10605,8 @@
         },
         {
           "line": 4,
-          "originalDraft": "孝子の名譽とゝもに",
-          "modernDraft": "孝子の名誉とともに",
+          "originalDraft": "孝子の名譽ともろともに",
+          "modernDraft": "孝子の名誉ともろともに",
           "referenceInlineRuby": "孝かう子しの名めい譽よともろともに",
           "originalRuby": [
             {
@@ -10614,7 +10622,7 @@
               "reading": "めいよ"
             },
             {
-              "base": "とゝもに",
+              "base": "ともろともに",
               "reading": null
             }
           ],
@@ -10632,11 +10640,11 @@
               "reading": "めいよ"
             },
             {
-              "base": "とともに",
+              "base": "ともろともに",
               "reading": null
             }
           ],
-          "status": "editorial-reading-candidate-pending-image-review",
+          "status": "targeted-body-recheck-ruby-candidate",
           "variants": [],
           "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         }
@@ -20339,5 +20347,70 @@
       ]
     }
   ],
-  "rubyPolicy": "Candidate only. Automatic alignment requires unique exact subsequence; ambiguous or mismatched lines retain plain text. Modern readings are mechanical candidates, not approved for pupils. Four variant lines use manually supplied candidate readings. Missing arrays supplemented with editorial candidates; some uncertain glyphs intentionally unannotated. No scholarly approval."
+  "rubyPolicy": "Candidate only. Automatic alignment requires unique exact subsequence; ambiguous or mismatched lines retain plain text. Modern readings are mechanical candidates, not approved for pupils. Four variant lines use manually supplied candidate readings. Missing arrays supplemented with editorial candidates; some uncertain glyphs intentionally unannotated. No scholarly approval.",
+  "targetedBodyRecheck": {
+    "date": "2026-12-21",
+    "changes": [
+      {
+        "verse": 18,
+        "line": 2,
+        "before": "平家の話は背にして",
+        "after": "平家の話は昔にて",
+        "source": "S010",
+        "printedPage": 9,
+        "screenshot": "21.09.34"
+      },
+      {
+        "verse": 22,
+        "line": 1,
+        "before": "莽より拔けておのづから",
+        "after": "鞘より拔けておのづから",
+        "source": "S010",
+        "printedPage": 11,
+        "screenshot": "21.09.39"
+      },
+      {
+        "verse": 24,
+        "line": 1,
+        "before": "いつしか又も暗くなる",
+        "after": "いつしか又も暗となる",
+        "source": "S010",
+        "printedPage": 12,
+        "screenshot": "21.09.46"
+      },
+      {
+        "verse": 35,
+        "line": 4,
+        "before": "孝子の名譽とゝもに",
+        "after": "孝子の名譽ともろともに",
+        "source": "S010",
+        "printedPage": 18,
+        "screenshot": "21.10.03"
+      }
+    ],
+    "retained": [
+      {
+        "verse": 12,
+        "line": 2,
+        "reading": "こほからず",
+        "printedPage": 6,
+        "status": "glyph-uncertain-retain-pending",
+        "note": "と/こ の判別は再確認を要する"
+      },
+      {
+        "verse": 43,
+        "line": 4,
+        "reading": "松にや",
+        "printedPage": 22,
+        "status": "visual-confirmed"
+      },
+      {
+        "verse": 62,
+        "line": 3,
+        "reading": "亞米利加露西亞支那印度",
+        "printedPage": 31,
+        "status": "visual-confirmed"
+      }
+    ]
+  }
 }

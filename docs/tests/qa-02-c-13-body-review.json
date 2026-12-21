@@ -1,0 +1,226 @@
+{
+  "changes": [
+    {
+      "verse": 18,
+      "line": 2,
+      "before": "平家の話は背にして",
+      "after": "平家の話は昔にて",
+      "source": "S010",
+      "printedPage": 9,
+      "screenshot": "21.09.34",
+      "previousOriginalRuby": [
+        {
+          "base": "平家",
+          "reading": "へいけ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "話",
+          "reading": "はなし"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "背",
+          "reading": "せ"
+        },
+        {
+          "base": "にして",
+          "reading": null
+        }
+      ],
+      "previousModernRuby": [
+        {
+          "base": "平家",
+          "reading": "へいけ"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "話",
+          "reading": "はなし"
+        },
+        {
+          "base": "は",
+          "reading": null
+        },
+        {
+          "base": "背",
+          "reading": "せ"
+        },
+        {
+          "base": "にして",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "line": 1,
+      "before": "莽より拔けておのづから",
+      "after": "鞘より拔けておのづから",
+      "source": "S010",
+      "printedPage": 11,
+      "screenshot": "21.09.39",
+      "previousOriginalRuby": [
+        {
+          "base": "莽より",
+          "reading": null
+        },
+        {
+          "base": "拔",
+          "reading": "ぬ"
+        },
+        {
+          "base": "けておのづから",
+          "reading": null
+        }
+      ],
+      "previousModernRuby": [
+        {
+          "base": "莽より",
+          "reading": null
+        },
+        {
+          "base": "抜",
+          "reading": "ぬ"
+        },
+        {
+          "base": "けておのずから",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "line": 1,
+      "before": "いつしか又も暗くなる",
+      "after": "いつしか又も暗となる",
+      "source": "S010",
+      "printedPage": 12,
+      "screenshot": "21.09.46",
+      "previousOriginalRuby": [
+        {
+          "base": "いつしか",
+          "reading": null
+        },
+        {
+          "base": "又",
+          "reading": "また"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "暗",
+          "reading": "くら"
+        },
+        {
+          "base": "くなる",
+          "reading": null
+        }
+      ],
+      "previousModernRuby": [
+        {
+          "base": "いつしか",
+          "reading": null
+        },
+        {
+          "base": "又",
+          "reading": "また"
+        },
+        {
+          "base": "も",
+          "reading": null
+        },
+        {
+          "base": "暗",
+          "reading": "くら"
+        },
+        {
+          "base": "くなる",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "line": 4,
+      "before": "孝子の名譽とゝもに",
+      "after": "孝子の名譽ともろともに",
+      "source": "S010",
+      "printedPage": 18,
+      "screenshot": "21.10.03",
+      "previousOriginalRuby": [
+        {
+          "base": "孝子",
+          "reading": "かうし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "名譽",
+          "reading": "めいよ"
+        },
+        {
+          "base": "とゝもに",
+          "reading": null
+        }
+      ],
+      "previousModernRuby": [
+        {
+          "base": "孝子",
+          "reading": "こうし"
+        },
+        {
+          "base": "の",
+          "reading": null
+        },
+        {
+          "base": "名誉",
+          "reading": "めいよ"
+        },
+        {
+          "base": "とともに",
+          "reading": null
+        }
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "verse": 12,
+      "line": 2,
+      "reading": "こほからず",
+      "printedPage": 6,
+      "status": "glyph-uncertain-retain-pending",
+      "note": "と/こ の判別は再確認を要する"
+    },
+    {
+      "verse": 43,
+      "line": 4,
+      "reading": "松にや",
+      "printedPage": 22,
+      "status": "visual-confirmed"
+    },
+    {
+      "verse": 62,
+      "line": 3,
+      "reading": "亞米利加露西亞支那印度",
+      "printedPage": 31,
+      "status": "visual-confirmed"
+    }
+  ],
+  "status": "targeted-review-not-full-collation",
+  "note": "S011の既存翻刻と異同履歴は未更新。全ルビ未確定。"
+}

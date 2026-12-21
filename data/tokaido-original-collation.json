@@ -1272,13 +1272,13 @@
       "page": 9,
       "transcription": [
         "鳥の羽音におどろきし",
-        "平家の話は背にして",
+        "平家の話は昔にて",
         "今は汽車ゆく富士川を",
         "下るは身延の歸り舟"
       ],
       "modernText": [
         "鳥の羽音におどろきし",
-        "平家の話は背にして",
+        "平家の話は昔にて",
         "今は汽車ゆく富士川を",
         "下るは身延の帰り舟"
       ],
@@ -1350,7 +1350,15 @@
           "firstEditionReadingReported": null,
           "status": "reference-only-pending-image-collation"
         }
-      ]
+      ],
+      "targetedBodyRecheck": {
+        "line": 2,
+        "source": "S010",
+        "printedPage": 9,
+        "status": "visual-reading-candidate",
+        "date": "2026-12-21",
+        "note": "対象句のみ。既存の異同記録は履歴として保持し、18番の背にしては誤翻刻と判定。"
+      }
     },
     {
       "verse": 19,
@@ -1563,13 +1571,13 @@
       "originalImageVerified": false,
       "page": 11,
       "transcription": [
-        "莽より拔けておのづから",
+        "鞘より拔けておのづから",
         "草なぎはらひし御劍の",
         "御威は千代に燃ゆる火の",
         "燒津の原はこゝなれや"
       ],
       "modernText": [
-        "莽より抜けておのずから",
+        "鞘より抜けておのずから",
         "草なぎはらいし御剣の",
         "御威は千代に燃ゆる火の",
         "焼津の原はここなれや"
@@ -1653,6 +1661,14 @@
         ],
         "observedDifferences": [],
         "note": "冒頭は鞘に見える。字形再確認。 全字形・全ルビの精密確定は未完了。"
+      },
+      "targetedBodyRecheck": {
+        "line": 1,
+        "source": "S010",
+        "printedPage": 11,
+        "status": "visual-reading-candidate",
+        "date": "2026-12-21",
+        "note": "対象句のみ。既存の異同記録は履歴として保持し、18番の背にしては誤翻刻と判定。"
       }
     },
     {
@@ -1714,13 +1730,13 @@
       "originalImageVerified": false,
       "page": 12,
       "transcription": [
-        "いつしか又も暗くなる",
+        "いつしか又も暗となる",
         "世界は夜かトンネルか",
         "小夜の中山夜泣石",
         "問へども知らぬよその空"
       ],
       "modernText": [
-        "いつしか又も暗くなる",
+        "いつしか又も暗となる",
         "世界は夜かトンネルか",
         "小夜の中山夜泣石",
         "問えども知らぬよその空"
@@ -1761,6 +1777,14 @@
         ],
         "observedDifferences": [],
         "note": "夜泣石の泣の字形を再確認。 全字形・全ルビの精密確定は未完了。"
+      },
+      "targetedBodyRecheck": {
+        "line": 1,
+        "source": "S010",
+        "printedPage": 12,
+        "status": "visual-reading-candidate",
+        "date": "2026-12-21",
+        "note": "対象句のみ。既存の異同記録は履歴として保持し、18番の背にしては誤翻刻と判定。"
       }
     },
     {
@@ -2458,13 +2482,13 @@
         "父やしなひし養老の",
         "瀧は今なほ大垣を",
         "三里へだてゝ流れたり",
-        "孝子の名譽とゝもに"
+        "孝子の名譽ともろともに"
       ],
       "modernText": [
         "父やしないし養老の",
         "滝は今なお大垣を",
         "三里へだてて流れたり",
-        "孝子の名誉とともに"
+        "孝子の名誉ともろともに"
       ],
       "variantNote": null,
       "status": "pending",
@@ -2531,6 +2555,14 @@
         ],
         "observedDifferences": [],
         "note": "第4句の踊り字有無を再確認。 全字形・全ルビの精密確定は未完了。"
+      },
+      "targetedBodyRecheck": {
+        "line": 4,
+        "source": "S010",
+        "printedPage": 18,
+        "status": "visual-reading-candidate",
+        "date": "2026-12-21",
+        "note": "対象句のみ。既存の異同記録は履歴として保持し、18番の背にしては誤翻刻と判定。"
       }
     },
     {
@@ -4885,5 +4917,70 @@
     "registeredCandidateLines": 8,
     "fullTextIngested": false,
     "note": "第12番は提供本文に『て』なし。第62番は国名列挙でS011の既存記録と異なる。第66番の〔ママ〕を含むルビは要確認。初版についてのユーザー明示4句を別記。原画像確認済みフラグは変更しない。"
+  },
+  "targetedBodyRecheck": {
+    "date": "2026-12-21",
+    "changes": [
+      {
+        "verse": 18,
+        "line": 2,
+        "before": "平家の話は背にして",
+        "after": "平家の話は昔にて",
+        "source": "S010",
+        "printedPage": 9,
+        "screenshot": "21.09.34"
+      },
+      {
+        "verse": 22,
+        "line": 1,
+        "before": "莽より拔けておのづから",
+        "after": "鞘より拔けておのづから",
+        "source": "S010",
+        "printedPage": 11,
+        "screenshot": "21.09.39"
+      },
+      {
+        "verse": 24,
+        "line": 1,
+        "before": "いつしか又も暗くなる",
+        "after": "いつしか又も暗となる",
+        "source": "S010",
+        "printedPage": 12,
+        "screenshot": "21.09.46"
+      },
+      {
+        "verse": 35,
+        "line": 4,
+        "before": "孝子の名譽とゝもに",
+        "after": "孝子の名譽ともろともに",
+        "source": "S010",
+        "printedPage": 18,
+        "screenshot": "21.10.03"
+      }
+    ],
+    "retained": [
+      {
+        "verse": 12,
+        "line": 2,
+        "reading": "こほからず",
+        "printedPage": 6,
+        "status": "glyph-uncertain-retain-pending",
+        "note": "と/こ の判別は再確認を要する"
+      },
+      {
+        "verse": 43,
+        "line": 4,
+        "reading": "松にや",
+        "printedPage": 22,
+        "status": "visual-confirmed"
+      },
+      {
+        "verse": 62,
+        "line": 3,
+        "reading": "亞米利加露西亞支那印度",
+        "printedPage": 31,
+        "status": "visual-confirmed"
+      }
+    ]
   }
 }
