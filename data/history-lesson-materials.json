@@ -530,12 +530,13 @@
     {
       "id": "T049",
       "verse": 49,
-      "title": "寺社は都市でどんな役割を持つか",
+      "title": "京都の寺社と地域社会の形成",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kyoto-temples-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。七名所比較、討論、追加検討。"
     },
     {
       "id": "T050",
