@@ -40,150 +40,243 @@
       "verse": 1,
       "originalImageVerified": false,
       "page": 1,
-      "transcription": null,
+      "transcription": [
+        "汽笛一聲新橋を",
+        "はや我汽車は離れたり",
+        "愛宕の山に入りのこる",
+        "月を旅路の友として"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 4,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 2,
       "originalImageVerified": false,
       "page": 1,
-      "transcription": null,
+      "transcription": [
+        "右は高輪泉岳寺",
+        "四十七士の墓どころ",
+        "雪は消えても消えのこる",
+        "名は千載の後までも"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 4,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 3,
       "originalImageVerified": false,
       "page": 2,
-      "transcription": null,
+      "transcription": [
+        "窓より近く品川の",
+        "臺場も見えて波白く",
+        "海のあなたにうすがすむ",
+        "山は上總か房州か"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 4,
       "originalImageVerified": false,
       "page": 2,
-      "transcription": null,
+      "transcription": [
+        "梅に名をえし大森を",
+        "すぐれば早も川崎の",
+        "大師河原は程ちかし",
+        "急げや電氣の道すぐに"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 5,
       "originalImageVerified": false,
       "page": 3,
-      "transcription": null,
+      "transcription": [
+        "鶴見神奈川あそこにして",
+        "ゆけば横濱ステーション",
+        "湊を見れば百舟の",
+        "煙は空をこがすまで"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 6,
       "originalImageVerified": false,
       "page": 3,
-      "transcription": null,
+      "transcription": [
+        "横須賀ゆきは乘替と",
+        "呼ばれておるゝ大船の",
+        "つぎは鎌倉鶴が岡",
+        "源氏の古跡や尋ね見ん"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 5,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 7,
       "originalImageVerified": false,
       "page": 4,
-      "transcription": null,
+      "transcription": [
+        "八幡宮の石段に",
+        "立てる一木の大鴨脚樹",
+        "別當公曉のかくれしと",
+        "歴史にあるは此蔭よ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 8,
       "originalImageVerified": false,
       "page": 4,
-      "transcription": null,
+      "transcription": [
+        "こゝに開きし頼朝が",
+        "幕府のあとは何かたぞ",
+        "松風さむく日は暮れて",
+        "こたへぬ石碑は苔あをし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 9,
       "originalImageVerified": false,
       "page": 5,
-      "transcription": null,
+      "transcription": [
+        "北は圓覺建長寺",
+        "南は大佛星月夜",
+        "片瀬腰越江の島も",
+        "たゞ半日の道ぞかし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 10,
       "originalImageVerified": false,
       "page": 5,
-      "transcription": null,
+      "transcription": [
+        "汽車より逗子をながめつゝ",
+        "はや横須賀に着きにけり",
+        "見よやドックに集まりし",
+        "わが軍艦の壯大を"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 6,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 11,
       "originalImageVerified": false,
       "page": 6,
-      "transcription": null,
+      "transcription": [
+        "支線をあとに立ちかへり",
+        "わたる相模の馬入川",
+        "海水浴に名を得たる",
+        "大磯みえて波すゞし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 12,
       "originalImageVerified": false,
       "page": 6,
-      "transcription": null,
+      "transcription": [
+        "國府津おるれば馬車ありて",
+        "酒匂小田原こほからず",
+        "箱根八里の山道も",
+        "あれ見よ雲の間より"
+      ],
       "modernText": null,
       "variantNote": "本所蔵本は馬車。版間比較未完了。",
       "status": "pending",
@@ -191,221 +284,357 @@
       "imageSourceId": "S010",
       "imageAvailable": true,
       "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
-      "verifiedExcerpt": "國府津おるれば馬車ありて"
+      "verifiedExcerpt": "國府津おるれば馬車ありて",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 13,
       "originalImageVerified": false,
       "page": 7,
-      "transcription": null,
+      "transcription": [
+        "いでゝはくゞるトンネルの",
+        "前後は山北小山驛",
+        "今もわすれぬ鐵橋の",
+        "下ゆく水のおもしろさ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 14,
       "originalImageVerified": false,
       "page": 7,
-      "transcription": null,
+      "transcription": [
+        "はるかにみえし富士の嶺は",
+        "はや我そばに來りたり",
+        "雪の冠雲の帶",
+        "いつもけだかき姿にて"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 7,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 15,
       "originalImageVerified": false,
       "page": 8,
-      "transcription": null,
+      "transcription": [
+        "こゝぞ御殿場夏ならば",
+        "われも登山をこゝろみん",
+        "高さは一萬數千尺",
+        "十三州もたゞ一目"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 16,
       "originalImageVerified": false,
       "page": 8,
-      "transcription": null,
+      "transcription": [
+        "三嶋は近年ひらけたる",
+        "豆相線路のわかれみち",
+        "驛には此地の名をえたる",
+        "官幣大社の宮居あり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 17,
       "originalImageVerified": false,
       "page": 9,
-      "transcription": null,
+      "transcription": [
+        "沼津の海に聞えたる",
+        "里は牛伏我入道",
+        "春は花さく桃のころ",
+        "夏はすゞしき海のそば"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 18,
       "originalImageVerified": false,
       "page": 9,
-      "transcription": null,
+      "transcription": [
+        "鳥の羽音におどろきし",
+        "平家の話は背にして",
+        "今は汽車ゆく富士川を",
+        "下るは身延の歸り舟"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 8,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 19,
       "originalImageVerified": false,
       "page": 10,
-      "transcription": null,
+      "transcription": [
+        "世に名も高き興津鯛",
+        "鐘の音ひゞく清見寺",
+        "清水につゞく江尻より",
+        "ゆけば程なき久能山"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 20,
       "originalImageVerified": false,
       "page": 10,
-      "transcription": null,
+      "transcription": [
+        "三保の松原田子の浦",
+        "さかさにうつる富士の嶺を",
+        "波にながむる舟人は",
+        "夏も冬とや思ふらん"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 21,
       "originalImageVerified": false,
       "page": 11,
-      "transcription": null,
+      "transcription": [
+        "駿州一の大都會",
+        "靜岡いでゝ阿部川を",
+        "わたればこゝぞ宇津の谷の",
+        "山きりぬきし洞の道"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 22,
       "originalImageVerified": false,
       "page": 11,
-      "transcription": null,
+      "transcription": [
+        "莽より拔けておのづから",
+        "草なぎはらひし御劍の",
+        "御威は千代に燃ゆる火の",
+        "燒津の原はこゝなれや"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 9,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 23,
       "originalImageVerified": false,
       "page": 12,
-      "transcription": null,
+      "transcription": [
+        "春さく花の藤枝も",
+        "すぎて島田の大井川",
+        "むかしは人を肩にのせ",
+        "わたりし話も夢のあと"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 24,
       "originalImageVerified": false,
       "page": 12,
-      "transcription": null,
+      "transcription": [
+        "いつしか又も暗くなる",
+        "世界は夜かトンネルか",
+        "小夜の中山夜泣石",
+        "問へども知らぬよその空"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 25,
       "originalImageVerified": false,
       "page": 13,
-      "transcription": null,
+      "transcription": [
+        "掛川袋井中泉",
+        "いつしかあとに早なりて",
+        "さかまき來る天龍の",
+        "川瀬の波に雪ぞちる"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 26,
       "originalImageVerified": false,
       "page": 13,
-      "transcription": null,
+      "transcription": [
+        "この水上にありと聞く",
+        "諏訪の湖水の冬げしき",
+        "雪と氷の懸橋を",
+        "わたるは神か里人か"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 10,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 27,
       "originalImageVerified": false,
       "page": 14,
-      "transcription": null,
+      "transcription": [
+        "琴ひく風の濱松も",
+        "菜種に蝶の舞坂も",
+        "うしろに走る愉快さを",
+        "うたふか磯の波のこゑ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 28,
       "originalImageVerified": false,
       "page": 14,
-      "transcription": null,
+      "transcription": [
+        "煙を水に横たへて",
+        "わたる濱名の橋の上",
+        "たもと涼しく吹く風に",
+        "夏ものこらずなりにけり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 29,
       "originalImageVerified": false,
       "page": 15,
-      "transcription": null,
+      "transcription": [
+        "左は入海しづかにて",
+        "空には富士の雪しろし",
+        "右は遠州洋ちかく",
+        "山なす波ぞ碎けちる"
+      ],
       "modernText": null,
       "variantNote": "本所蔵本は左＝入海、右＝遠州洋。地理・版間比較未完了。",
       "status": "pending",
@@ -413,468 +642,756 @@
       "imageSourceId": "S010",
       "imageAvailable": true,
       "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
-      "verifiedExcerpt": "左は入海しづかにて／右は遠州洋ちかく"
+      "verifiedExcerpt": "左は入海しづかにて／右は遠州洋ちかく",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 30,
       "originalImageVerified": false,
       "page": 15,
-      "transcription": null,
+      "transcription": [
+        "豐橋おりて乘る汽車は",
+        "これぞ豐川稻荷道",
+        "東海道にてすぐれたる",
+        "海のながめは蒲郡"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 11,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 31,
       "originalImageVerified": false,
       "page": 16,
-      "transcription": null,
+      "transcription": [
+        "見よや徳川家康の",
+        "おこりし土地の岡崎を",
+        "矢矧の橋に殘れるは",
+        "藤吉郎のものがたり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 32,
       "originalImageVerified": false,
       "page": 16,
-      "transcription": null,
+      "transcription": [
+        "鳴海しぼりの産地なる",
+        "鳴海に近き大高を",
+        "下りておよそ一里半",
+        "ゆけば昔の桶狹間"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 33,
       "originalImageVerified": false,
       "page": 17,
-      "transcription": null,
+      "transcription": [
+        "めぐみ熱田の御やしろは",
+        "三種の神器の一つなる",
+        "その草薙の神つるぎ",
+        "あふげや同胞四千萬"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 34,
       "originalImageVerified": false,
       "page": 17,
-      "transcription": null,
+      "transcription": [
+        "名だかき金の鯱は",
+        "名古屋の城の光なり",
+        "地震のはなしまだ消えぬ",
+        "岐阜の鵜飼も見てゆかん"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 12,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 35,
       "originalImageVerified": false,
       "page": 18,
-      "transcription": null,
+      "transcription": [
+        "父やしなひし養老の",
+        "瀧は今なほ大垣を",
+        "三里へだてゝ流れたり",
+        "孝子の名譽とゝもに"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 36,
       "originalImageVerified": false,
       "page": 18,
-      "transcription": null,
+      "transcription": [
+        "天下の旗は徳川に",
+        "歸せしいくさの關が原",
+        "草むす屍いまもなほ",
+        "吹くか膽吹の山おろし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 37,
       "originalImageVerified": false,
       "page": 19,
-      "transcription": null,
+      "transcription": [
+        "山はうしろに立ち去りて",
+        "前に來るは琵琶の海",
+        "ほとりに沿ひし米原は",
+        "北陸道の分岐線"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 38,
       "originalImageVerified": false,
       "page": 19,
-      "transcription": null,
+      "transcription": [
+        "彦根に立てる井伊の城",
+        "草津にひさぐ姥が餅",
+        "かはる名所も名物も",
+        "旅の徒然のうさはらし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 13,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 39,
       "originalImageVerified": false,
       "page": 20,
-      "transcription": null,
+      "transcription": [
+        "いよ〳〵近く馴れくるは",
+        "近江の海の波のいろ",
+        "その八景も居ながらに",
+        "見てゆく旅の樂しさよ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 40,
       "originalImageVerified": false,
       "page": 20,
-      "transcription": null,
+      "transcription": [
+        "瀬田の長橋右に見て",
+        "ゆけば石山觀世音",
+        "紫式部が筆のあと",
+        "のこすはこゝよ月の夜に"
+      ],
       "modernText": null,
       "variantNote": "横／右",
       "status": "pending",
       "imageFrame": 14,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 41,
       "originalImageVerified": false,
       "page": 21,
-      "transcription": null,
+      "transcription": [
+        "粟津の松にことゝへば",
+        "答へがほなる風の聲",
+        "朝日將軍義仲の",
+        "ほろびし深田は何かたぞ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 42,
       "originalImageVerified": false,
       "page": 21,
-      "transcription": null,
+      "transcription": [
+        "比良の高嶺は雪ならで",
+        "花なす雲にかくれたり",
+        "矢走にいそぐ舟の帆も",
+        "みえてにぎはふ波の上"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 14,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 43,
       "originalImageVerified": false,
       "page": 22,
-      "transcription": null,
+      "transcription": [
+        "堅田におつる雁がねの",
+        "たえまに響く三井の鐘",
+        "夕ぐれさむき唐崎の",
+        "松にや雨のかゝるらん"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 44,
       "originalImageVerified": false,
       "page": 22,
-      "transcription": null,
+      "transcription": [
+        "むかしながらの山ざくら",
+        "にほふところや志賀の里",
+        "都のあとは知らねども",
+        "逢坂山はそのまゝに"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 45,
       "originalImageVerified": false,
       "page": 23,
-      "transcription": null,
+      "transcription": [
+        "大石良雄が山科の",
+        "その隱家はあともなし",
+        "赤き鳥居の神さびて",
+        "立つは伏見の稻荷山"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 46,
       "originalImageVerified": false,
       "page": 23,
-      "transcription": null,
+      "transcription": [
+        "東寺の塔を左にて",
+        "とまれば七條ステーション",
+        "京都々々と呼びたつる",
+        "驛夫のこゑも勇ましや"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 15,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 47,
       "originalImageVerified": false,
       "page": 24,
-      "transcription": null,
+      "transcription": [
+        "こゝは桓武のみかどより",
+        "千有餘年の都の地",
+        "今も雲井の空たかく",
+        "あふぐ清凉紫宸殿"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 48,
       "originalImageVerified": false,
       "page": 24,
-      "transcription": null,
+      "transcription": [
+        "東に立てる東山",
+        "西に聳ゆる嵐山",
+        "かれとこれとの麓ゆく",
+        "水は加茂川桂川"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 49,
       "originalImageVerified": false,
       "page": 25,
-      "transcription": null,
+      "transcription": [
+        "祇園清水智恩院",
+        "吉田黒谷眞如堂",
+        "ながれも清き水上に",
+        "君がよまもる加茂の宮"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 50,
       "originalImageVerified": false,
       "page": 25,
-      "transcription": null,
+      "transcription": [
+        "夏は納凉の四條橋",
+        "冬は雪見の銀閣寺",
+        "櫻は春の嵯峨御室",
+        "紅葉は秋の高雄山"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 16,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 51,
       "originalImageVerified": false,
       "page": 26,
-      "transcription": null,
+      "transcription": [
+        "琵琶湖を引きて通したる",
+        "疏水の工事は南禪寺",
+        "岩切り拔きて舟をやる",
+        "智識の進歩も見られたり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 52,
       "originalImageVerified": false,
       "page": 26,
-      "transcription": null,
+      "transcription": [
+        "神社佛閣山水の",
+        "外に京都の物産は",
+        "西陣織の綾錦",
+        "友禪染の花もみぢ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 53,
       "originalImageVerified": false,
       "page": 27,
-      "transcription": null,
+      "transcription": [
+        "扇おしろい京都紅",
+        "また加茂川の鷺しらず",
+        "みやげを提げていざ立たん",
+        "あとに名殘は殘れども"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 54,
       "originalImageVerified": false,
       "page": 27,
-      "transcription": null,
+      "transcription": [
+        "山崎おりて淀川を",
+        "わたる向ふは男山",
+        "行幸ありし先帝の",
+        "かしこきあとぞ忍ばるゝ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 17,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 55,
       "originalImageVerified": false,
       "page": 28,
-      "transcription": null,
+      "transcription": [
+        "淀の川舟さをさして",
+        "くだりし旅はむかしにて",
+        "またゝくひまに今はゆく",
+        "煙たえせぬ陸の道"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 56,
       "originalImageVerified": false,
       "page": 28,
-      "transcription": null,
+      "transcription": [
+        "おくり迎ふる程もなく",
+        "茨木吹田うちすぎて",
+        "はや大阪につきにけり",
+        "梅田は我をむかへたり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 57,
       "originalImageVerified": false,
       "page": 29,
-      "transcription": null,
+      "transcription": [
+        "三府の一に位して",
+        "商業繁華の大阪市",
+        "豐太閤のきづきたる",
+        "城に師團はおかれたり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 58,
       "originalImageVerified": false,
       "page": 29,
-      "transcription": null,
+      "transcription": [
+        "こゝぞ昔の難波の津",
+        "こゝぞ高津の宮のあと",
+        "安治川口に入る舟の",
+        "煙は日夜たえまなし"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 18,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 59,
       "originalImageVerified": false,
       "page": 30,
-      "transcription": null,
+      "transcription": [
+        "鳥も翔らぬ大空に",
+        "かすむ五重の塔の影",
+        "佛法最初の寺と聞く",
+        "四天王寺はあれかとよ"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 60,
       "originalImageVerified": false,
       "page": 30,
-      "transcription": null,
+      "transcription": [
+        "大阪いでゝ右左",
+        "菜種ならざる畑もなし",
+        "神崎川のながれのみ",
+        "淺黄にゆくぞ美しき"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 61,
       "originalImageVerified": false,
       "page": 31,
-      "transcription": null,
+      "transcription": [
+        "神崎よりはのりかへて",
+        "ゆあみにのぼる有馬山",
+        "池田伊丹と名にきゝし",
+        "酒の産地もとほるなり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 62,
       "originalImageVerified": false,
       "page": 31,
-      "transcription": null,
+      "transcription": [
+        "神戸は五港の一つにて",
+        "あつまる汽船のかず〳〵は",
+        "亞米利加露西亞支那印度",
+        "瀬戸内がよひも交じりたり"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 19,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 63,
       "originalImageVerified": false,
       "page": 32,
-      "transcription": null,
+      "transcription": [
+        "磯にはながめ晴れわたる",
+        "和田のみさきを控へつゝ",
+        "山には絶えず布引の",
+        "瀧見に人ものぼりゆく"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 20,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 64,
       "originalImageVerified": false,
       "page": 32,
-      "transcription": null,
+      "transcription": [
+        "七度うまれて君が代を",
+        "まもるといひし楠公の",
+        "いしぶみ高き湊川",
+        "ながれて世々の人ぞ知る"
+      ],
       "modernText": null,
       "variantNote": null,
       "status": "pending",
       "imageFrame": 20,
       "imageSourceId": "S010",
       "imageAvailable": true,
-      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。"
+      "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 65,
       "originalImageVerified": false,
       "page": 33,
-      "transcription": null,
+      "transcription": [
+        "おもへば夢か時のまに",
+        "五十三次はしりきて",
+        "神戸のやどに身をおくも",
+        "人に翼の汽車の恩"
+      ],
       "modernText": null,
       "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
       "status": "pending",
@@ -882,13 +1399,21 @@
       "imageSourceId": "S010",
       "imageAvailable": true,
       "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
-      "verifiedExcerpt": "おもへば夢か時のまに／五十三次はしりきて／神戸のやどに身をおくも／人に翼の汽車の恩"
+      "verifiedExcerpt": "おもへば夢か時のまに／五十三次はしりきて／神戸のやどに身をおくも／人に翼の汽車の恩",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     },
     {
       "verse": 66,
       "originalImageVerified": false,
       "page": 33,
-      "transcription": null,
+      "transcription": [
+        "明けなば更に乘りかへて",
+        "山陽道を進まゝし",
+        "天氣は明日も望あり",
+        "柳にかすむ月の影"
+      ],
       "modernText": null,
       "variantNote": "画像20コマの暫定翻刻（ルビ省略、字体再確認要）。",
       "status": "pending",
@@ -896,7 +1421,10 @@
       "imageSourceId": "S010",
       "imageAvailable": true,
       "imageReview": "画像所在と番・頁を目視確認。全文字・ルビ照合未完了。",
-      "verifiedExcerpt": "明けなば更に乘りかへて／山陽道を進まゝし／天氣は明日も望あり／柳にかすむ月の影"
+      "verifiedExcerpt": "明けなば更に乘りかへて／山陽道を進まゝし／天氣は明日も望あり／柳にかすむ月の影",
+      "transcriptionStatus": "provisional",
+      "ruby": null,
+      "transcriptionNote": "提供画像を参照した暫定入力。旧字体・異体字・踊り字・判読・ルビの逐字再照合が必要。"
     }
   ]
 }
