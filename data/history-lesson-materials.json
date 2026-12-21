@@ -552,12 +552,13 @@
     {
       "id": "T051",
       "verse": 51,
-      "title": "なぜ京都は水路を建設したか",
+      "title": "琵琶湖疏水と明治時代の京都の近代化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "biwako-canal-preview.html",
+      "sourceIds": [],
+      "note": "重点探究・成人模擬授業用。工費比較、動力切替、立場別討論。"
     },
     {
       "id": "T052",
