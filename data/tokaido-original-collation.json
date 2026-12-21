@@ -33,6 +33,14 @@
       "url": "https://jpsearch.go.jp/item/dignl-1869906",
       "note": "PID 1869906。利用者提供画像コマ2、4–21。本文1–33頁全66番、奥付確認。1900-05-05印刷、1900-05-10発行、三木佐助発行、野村宗十郎印刷、定価6銭。初版初刷未確定。",
       "rights": "未確認"
+    },
+    {
+      "id": "S011",
+      "call": "PID 13087231",
+      "provider": "国立国会図書館",
+      "url": "https://dl.ndl.go.jp/pid/13087231",
+      "note": "1900-05-10刊行内容の1987年6月復刻。利用者指定の正式照合底本。PDF25頁、歌詞4–20頁。",
+      "rights": "研究用提供PDF。画像転載なし。公開利用条件未確認"
     }
   ],
   "verses": [
@@ -83,7 +91,13 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 4,
+        "status": "body-reviewed-glyph-pending",
+        "note": "PDF4頁本文4句目視。汽の字形は滊に見えるため第1・2句の字形を要再確認。ルビ未確定。"
+      }
     },
     {
       "verse": 2,
@@ -124,7 +138,13 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 4,
+        "status": "body-reviewed-glyph-pending",
+        "note": "PDF4頁本文4句は暫定翻刻と語句が整合。旧字形・ルビは未確定。"
+      }
     },
     {
       "verse": 3,
@@ -180,7 +200,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 5,
+        "status": "pending"
+      }
     },
     {
       "verse": 4,
@@ -229,7 +254,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 5,
+        "status": "pending"
+      }
     },
     {
       "verse": 5,
@@ -292,7 +322,12 @@
         }
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 5,
+        "status": "pending"
+      }
     },
     {
       "verse": 6,
@@ -348,7 +383,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 5,
+        "status": "pending"
+      }
     },
     {
       "verse": 7,
@@ -427,7 +467,12 @@
         }
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 6,
+        "status": "pending"
+      }
     },
     {
       "verse": 8,
@@ -476,7 +521,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 6,
+        "status": "pending"
+      }
     },
     {
       "verse": 9,
@@ -546,7 +596,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 6,
+        "status": "pending"
+      }
     },
     {
       "verse": 10,
@@ -602,7 +657,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 6,
+        "status": "pending"
+      }
     },
     {
       "verse": 11,
@@ -660,7 +720,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 7,
+        "status": "pending"
+      }
     },
     {
       "verse": 12,
@@ -724,7 +789,12 @@
         }
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 7,
+        "status": "pending"
+      }
     },
     {
       "verse": 13,
@@ -794,7 +864,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 7,
+        "status": "pending"
+      }
     },
     {
       "verse": 14,
@@ -850,7 +925,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 7,
+        "status": "pending"
+      }
     },
     {
       "verse": 15,
@@ -927,7 +1007,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 8,
+        "status": "pending"
+      }
     },
     {
       "verse": 16,
@@ -976,7 +1061,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 8,
+        "status": "pending"
+      }
     },
     {
       "verse": 17,
@@ -1025,7 +1115,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 8,
+        "status": "pending"
+      }
     },
     {
       "verse": 18,
@@ -1074,7 +1169,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 8,
+        "status": "pending"
+      }
     },
     {
       "verse": 19,
@@ -1130,7 +1230,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 9,
+        "status": "pending"
+      }
     },
     {
       "verse": 20,
@@ -1171,7 +1276,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 9,
+        "status": "pending"
+      }
     },
     {
       "verse": 21,
@@ -1241,7 +1351,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 9,
+        "status": "pending"
+      }
     },
     {
       "verse": 22,
@@ -1325,7 +1440,12 @@
         }
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 9,
+        "status": "pending"
+      }
     },
     {
       "verse": 23,
@@ -1366,7 +1486,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 10,
+        "status": "pending"
+      }
     },
     {
       "verse": 24,
@@ -1407,7 +1532,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 10,
+        "status": "pending"
+      }
     },
     {
       "verse": 25,
@@ -1463,7 +1593,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 10,
+        "status": "pending"
+      }
     },
     {
       "verse": 26,
@@ -1504,7 +1639,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 10,
+        "status": "pending"
+      }
     },
     {
       "verse": 27,
@@ -1553,7 +1693,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 11,
+        "status": "pending"
+      }
     },
     {
       "verse": 28,
@@ -1602,7 +1747,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 11,
+        "status": "pending"
+      }
     },
     {
       "verse": 29,
@@ -1652,7 +1802,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 11,
+        "status": "pending"
+      }
     },
     {
       "verse": 30,
@@ -1722,7 +1877,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 11,
+        "status": "pending"
+      }
     },
     {
       "verse": 31,
@@ -1771,7 +1931,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 12,
+        "status": "pending"
+      }
     },
     {
       "verse": 32,
@@ -1820,7 +1985,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 12,
+        "status": "pending"
+      }
     },
     {
       "verse": 33,
@@ -1869,7 +2039,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 12,
+        "status": "pending"
+      }
     },
     {
       "verse": 34,
@@ -1919,7 +2094,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 12,
+        "status": "pending"
+      }
     },
     {
       "verse": 35,
@@ -1989,7 +2169,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 13,
+        "status": "pending"
+      }
     },
     {
       "verse": 36,
@@ -2075,7 +2260,12 @@
         }
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 13,
+        "status": "pending"
+      }
     },
     {
       "verse": 37,
@@ -2124,7 +2314,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 13,
+        "status": "pending"
+      }
     },
     {
       "verse": 38,
@@ -2165,7 +2360,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 13,
+        "status": "pending"
+      }
     },
     {
       "verse": 39,
@@ -2236,7 +2436,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 14,
+        "status": "pending"
+      }
     },
     {
       "verse": 40,
@@ -2315,7 +2520,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 14,
+        "status": "pending"
+      }
     },
     {
       "verse": 41,
@@ -2394,7 +2604,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 14,
+        "status": "pending"
+      }
     },
     {
       "verse": 42,
@@ -2435,7 +2650,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 14,
+        "status": "pending"
+      }
     },
     {
       "verse": 43,
@@ -2507,7 +2727,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 15,
+        "status": "pending"
+      }
     },
     {
       "verse": 44,
@@ -2556,7 +2781,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 15,
+        "status": "pending"
+      }
     },
     {
       "verse": 45,
@@ -2628,7 +2858,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 15,
+        "status": "pending"
+      }
     },
     {
       "verse": 46,
@@ -2697,7 +2932,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 15,
+        "status": "pending"
+      }
     },
     {
       "verse": 47,
@@ -2753,7 +2993,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 16,
+        "status": "pending"
+      }
     },
     {
       "verse": 48,
@@ -2794,7 +3039,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 16,
+        "status": "pending"
+      }
     },
     {
       "verse": 49,
@@ -2843,7 +3093,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 16,
+        "status": "pending"
+      }
     },
     {
       "verse": 50,
@@ -2899,7 +3154,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 16,
+        "status": "pending"
+      }
     },
     {
       "verse": 51,
@@ -2971,7 +3231,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 17,
+        "status": "pending"
+      }
     },
     {
       "verse": 52,
@@ -3027,7 +3292,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 17,
+        "status": "pending"
+      }
     },
     {
       "verse": 53,
@@ -3083,7 +3353,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 17,
+        "status": "pending"
+      }
     },
     {
       "verse": 54,
@@ -3132,7 +3407,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 17,
+        "status": "pending"
+      }
     },
     {
       "verse": 55,
@@ -3181,7 +3461,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 18,
+        "status": "pending"
+      }
     },
     {
       "verse": 56,
@@ -3222,7 +3507,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 18,
+        "status": "pending"
+      }
     },
     {
       "verse": 57,
@@ -3278,7 +3568,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 18,
+        "status": "pending"
+      }
     },
     {
       "verse": 58,
@@ -3334,7 +3629,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 18,
+        "status": "pending"
+      }
     },
     {
       "verse": 59,
@@ -3383,7 +3683,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 19,
+        "status": "pending"
+      }
     },
     {
       "verse": 60,
@@ -3439,7 +3744,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 19,
+        "status": "pending"
+      }
     },
     {
       "verse": 61,
@@ -3504,7 +3814,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 19,
+        "status": "pending"
+      }
     },
     {
       "verse": 62,
@@ -3573,7 +3888,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 19,
+        "status": "pending"
+      }
     },
     {
       "verse": 63,
@@ -3645,7 +3965,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 20,
+        "status": "pending"
+      }
     },
     {
       "verse": 64,
@@ -3694,7 +4019,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 20,
+        "status": "pending"
+      }
     },
     {
       "verse": 65,
@@ -3736,7 +4066,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 20,
+        "status": "pending"
+      }
     },
     {
       "verse": 66,
@@ -3809,7 +4144,12 @@
         "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
       },
       "modernTextStatus": "draft-pending-human-review",
-      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。"
+      "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
+      "referenceEdition": {
+        "sourceId": "S011",
+        "pdfPage": 20,
+        "status": "pending"
+      }
     }
   ],
   "precisionAudit": {
