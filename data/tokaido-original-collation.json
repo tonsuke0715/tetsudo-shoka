@@ -877,7 +877,15 @@
             "line": 1,
             "from": "馬車",
             "to": "電車",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 7,
+              "status": "visual-confirmed",
+              "reading": "電車",
+              "comparisonSourceStatus": "S010 screenshot visually confirmed"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -1312,7 +1320,15 @@
             "line": 2,
             "from": "背にして",
             "to": "昔にて",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 8,
+              "status": "visual-confirmed",
+              "reading": "昔にて",
+              "comparisonSourceStatus": "S010 screenshot visually confirmed"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -2040,13 +2056,29 @@
             "line": 1,
             "from": "左",
             "to": "右",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 11,
+              "status": "visual-confirmed",
+              "reading": "右",
+              "comparisonSourceStatus": "S010 screenshot visually confirmed"
+            }
           },
           {
             "line": 3,
             "from": "右",
             "to": "左",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 11,
+              "status": "visual-confirmed",
+              "reading": "左",
+              "comparisonSourceStatus": "S010 screenshot visually confirmed"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -2859,7 +2891,15 @@
             "line": 1,
             "from": "右",
             "to": "横",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 14,
+              "status": "visual-confirmed",
+              "reading": "横",
+              "comparisonSourceStatus": "S010 prior transcription; fresh image check pending"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -3097,7 +3137,15 @@
             "line": 4,
             "from": "松にや",
             "to": "松には",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 15,
+              "status": "visual-confirmed",
+              "reading": "松には",
+              "comparisonSourceStatus": "S010 prior transcription; fresh image check pending"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -4417,7 +4465,15 @@
             "line": 3,
             "from": "亞米利加露西亞支那印度",
             "to": "海の西より東より",
-            "status": "observed-edition-difference"
+            "status": "observed-edition-difference",
+            "recheck": {
+              "date": "2026-12-21",
+              "sourceId": "S011",
+              "pdfPage": 19,
+              "status": "visual-confirmed",
+              "reading": "海の西より東より",
+              "comparisonSourceStatus": "S010 prior transcription; fresh image check pending"
+            }
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -4742,5 +4798,13 @@
     "changedLines": 117,
     "releaseBlocked": true,
     "review": "初稿の残存歴史的仮名遣い・字体を追加修正。固有名詞・文語・難読語の読みは別工程で確認。"
+  },
+  "variantRecheck": {
+    "date": "2026-12-21",
+    "count": 7,
+    "referenceEditionConfirmed": 7,
+    "bothImagesConfirmed": 4,
+    "remainingS010": 3,
+    "note": "S011を1900年内容の教材底本とする。刊行物自体は1987年復刻。既存S010翻刻は保存し、異同の発生時期・理由は未確定。全ルビ校訂とは区別。"
   }
 }
