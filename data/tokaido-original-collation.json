@@ -889,7 +889,16 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 1,
+          "raw": "國府津こふづおるれば電車でんしやあり",
+          "body": "國府津おるれば電車あり",
+          "firstEditionReadingReported": "國府津おるれば馬車ありて",
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 13,
@@ -1332,7 +1341,16 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 2,
+          "raw": "平へい家けの話はなしは昔むかしにて",
+          "body": "平家の話は昔にて",
+          "firstEditionReadingReported": null,
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 19,
@@ -2082,7 +2100,23 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 1,
+          "raw": "右みぎは入海いりうみしづかにて",
+          "body": "右は入海しづかにて",
+          "firstEditionReadingReported": "左は入海しづかにて",
+          "status": "reference-only-pending-image-collation"
+        },
+        {
+          "line": 3,
+          "raw": "左ひだりは遠州洋ゑんしうなだちかく",
+          "body": "左は遠州洋ちかく",
+          "firstEditionReadingReported": "右は遠州洋ちかく",
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 30,
@@ -2903,7 +2937,16 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 1,
+          "raw": "瀬田せたの長橋ながはし横よこに見みて",
+          "body": "瀬田の長橋横に見て",
+          "firstEditionReadingReported": "瀬田の長橋右に見て",
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 41,
@@ -3149,7 +3192,16 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 4,
+          "raw": "松まつには雨あめのかゝるらん",
+          "body": "松には雨のかゝるらん",
+          "firstEditionReadingReported": null,
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 44,
@@ -4477,7 +4529,16 @@
           }
         ],
         "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 3,
+          "raw": "亜米アメ利加リカ露西亜ロシア支那シナ印度インド",
+          "body": "亜米利加露西亜支那印度",
+          "firstEditionReadingReported": null,
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     },
     {
       "verse": 63,
@@ -4765,7 +4826,16 @@
         ],
         "observedDifferences": [],
         "note": "第2句の踊り字の字形を再確認。 全字形・全ルビの精密確定は未完了。"
-      }
+      },
+      "userSuppliedReadingCandidates": [
+        {
+          "line": 3,
+          "raw": "天きん氣は き〔ママ〕明日あすも望のぞみあり",
+          "body": null,
+          "firstEditionReadingReported": null,
+          "status": "reference-only-pending-image-collation"
+        }
+      ]
     }
   ],
   "precisionAudit": {
@@ -4806,5 +4876,14 @@
     "bothImagesConfirmed": 4,
     "remainingS010": 3,
     "note": "S011を1900年内容の教材底本とする。刊行物自体は1987年復刻。既存S010翻刻は保存し、異同の発生時期・理由は未確定。全ルビ校訂とは区別。"
+  },
+  "userSuppliedTextReview": {
+    "date": "2026-12-21",
+    "source": "user-provided full 66-verse ruby-inline text; bibliographic provenance unspecified",
+    "receivedVerses": 66,
+    "receivedLines": 264,
+    "registeredCandidateLines": 8,
+    "fullTextIngested": false,
+    "note": "第12番は提供本文に『て』なし。第62番は国名列挙でS011の既存記録と異なる。第66番の〔ママ〕を含むルビは要確認。初版についてのユーザー明示4句を別記。原画像確認済みフラグは変更しない。"
   }
 }
