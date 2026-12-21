@@ -563,12 +563,13 @@
     {
       "id": "T052",
       "verse": 52,
-      "title": "伝統産業はなぜ集積したか",
+      "title": "西陣織・京友禅と伝統産業の近代化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "nishijin-yuzen-preview.html",
+      "sourceIds": [],
+      "note": "重点探究・成人模擬授業用。模様指示モデル、比較、討論。"
     },
     {
       "id": "T053",
