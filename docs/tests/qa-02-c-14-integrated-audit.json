@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-21",
+  "status": "structural-audit-passed-scholarly-review-pending",
+  "counts": {
+    "verses": 66,
+    "lines": 264,
+    "reconstructionChecks": 528,
+    "bodySyncChecks": 528,
+    "recordedDraftDifferences": 9,
+    "unannotatedHanSegments": 5,
+    "flags": 9
+  },
+  "differences": [
+    {
+      "verse": 12,
+      "line": 1,
+      "S010": "國府津おるれば馬車ありて",
+      "S011": "國府津おるれば電車ありて",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 22,
+      "line": 1,
+      "S010": "鞘より拔けておのづから",
+      "S011": "莽より拔けておのづから",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 24,
+      "line": 1,
+      "S010": "いつしか又も暗となる",
+      "S011": "いつしか又も暗くなる",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 29,
+      "line": 1,
+      "S010": "左は入海しづかにて",
+      "S011": "右は入海しづかにて",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 29,
+      "line": 3,
+      "S010": "右は遠州洋ちかく",
+      "S011": "左は遠州洋ちかく",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 35,
+      "line": 4,
+      "S010": "孝子の名譽ともろともに",
+      "S011": "孝子の名譽とゝもに",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 40,
+      "line": 1,
+      "S010": "瀬田の長橋右に見て",
+      "S011": "瀬田の長橋横に見て",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 43,
+      "line": 4,
+      "S010": "松にや雨のかゝるらん",
+      "S011": "松には雨のかゝるらん",
+      "status": "draft-comparison-not-image-verified"
+    },
+    {
+      "verse": 62,
+      "line": 3,
+      "S010": "亞米利加露西亞支那印度",
+      "S011": "海の西より東より",
+      "status": "draft-comparison-not-image-verified"
+    }
+  ],
+  "unannotatedHanSegments": [
+    {
+      "verse": 42,
+      "line": 1,
+      "mode": "originalRuby",
+      "base": "雪"
+    },
+    {
+      "verse": 42,
+      "line": 1,
+      "mode": "modernRuby",
+      "base": "雪"
+    },
+    {
+      "verse": 62,
+      "line": 1,
+      "mode": "originalRuby",
+      "base": "一"
+    },
+    {
+      "verse": 66,
+      "line": 4,
+      "mode": "originalRuby",
+      "base": "影"
+    },
+    {
+      "verse": 66,
+      "line": 4,
+      "mode": "modernRuby",
+      "base": "影"
+    }
+  ],
+  "flags": [
+    {
+      "verse": 1,
+      "line": 1,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 1,
+      "line": 2,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 1,
+      "line": 3,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 1,
+      "line": 4,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 2,
+      "line": 1,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 2,
+      "line": 2,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 2,
+      "line": 3,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 2,
+      "line": 4,
+      "kind": "reference-body-not-recorded"
+    },
+    {
+      "verse": 35,
+      "line": 4,
+      "kind": "stale-precision-offset",
+      "token": "ゝ",
+      "offset": 6
+    }
+  ],
+  "supersededVariants": [
+    {
+      "verse": 18,
+      "line": 2
+    }
+  ],
+  "note": "差分は暫定翻刻同士の比較であり版間異同の確定ではない。原画像・固有名詞・実機の新規検証なし。"
+}

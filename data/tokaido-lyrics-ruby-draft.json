@@ -5050,7 +5050,7 @@
               "line": 2,
               "from": "背にして",
               "to": "昔にて",
-              "status": "observed-edition-difference",
+              "status": "superseded-transcription-error",
               "recheck": {
                 "date": "2026-12-21",
                 "sourceId": "S011",
@@ -5058,7 +5058,9 @@
                 "status": "visual-confirmed",
                 "reading": "昔にて",
                 "comparisonSourceStatus": "S010 screenshot visually confirmed"
-              }
+              },
+              "previousStatus": "observed-edition-difference",
+              "resolution": "S010 current draft and S011 draft both read 昔にて; prior image recheck recorded in QA-02-C-13."
             }
           ],
           "note": "本文語句の目視比較を実施。 全字形・全ルビの精密確定は未完了。"
@@ -20412,5 +20414,16 @@
         "status": "visual-confirmed"
       }
     ]
+  },
+  "integratedAudit": {
+    "verses": 66,
+    "lines": 264,
+    "reconstructionChecks": 528,
+    "bodySyncChecks": 528,
+    "recordedDraftDifferences": 9,
+    "unannotatedHanSegments": 5,
+    "flags": 9,
+    "status": "structural-audit-passed-scholarly-review-pending",
+    "report": "docs/tests/qa-02-c-14-integrated-audit.json"
   }
 }
