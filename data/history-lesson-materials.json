@@ -596,12 +596,13 @@
     {
       "id": "T055",
       "verse": 55,
-      "title": "舟運と鉄道はどう変化したか",
+      "title": "淀川の舟運と鉄道交通の近代化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "yodogawa-transport-preview.html",
+      "sourceIds": [],
+      "note": "重点探究・成人模擬授業用。時間比較、水流切替、立場別討論。"
     },
     {
       "id": "T056",
