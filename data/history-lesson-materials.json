@@ -640,12 +640,13 @@
     {
       "id": "T059",
       "verse": 59,
-      "title": "仏教の受容は社会をどう変えたか",
+      "title": "四天王寺と日本における仏教の受容",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "shitennoji-buddhism-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。年代切替、伽藍配置、討論、史料批判。"
     },
     {
       "id": "T060",
