@@ -607,12 +607,13 @@
     {
       "id": "T056",
       "verse": 56,
-      "title": "駅の周囲はどう発展したか",
+      "title": "大阪駅の立地と近代都市の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "osaka-station-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。時期切替、仮想立地選択、討論。"
     },
     {
       "id": "T057",
