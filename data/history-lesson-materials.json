@@ -684,12 +684,13 @@
     {
       "id": "T063",
       "verse": 63,
-      "title": "海と山は都市形成にどう関係したか",
+      "title": "和田岬・布引の滝から考える地形と都市形成",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kobe-landscape-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。地形模式図、土地利用の仮想選択、討論。地域史料・原画像未照合。"
     },
     {
       "id": "T064",
