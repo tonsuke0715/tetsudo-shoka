@@ -8,8 +8,9 @@
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-01-05.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "first-railway-inquiry-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用の独立補助教材。既存教材を変更しない。史料原文未照合。"
     },
     {
       "id": "T002",
@@ -18,8 +19,9 @@
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-01-05.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "ako-memory-inquiry-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用の独立補助教材。既存教材を変更しない。史料原文未照合。"
     },
     {
       "id": "T003",
@@ -743,14 +745,14 @@
       "status": "draft",
       "studentVisible": false,
       "researchDocument": null,
-      "preview": null,
+      "preview": "takanawa-inquiry-preview.html",
       "sourceIds": [
         "S002",
         "S003",
         "S004",
         "S005"
       ],
-      "note": "資料候補のみ。既存教材の実ファイルとの対応は未確認。"
+      "note": "成人模擬授業用の独立補助教材。既存教材を変更しない。史料原文未照合。"
     },
     {
       "id": "T019-EX01",
