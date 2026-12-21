@@ -662,12 +662,13 @@
     {
       "id": "T061",
       "verse": 61,
-      "title": "酒造と流通はどう関係したか",
+      "title": "池田・伊丹の酒造業と地域間の経済活動",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-61-66.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "ikeda-itami-industry-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。流通模式図、輸送需要実験、討論。"
     },
     {
       "id": "T062",
