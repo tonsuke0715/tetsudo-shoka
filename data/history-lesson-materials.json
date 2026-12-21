@@ -585,12 +585,13 @@
     {
       "id": "T054",
       "verse": 54,
-      "title": "行幸の記憶はどう伝えられたか",
+      "title": "山崎の地形と交通・政治",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "yamazaki-geography-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。地形模式図、交通切替、討論。"
     },
     {
       "id": "T055",
