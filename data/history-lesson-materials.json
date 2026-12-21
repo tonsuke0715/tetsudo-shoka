@@ -651,12 +651,13 @@
     {
       "id": "T060",
       "verse": 60,
-      "title": "農地はどう都市化したか",
+      "title": "菜種畑と神崎川から考える農業・工業・都市化",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kanzaki-landuse-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。土地利用仮想実験、立場別討論。"
     },
     {
       "id": "T061",
