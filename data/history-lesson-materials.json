@@ -519,12 +519,13 @@
     {
       "id": "T048",
       "verse": 48,
-      "title": "地形と都市はどう関係するか",
+      "title": "京都の地形と都市の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "kyoto-basin-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。地形切替、断面、討論。"
     },
     {
       "id": "T049",
