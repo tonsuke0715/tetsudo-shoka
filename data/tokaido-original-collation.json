@@ -96,7 +96,13 @@
         "sourceId": "S011",
         "pdfPage": 4,
         "status": "body-reviewed-glyph-pending",
-        "note": "PDF4頁本文4句目視。汽の字形は滊に見えるため第1・2句の字形を要再確認。ルビ未確定。"
+        "note": "PDF4頁本文4句目視。汽の字形は滊に見えるため第1・2句の字形を要再確認。ルビ未確定。 QA-02-C-15 PDF4頁再確認。滊の字形は暫定。",
+        "bodyTextDraft": [
+          "滊笛一聲新橋を",
+          "はや我滊車は離れたり",
+          "愛宕の山に入りのこる",
+          "月を旅路の友として"
+        ]
       }
     },
     {
@@ -143,7 +149,13 @@
         "sourceId": "S011",
         "pdfPage": 4,
         "status": "body-reviewed-glyph-pending",
-        "note": "PDF4頁本文4句は暫定翻刻と語句が整合。旧字形・ルビは未確定。"
+        "note": "PDF4頁本文4句は暫定翻刻と語句が整合。旧字形・ルビは未確定。 QA-02-C-15 PDF4頁再確認。滊の字形は暫定。",
+        "bodyTextDraft": [
+          "右は高輪泉岳寺",
+          "四十七士の墓どころ",
+          "雪は消えても消えのこる",
+          "名は千載の後までも"
+        ]
       }
     },
     {
@@ -1656,13 +1668,18 @@
         "pdfPage": 9,
         "status": "body-reviewed-glyph-pending",
         "bodyTextDraft": [
-          "莽より拔けておのづから",
+          "鞘より拔けておのづから",
           "草なぎはらひし御劍の",
           "御威は千代に燃ゆる火の",
           "燒津の原はこゝなれや"
         ],
         "observedDifferences": [],
-        "note": "冒頭は鞘に見える。字形再確認。 全字形・全ルビの精密確定は未完了。"
+        "note": "冒頭は鞘に見える。字形再確認。 全字形・全ルビの精密確定は未完了。",
+        "targetedRecheck": {
+          "line": 1,
+          "pdfPage": 9,
+          "status": "visual-reading-candidate"
+        }
       },
       "targetedBodyRecheck": {
         "line": 1,
@@ -1772,13 +1789,18 @@
         "pdfPage": 10,
         "status": "body-reviewed-glyph-pending",
         "bodyTextDraft": [
-          "いつしか又も暗くなる",
+          "いつしか又も暗となる",
           "世界は夜かトンネルか",
           "小夜の中山夜泣石",
           "問へども知らぬよその空"
         ],
         "observedDifferences": [],
-        "note": "夜泣石の泣の字形を再確認。 全字形・全ルビの精密確定は未完了。"
+        "note": "夜泣石の泣の字形を再確認。 全字形・全ルビの精密確定は未完了。",
+        "targetedRecheck": {
+          "line": 1,
+          "pdfPage": 10,
+          "status": "visual-reading-candidate"
+        }
       },
       "targetedBodyRecheck": {
         "line": 1,
@@ -2526,13 +2548,6 @@
           },
           {
             "line": 4,
-            "token": "ゝ",
-            "offset": 6,
-            "kind": "iteration",
-            "status": "pending-image-check"
-          },
-          {
-            "line": 4,
             "token": "譽",
             "offset": 4,
             "kind": "old-glyph",
@@ -2541,7 +2556,16 @@
         ],
         "priority": [],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "supersededFlags": [
+          {
+            "line": 4,
+            "token": "ゝ",
+            "offset": 6,
+            "kind": "iteration",
+            "status": "pending-image-check"
+          }
+        ]
       },
       "modernTextStatus": "draft-pending-human-review",
       "modernTextNote": "暫定翻刻に基づく新字体・現代仮名遣いの初稿。固有名詞・文語・意味は原則維持。原文ルビとは別管理。",
@@ -2553,10 +2577,15 @@
           "父やしなひし養老の",
           "瀧は今なほ大垣を",
           "三里へだてゝ流れたり",
-          "孝子の名譽とゝもに"
+          "孝子の名譽ともろともに"
         ],
         "observedDifferences": [],
-        "note": "第4句の踊り字有無を再確認。 全字形・全ルビの精密確定は未完了。"
+        "note": "第4句の踊り字有無を再確認。 全字形・全ルビの精密確定は未完了。",
+        "targetedRecheck": {
+          "line": 4,
+          "pdfPage": 13,
+          "status": "visual-reading-candidate"
+        }
       },
       "targetedBodyRecheck": {
         "line": 4,
