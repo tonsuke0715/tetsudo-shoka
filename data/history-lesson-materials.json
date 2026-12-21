@@ -629,12 +629,13 @@
     {
       "id": "T058",
       "verse": 58,
-      "title": "港の位置と役割はどう変化したか",
+      "title": "難波津から大阪港へ：港湾と都市の発展",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-54-60.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "osaka-port-preview.html",
+      "sourceIds": [],
+      "note": "重点探究・成人模擬授業用。時代比較、喫水実験、討論。"
     },
     {
       "id": "T059",
