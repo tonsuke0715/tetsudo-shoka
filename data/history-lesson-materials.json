@@ -508,12 +508,13 @@
     {
       "id": "T047",
       "verse": 47,
-      "title": "なぜ平安京が造られたか",
+      "title": "桓武天皇と平安京への遷都",
       "status": "draft",
       "studentVisible": false,
       "researchDocument": "docs/tokaido-research-45-53.md",
-      "preview": null,
-      "sourceIds": []
+      "preview": "heian-capital-preview.html",
+      "sourceIds": [],
+      "note": "成人模擬授業用。都の切替、条坊模式図、討論。"
     },
     {
       "id": "T048",
