@@ -248,7 +248,15 @@
           }
         ],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "observation": {
+          "line": 1,
+          "reading": "あと",
+          "note": "提供コマ5では「あ」「と」に見える。厳密な字形確認は保留。",
+          "frame": 5,
+          "source": "S010",
+          "status": "provisional-visual-observation"
+        }
       }
     },
     {
@@ -361,7 +369,15 @@
           }
         ],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "observation": {
+          "line": 2,
+          "reading": "大鴨脚樹",
+          "note": "提供コマ6の本文はこの表記と整合するように見える。ルビ未確定。",
+          "frame": 6,
+          "source": "S010",
+          "status": "provisional-visual-observation"
+        }
       }
     },
     {
@@ -615,7 +631,15 @@
           }
         ],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "observation": {
+          "line": 1,
+          "reading": "馬車",
+          "note": "提供コマ7の本文で馬車を目視確認。別版の表記は未確認。",
+          "frame": 7,
+          "source": "S010",
+          "status": "provisional-visual-observation"
+        }
       }
     },
     {
@@ -1138,7 +1162,15 @@
           }
         ],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "observation": {
+          "line": 1,
+          "reading": "莽",
+          "note": "提供コマ9では草冠以下が不鮮明。暫定表記を維持。",
+          "frame": 9,
+          "source": "S010",
+          "status": "provisional-visual-observation"
+        }
       }
     },
     {
@@ -1782,7 +1814,15 @@
           }
         ],
         "rubyStatus": "pending-full-line-image-check",
-        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。"
+        "note": "現行翻刻から抽出した確認候補。原画像による字形・ルビの確定ではない。",
+        "observation": {
+          "line": 4,
+          "reading": "膽吹",
+          "note": "提供コマ13では膽吹と読める。ルビは未確定。",
+          "frame": 13,
+          "source": "S010",
+          "status": "provisional-visual-observation"
+        }
       }
     },
     {
@@ -3329,6 +3369,8 @@
       62
     ],
     "status": "inventory-complete-image-check-pending",
-    "releaseBlocked": true
+    "releaseBlocked": true,
+    "priorityObservations": 5,
+    "remaining": "全66番のルビ逐字照合、異体字の原字形確認、第39・46・62番の縦書き踊り字再確認、版間比較。"
   }
 }
