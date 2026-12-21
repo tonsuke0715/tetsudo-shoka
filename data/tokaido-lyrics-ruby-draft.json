@@ -666,10 +666,61 @@
           "originalDraft": "窓より近く品川の",
           "modernDraft": "窓より近く品川の",
           "referenceInlineRuby": "窗まどより近ちかく品川しながはの",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "窓",
+              "reading": "まど"
+            },
+            {
+              "base": "より",
+              "reading": null
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "品川",
+              "reading": "しながは"
+            },
+            {
+              "base": "の",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "窓",
+              "reading": "まど"
+            },
+            {
+              "base": "より",
+              "reading": null
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "品川",
+              "reading": "しながわ"
+            },
+            {
+              "base": "の",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -1364,10 +1415,37 @@
           "originalDraft": "ゆけば横濱ステーション",
           "modernDraft": "ゆけば横浜ステーション",
           "referenceInlineRuby": "ゆけば橫濱よこはまステーシヨン",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "ゆけば",
+              "reading": null
+            },
+            {
+              "base": "横濱",
+              "reading": "よこはま"
+            },
+            {
+              "base": "ステーション",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "ゆけば",
+              "reading": null
+            },
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            },
+            {
+              "base": "ステーション",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
@@ -1550,10 +1628,45 @@
           "originalDraft": "横須賀ゆきは乘替と",
           "modernDraft": "横須賀ゆきは乗替と",
           "referenceInlineRuby": "橫よこ須賀すかゆきは乘替のりかへと",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "横須賀",
+              "reading": "よこすか"
+            },
+            {
+              "base": "ゆきは",
+              "reading": null
+            },
+            {
+              "base": "乘替",
+              "reading": "のりかへ"
+            },
+            {
+              "base": "と",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "横須賀",
+              "reading": "よこすか"
+            },
+            {
+              "base": "ゆきは",
+              "reading": null
+            },
+            {
+              "base": "乗替",
+              "reading": "のりかえ"
+            },
+            {
+              "base": "と",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -2872,20 +2985,98 @@
           "originalDraft": "はや横須賀に着きにけり",
           "modernDraft": "はや横須賀に着きにけり",
           "referenceInlineRuby": "はや橫よこ須賀すかに着つきにけり",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "はや",
+              "reading": null
+            },
+            {
+              "base": "横須賀",
+              "reading": "よこすか"
+            },
+            {
+              "base": "に",
+              "reading": null
+            },
+            {
+              "base": "着",
+              "reading": "つ"
+            },
+            {
+              "base": "きにけり",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "はや",
+              "reading": null
+            },
+            {
+              "base": "横須賀",
+              "reading": "よこすか"
+            },
+            {
+              "base": "に",
+              "reading": null
+            },
+            {
+              "base": "着",
+              "reading": "つ"
+            },
+            {
+              "base": "きにけり",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
           "originalDraft": "見よやドックに集まりし",
           "modernDraft": "見よやドックに集まりし",
           "referenceInlineRuby": "見みよやドツクに集あつまりし",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "よやドックに",
+              "reading": null
+            },
+            {
+              "base": "集",
+              "reading": "あつ"
+            },
+            {
+              "base": "まりし",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "よやドックに",
+              "reading": null
+            },
+            {
+              "base": "集",
+              "reading": "あつ"
+            },
+            {
+              "base": "まりし",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 4,
@@ -3393,10 +3584,37 @@
           "originalDraft": "酒匂小田原こほからず",
           "modernDraft": "酒匂小田原こおからず",
           "referenceInlineRuby": "酒さか匂小田はをだ原はらとほからず",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "酒匂",
+              "reading": "さかは"
+            },
+            {
+              "base": "小田原",
+              "reading": "をだはら"
+            },
+            {
+              "base": "こほからず",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "酒匂",
+              "reading": "さかわ"
+            },
+            {
+              "base": "小田原",
+              "reading": "おだわら"
+            },
+            {
+              "base": "こおからず",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
@@ -3579,10 +3797,21 @@
           "originalDraft": "いでゝはくゞるトンネルの",
           "modernDraft": "いでてはくぐるトンネルの",
           "referenceInlineRuby": "いでゝはくゞるトン子ネルの",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "いでゝはくゞるトンネルの",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "いでてはくぐるトンネルの",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -4553,10 +4782,45 @@
           "originalDraft": "三嶋は近年ひらけたる",
           "modernDraft": "三島は近年ひらけたる",
           "referenceInlineRuby": "三み島しまは近年きんねんひらけたる",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "三嶋",
+              "reading": "みしま"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "近年",
+              "reading": "きんねん"
+            },
+            {
+              "base": "ひらけたる",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "三島",
+              "reading": "みしま"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "近年",
+              "reading": "きんねん"
+            },
+            {
+              "base": "ひらけたる",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -5282,9 +5546,59 @@
           "originalDraft": "平家の話は背にして",
           "modernDraft": "平家の話は背にして",
           "referenceInlineRuby": "平へい家けの話はなしは昔むかしにて",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
+          "originalRuby": [
+            {
+              "base": "平家",
+              "reading": "へいけ"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "話",
+              "reading": "はなし"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "背",
+              "reading": "せ"
+            },
+            {
+              "base": "にして",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "平家",
+              "reading": "へいけ"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "話",
+              "reading": "はなし"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "背",
+              "reading": "せ"
+            },
+            {
+              "base": "にして",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
           "variants": [
             {
               "line": 2,
@@ -5293,7 +5607,8 @@
               "firstEditionReadingReported": null,
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
@@ -6516,10 +6831,37 @@
           "originalDraft": "莽より拔けておのづから",
           "modernDraft": "莽より抜けておのずから",
           "referenceInlineRuby": "鞘さやより拔ぬけておのづから",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "莽より",
+              "reading": null
+            },
+            {
+              "base": "拔",
+              "reading": "ぬ"
+            },
+            {
+              "base": "けておのづから",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "莽より",
+              "reading": null
+            },
+            {
+              "base": "抜",
+              "reading": "ぬ"
+            },
+            {
+              "base": "けておのずから",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。 冒頭の莽は字形・読み未確定のためルビなし。"
         },
         {
           "line": 2,
@@ -7186,20 +7528,98 @@
           "originalDraft": "いつしか又も暗くなる",
           "modernDraft": "いつしか又も暗くなる",
           "referenceInlineRuby": "いつしか又またも暗やみとなる",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "いつしか",
+              "reading": null
+            },
+            {
+              "base": "又",
+              "reading": "また"
+            },
+            {
+              "base": "も",
+              "reading": null
+            },
+            {
+              "base": "暗",
+              "reading": "くら"
+            },
+            {
+              "base": "くなる",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "いつしか",
+              "reading": null
+            },
+            {
+              "base": "又",
+              "reading": "また"
+            },
+            {
+              "base": "も",
+              "reading": null
+            },
+            {
+              "base": "暗",
+              "reading": "くら"
+            },
+            {
+              "base": "くなる",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
           "originalDraft": "世界は夜かトンネルか",
           "modernDraft": "世界は夜かトンネルか",
           "referenceInlineRuby": "世せ界かいは夜よるかトン子ルか",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "世界",
+              "reading": "せかい"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "夜",
+              "reading": "よる"
+            },
+            {
+              "base": "かトンネルか",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "世界",
+              "reading": "せかい"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "夜",
+              "reading": "よる"
+            },
+            {
+              "base": "かトンネルか",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
@@ -8550,10 +8970,69 @@
           "originalDraft": "たもと涼しく吹く風に",
           "modernDraft": "たもと涼しく吹く風に",
           "referenceInlineRuby": "たもと凉すゞしく吹ふく風かぜに",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "たもと",
+              "reading": null
+            },
+            {
+              "base": "涼",
+              "reading": "すゞ"
+            },
+            {
+              "base": "しく",
+              "reading": null
+            },
+            {
+              "base": "吹",
+              "reading": "ふ"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "風",
+              "reading": "かぜ"
+            },
+            {
+              "base": "に",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "たもと",
+              "reading": null
+            },
+            {
+              "base": "涼",
+              "reading": "すず"
+            },
+            {
+              "base": "しく",
+              "reading": null
+            },
+            {
+              "base": "吹",
+              "reading": "ふ"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "風",
+              "reading": "かぜ"
+            },
+            {
+              "base": "に",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 4,
@@ -10333,10 +10812,61 @@
           "originalDraft": "名だかき金の鯱は",
           "modernDraft": "名だかき金の鯱は",
           "referenceInlineRuby": "名なたかき金きんの鯱しやちほこは",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "名",
+              "reading": "な"
+            },
+            {
+              "base": "だかき",
+              "reading": null
+            },
+            {
+              "base": "金",
+              "reading": "きん"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "鯱",
+              "reading": "しやちほこ"
+            },
+            {
+              "base": "は",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "名",
+              "reading": "な"
+            },
+            {
+              "base": "だかき",
+              "reading": null
+            },
+            {
+              "base": "金",
+              "reading": "きん"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "鯱",
+              "reading": "しゃちほこ"
+            },
+            {
+              "base": "は",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -10863,10 +11393,45 @@
           "originalDraft": "孝子の名譽とゝもに",
           "modernDraft": "孝子の名誉とともに",
           "referenceInlineRuby": "孝かう子しの名めい譽よともろともに",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "孝子",
+              "reading": "かうし"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "名譽",
+              "reading": "めいよ"
+            },
+            {
+              "base": "とゝもに",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "孝子",
+              "reading": "こうし"
+            },
+            {
+              "base": "の",
+              "reading": null
+            },
+            {
+              "base": "名誉",
+              "reading": "めいよ"
+            },
+            {
+              "base": "とともに",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         }
       ]
     },
@@ -11945,10 +12510,53 @@
           "originalDraft": "いよ〳〵近く馴れくるは",
           "modernDraft": "いよいよ近く馴れくるは",
           "referenceInlineRuby": "いよ／＼近ちかく馴なれくるは",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "いよ〳〵",
+              "reading": null
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "馴",
+              "reading": "な"
+            },
+            {
+              "base": "れくるは",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "いよいよ",
+              "reading": null
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "く",
+              "reading": null
+            },
+            {
+              "base": "馴",
+              "reading": "な"
+            },
+            {
+              "base": "れくるは",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -13615,9 +14223,43 @@
           "originalDraft": "松にや雨のかゝるらん",
           "modernDraft": "松にや雨のかかるらん",
           "referenceInlineRuby": "松まつには雨あめのかゝるらん",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
+          "originalRuby": [
+            {
+              "base": "松",
+              "reading": "まつ"
+            },
+            {
+              "base": "にや",
+              "reading": null
+            },
+            {
+              "base": "雨",
+              "reading": "あめ"
+            },
+            {
+              "base": "のかゝるらん",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "松",
+              "reading": "まつ"
+            },
+            {
+              "base": "にや",
+              "reading": null
+            },
+            {
+              "base": "雨",
+              "reading": "あめ"
+            },
+            {
+              "base": "のかかるらん",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
           "variants": [
             {
               "line": 4,
@@ -13626,7 +14268,8 @@
               "firstEditionReadingReported": null,
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         }
       ]
     },
@@ -14453,20 +15096,82 @@
           "originalDraft": "とまれば七條ステーション",
           "modernDraft": "とまれば七条ステーション",
           "referenceInlineRuby": "とまれば七條しちでうステーシヨン",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "とまれば",
+              "reading": null
+            },
+            {
+              "base": "七條",
+              "reading": "しちでう"
+            },
+            {
+              "base": "ステーション",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "とまれば",
+              "reading": null
+            },
+            {
+              "base": "七条",
+              "reading": "しちじょう"
+            },
+            {
+              "base": "ステーション",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
           "originalDraft": "京都〳〵と呼びたつる",
           "modernDraft": "京都京都と呼びたつる",
           "referenceInlineRuby": "京きやう都と々々／＼と呼よびたつる",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "京都〳〵",
+              "reading": "きやうときやうと"
+            },
+            {
+              "base": "と",
+              "reading": null
+            },
+            {
+              "base": "呼",
+              "reading": "よ"
+            },
+            {
+              "base": "びたつる",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "京都京都",
+              "reading": "きょうときょうと"
+            },
+            {
+              "base": "と",
+              "reading": null
+            },
+            {
+              "base": "呼",
+              "reading": "よ"
+            },
+            {
+              "base": "びたつる",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 4,
@@ -15245,10 +15950,37 @@
           "originalDraft": "祇園清水智恩院",
           "modernDraft": "祇園清水智恩院",
           "referenceInlineRuby": "祗ぎ園清水をんきよみづ智ち恩院おんゐん",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "祇園",
+              "reading": "ぎをん"
+            },
+            {
+              "base": "清水",
+              "reading": "きよみづ"
+            },
+            {
+              "base": "智恩院",
+              "reading": "ちおんゐん"
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "祇園",
+              "reading": "ぎおん"
+            },
+            {
+              "base": "清水",
+              "reading": "きよみず"
+            },
+            {
+              "base": "智恩院",
+              "reading": "ちおんいん"
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 2,
@@ -16841,9 +17573,27 @@
               "reading": "やま"
             }
           ],
-          "modernRuby": null,
-          "status": "candidate-pending-image-review",
-          "variants": []
+          "modernRuby": [
+            {
+              "base": "わたる",
+              "reading": null
+            },
+            {
+              "base": "向",
+              "reading": "むか"
+            },
+            {
+              "base": "こうは",
+              "reading": null
+            },
+            {
+              "base": "男山",
+              "reading": "おとこやま"
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
@@ -18998,10 +19748,45 @@
           "originalDraft": "淺黄にゆくぞ美しき",
           "modernDraft": "浅黄にゆくぞ美しき",
           "referenceInlineRuby": "淺あさ黃ぎにゆくぞ美うつくしき",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "淺黄",
+              "reading": "あさぎ"
+            },
+            {
+              "base": "にゆくぞ",
+              "reading": null
+            },
+            {
+              "base": "美",
+              "reading": "うつく"
+            },
+            {
+              "base": "しき",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "浅黄",
+              "reading": "あさぎ"
+            },
+            {
+              "base": "にゆくぞ",
+              "reading": null
+            },
+            {
+              "base": "美",
+              "reading": "うつく"
+            },
+            {
+              "base": "しき",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         }
       ]
     },
@@ -19515,19 +20300,80 @@
           "originalDraft": "あつまる汽船のかず〳〵は",
           "modernDraft": "あつまる汽船のかずかずは",
           "referenceInlineRuby": "あつまる汽き船せんのかず／＼は",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
-          "variants": []
+          "originalRuby": [
+            {
+              "base": "あつまる",
+              "reading": null
+            },
+            {
+              "base": "汽船",
+              "reading": "きせん"
+            },
+            {
+              "base": "のかず〳〵は",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "あつまる",
+              "reading": null
+            },
+            {
+              "base": "汽船",
+              "reading": "きせん"
+            },
+            {
+              "base": "のかずかずは",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
+          "variants": [],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 3,
           "originalDraft": "亞米利加露西亞支那印度",
           "modernDraft": "亜米利加露西亜支那印度",
           "referenceInlineRuby": "亜米アメ利加リカ露西亜ロシア支那シナ印度インド",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
+          "originalRuby": [
+            {
+              "base": "亞米利加",
+              "reading": "アメリカ"
+            },
+            {
+              "base": "露西亞",
+              "reading": "ロシア"
+            },
+            {
+              "base": "支那",
+              "reading": "シナ"
+            },
+            {
+              "base": "印度",
+              "reading": "インド"
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "亜米利加",
+              "reading": "アメリカ"
+            },
+            {
+              "base": "露西亜",
+              "reading": "ロシア"
+            },
+            {
+              "base": "支那",
+              "reading": "シナ"
+            },
+            {
+              "base": "印度",
+              "reading": "インド"
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
           "variants": [
             {
               "line": 3,
@@ -19536,7 +20382,8 @@
               "firstEditionReadingReported": null,
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 4,
@@ -20931,9 +21778,59 @@
           "originalDraft": "天氣は明日も望あり",
           "modernDraft": "天気は明日も望あり",
           "referenceInlineRuby": "天きん氣は き〔ママ〕明日あすも望のぞみあり",
-          "originalRuby": null,
-          "modernRuby": null,
-          "status": "mismatch-pending-image-review",
+          "originalRuby": [
+            {
+              "base": "天氣",
+              "reading": "てんき"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "明日",
+              "reading": "あす"
+            },
+            {
+              "base": "も",
+              "reading": null
+            },
+            {
+              "base": "望",
+              "reading": "のぞみ"
+            },
+            {
+              "base": "あり",
+              "reading": null
+            }
+          ],
+          "modernRuby": [
+            {
+              "base": "天気",
+              "reading": "てんき"
+            },
+            {
+              "base": "は",
+              "reading": null
+            },
+            {
+              "base": "明日",
+              "reading": "あす"
+            },
+            {
+              "base": "も",
+              "reading": null
+            },
+            {
+              "base": "望",
+              "reading": "のぞみ"
+            },
+            {
+              "base": "あり",
+              "reading": null
+            }
+          ],
+          "status": "editorial-reading-candidate-pending-image-review",
           "variants": [
             {
               "line": 3,
@@ -20942,7 +21839,8 @@
               "firstEditionReadingReported": null,
               "status": "reference-only-pending-image-collation"
             }
-          ]
+          ],
+          "editorialNote": "読みの補完案。原資料のルビを確認したものではない。"
         },
         {
           "line": 4,
@@ -21023,5 +21921,5 @@
       ]
     }
   ],
-  "rubyPolicy": "Candidate only. Automatic alignment requires unique exact subsequence; ambiguous or mismatched lines retain plain text. Modern readings are mechanical candidates, not approved for pupils. Four variant lines use manually supplied candidate readings."
+  "rubyPolicy": "Candidate only. Automatic alignment requires unique exact subsequence; ambiguous or mismatched lines retain plain text. Modern readings are mechanical candidates, not approved for pupils. Four variant lines use manually supplied candidate readings. Missing arrays supplemented with editorial candidates; some uncertain glyphs intentionally unannotated. No scholarly approval."
 }
