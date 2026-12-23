@@ -1,0 +1,10 @@
+/* Tokaido historical inquiry: sampled from supplied reference image. */
+.tokaido-history{--tokaido-green:#344F31;--tokaido-orange:#CA691F;background:#faf8f0;color:#253824;accent-color:var(--tokaido-green)}
+.tokaido-history header,.tokaido-history .tokaido-heading{background:var(--tokaido-green);color:#fff;border-bottom:10px solid var(--tokaido-orange);padding:20px}
+.tokaido-history header h1,.tokaido-history .tokaido-heading h1{color:#fff}
+.tokaido-history h2{border-left:6px solid var(--tokaido-orange);padding-left:12px;color:var(--tokaido-green)}
+.tokaido-history button{background:var(--tokaido-green);color:#fff;border:1px solid var(--tokaido-green);border-radius:8px;padding:10px 16px}
+.tokaido-history button:disabled{opacity:.55}
+.tokaido-history a{color:#344F31;text-decoration:underline}
+.tokaido-history article,.tokaido-history section{border-color:#d7d5c5}
+.tokaido-history button:focus-visible,.tokaido-history a:focus-visible,.tokaido-history input:focus-visible,.tokaido-history textarea:focus-visible,.tokaido-history select:focus-visible{outline:3px solid #CA691F;outline-offset:3px}
